@@ -102,8 +102,8 @@
     <import index="zn9m" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.util(MPS.IDEA/)" />
     <import index="gp7a" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project.dependency(MPS.Core/)" />
     <import index="tq99" ref="r:2ff63e4e-d3c5-4094-b4e7-70a41cc7df53(io.f1re.ai.mps.mcp.plugin)" />
-    <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" />
     <import index="upz5" ref="r:33366a6f-09e8-45e7-ae7f-cb8cf0c7ed05(jetbrains.mps.baseLanguage.tuples.runtime)" />
+    <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -34589,10 +34589,6 @@
                                     </node>
                                     <node concept="3clFbS" id="4ZsewflYvOF" role="3clFbx">
                                       <node concept="3cpWs8" id="5giq1vhJVjm" role="3cqZAp">
-                                        <node concept="15s5l7" id="5giq1vhLIp7" role="lGtFl">
-                                          <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: MResource is not a subtype of _2&lt;SModule,Iterable&lt;SModel&gt;&gt;&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5875805516898273487,r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/554301099359820442]&quot;;" />
-                                          <property role="huDt6" value="Error: MResource is not a subtype of _2&lt;SModule,Iterable&lt;SModel&gt;&gt;" />
-                                        </node>
                                         <node concept="3cpWsn" id="5giq1vhJVjn" role="3cpWs9">
                                           <property role="TrG5h" value="mr" />
                                           <node concept="3uibUv" id="5giq1vhJVjk" role="1tU5fm">
@@ -34615,6 +34611,10 @@
                                               <ref role="3cqZAo" node="4ZsewflYvOv" resolve="r" />
                                             </node>
                                           </node>
+                                        </node>
+                                        <node concept="15s5l7" id="5giq1vhLIp7" role="lGtFl">
+                                          <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Error: MResource is not a subtype of _2&lt;SModule,Iterable&lt;SModel&gt;&gt;&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/5875805516898273487,r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/554301099359820442]&quot;;" />
+                                          <property role="huDt6" value="Error: MResource is not a subtype of _2&lt;SModule,Iterable&lt;SModel&gt;&gt;" />
                                         </node>
                                       </node>
                                       <node concept="3clFbF" id="4ZsewflYvOG" role="3cqZAp">
@@ -66673,9 +66673,28 @@
                                         <ref role="3cqZAo" node="4T8ZQis47zz" resolve="descriptor" />
                                       </node>
                                       <node concept="liA8E" id="4T8ZQis47zY" role="2OqNvi">
-                                        <ref role="37wK5l" to="w0gx:~ModuleDescriptor.updateFacetDescriptor(org.jetbrains.mps.openapi.module.SModuleFacet)" resolve="updateFacetDescriptor" />
+                                        <ref role="37wK5l" to="w0gx:~ModuleDescriptor.updateFacetDescriptor(org.jetbrains.mps.openapi.module.SModuleFacet,org.jetbrains.mps.openapi.persistence.ModulePersistenceContext)" resolve="updateFacetDescriptor" />
                                         <node concept="37vLTw" id="4T8ZQis47zZ" role="37wK5m">
                                           <ref role="3cqZAo" node="4T8ZQis47wC" resolve="existing" />
+                                        </node>
+                                        <node concept="2YIFZM" id="1b1QHOY$cCN" role="37wK5m">
+                                          <ref role="37wK5l" to="j8aq:~PersistenceContextImpl.forModule(jetbrains.mps.project.AbstractModule)" resolve="forModule" />
+                                          <ref role="1Pybhc" to="j8aq:~PersistenceContextImpl" resolve="PersistenceContextImpl" />
+                                          <node concept="1eOMI4" id="1b1QHOYAk7C" role="37wK5m">
+                                            <node concept="10QFUN" id="1b1QHOYAk7_" role="1eOMHV">
+                                              <node concept="3uibUv" id="1b1QHOYAJgr" role="10QFUM">
+                                                <ref role="3uigEE" to="z1c4:~AbstractModule" resolve="AbstractModule" />
+                                              </node>
+                                              <node concept="2OqwBi" id="1b1QHOY$P7Q" role="10QFUP">
+                                                <node concept="37vLTw" id="1b1QHOY$AxC" role="2Oq$k0">
+                                                  <ref role="3cqZAo" node="4T8ZQis47wC" resolve="existing" />
+                                                </node>
+                                                <node concept="liA8E" id="1b1QHOY_fUh" role="2OqNvi">
+                                                  <ref role="37wK5l" to="lui2:~SModuleFacet.getModule()" resolve="getModule" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
                                         </node>
                                       </node>
                                     </node>
