@@ -10,8 +10,8 @@
     <use id="760a0a8c-eabb-4521-8bfd-65db761a9ba3" name="jetbrains.mps.baseLanguage.logging" version="0" />
     <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension" version="2" />
     <use id="c7d5b9dd-a05f-4be2-bc73-f2e16994cc67" name="jetbrains.mps.baseLanguage.lightweightdsl" version="1" />
+    <use id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension" version="2" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
   </languages>
   <imports>
@@ -35004,7 +35004,7 @@
                         </node>
                         <node concept="3clFbS" id="n2v9DqsOts" role="3clF47" />
                         <node concept="2AHcQZ" id="n2v9DqsOtt" role="2AJF6D">
-                          <ref role="2AI5Lk" to="wyt6:~Override" />
+                          <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
                         </node>
                       </node>
                       <node concept="2tJIrI" id="n2v9Dqt_fr" role="jymVt" />
@@ -36298,7 +36298,7 @@
             <node concept="2ShNRf" id="n2v9DqrmMO" role="33vP2m">
               <node concept="2Jqq0_" id="n2v9DqrITL" role="2ShVmc">
                 <node concept="3uibUv" id="n2v9DqrLnP" role="HW$YZ">
-                  <ref role="3uigEE" to="k2t0:~IChecker$AbstractRootChecker" resolve="AbstractRootChecker" />
+                  <ref role="3uigEE" to="k2t0:~IChecker$AbstractRootChecker" resolve="IChecker.AbstractRootChecker" />
                   <node concept="3uibUv" id="n2v9DqshyM" role="11_B2D">
                     <ref role="3uigEE" to="d6hs:~NodeReportItem" resolve="NodeReportItem" />
                   </node>
@@ -36319,7 +36319,7 @@
             </node>
             <node concept="2BANLN" id="n2v9DqrElz" role="1tU5fm">
               <node concept="3uibUv" id="n2v9DqrHro" role="_ZDj9">
-                <ref role="3uigEE" to="k2t0:~IChecker$AbstractRootChecker" resolve="AbstractRootChecker" />
+                <ref role="3uigEE" to="k2t0:~IChecker$AbstractRootChecker" resolve="IChecker.AbstractRootChecker" />
                 <node concept="3uibUv" id="n2v9DqsdKb" role="11_B2D">
                   <ref role="3uigEE" to="d6hs:~NodeReportItem" resolve="NodeReportItem" />
                 </node>
@@ -79067,7 +79067,7 @@
                                       </node>
                                     </node>
                                     <node concept="Rm8GO" id="4Zsewfmde7Q" role="37wK5m">
-                                      <ref role="1Px2BO" node="5nWn_qy_8KI" resolve="McpErrorCode" />
+                                      <ref role="1Px2BO" node="5nWn_qy_8KI" resolve="AbstractOps.McpErrorCode" />
                                       <ref role="Rm8GQ" node="5nWn_qy_8KR" resolve="NOT_FOUND" />
                                     </node>
                                     <node concept="10Nm6u" id="4Zsewfmde7R" role="37wK5m" />
@@ -79214,7 +79214,7 @@
                                             </node>
                                           </node>
                                           <node concept="Rm8GO" id="4Zsewfmde8N" role="37wK5m">
-                                            <ref role="1Px2BO" node="5nWn_qy_8KI" resolve="McpErrorCode" />
+                                            <ref role="1Px2BO" node="5nWn_qy_8KI" resolve="AbstractOps.McpErrorCode" />
                                             <ref role="Rm8GQ" node="5nWn_qy_8KX" resolve="INTERNAL_ERROR" />
                                           </node>
                                           <node concept="10Nm6u" id="4Zsewfmde8O" role="37wK5m" />
@@ -162645,7 +162645,7 @@
                                     </node>
                                     <node concept="3clFbS" id="6c795u_cnQa" role="3clF47" />
                                     <node concept="2AHcQZ" id="6c795u_cnQb" role="2AJF6D">
-                                      <ref role="2AI5Lk" to="wyt6:~Override" />
+                                      <ref role="2AI5Lk" to="wyt6:~Override" resolve="Override" />
                                     </node>
                                   </node>
                                   <node concept="3clFb_" id="AdckQJ3IUC" role="jymVt">
