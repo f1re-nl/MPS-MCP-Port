@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model ref="r:2ff63e4e-d3c5-4094-b4e7-70a41cc7df53(io.f1re.ai.mps.mcp.plugin)">
   <persistence version="9" />
-  <attribute name="doNotGenerate" value="false" />
   <languages>
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
@@ -73,7 +72,7 @@
       </concept>
       <concept id="1217252428768" name="jetbrains.mps.lang.plugin.structure.ActionDataParameterReferenceOperation" flags="nn" index="1DTwFV" />
       <concept id="1204478074808" name="jetbrains.mps.lang.plugin.structure.ConceptFunctionParameter_MPSProject" flags="nn" index="1KvdUw" />
-      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ng" index="1NuADB">
+      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ngI" index="1NuADB">
         <child id="5538333046911298738" name="condition" index="1oa70y" />
       </concept>
     </language>
@@ -107,7 +106,7 @@
       <concept id="1188207840427" name="jetbrains.mps.baseLanguage.structure.AnnotationInstance" flags="nn" index="2AHcQZ">
         <reference id="1188208074048" name="annotation" index="2AI5Lk" />
       </concept>
-      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ng" index="2AJDlI">
+      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ngI" index="2AJDlI">
         <child id="1188208488637" name="annotation" index="2AJF6D" />
       </concept>
       <concept id="1154032098014" name="jetbrains.mps.baseLanguage.structure.AbstractLoopStatement" flags="nn" index="2LF5Ji">
@@ -175,7 +174,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1109279763828" name="jetbrains.mps.baseLanguage.structure.TypeVariableDeclaration" flags="ng" index="16euLQ" />
@@ -234,7 +233,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -264,7 +263,7 @@
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
       <concept id="1081855346303" name="jetbrains.mps.baseLanguage.structure.BreakStatement" flags="nn" index="3zACq4" />
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1144226303539" name="jetbrains.mps.baseLanguage.structure.ForeachStatement" flags="nn" index="1DcWWT">
@@ -334,7 +333,7 @@
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
       <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp" />
-      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ng" index="2WEnae">
+      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ngI" index="2WEnae">
         <reference id="1205756909548" name="member" index="2WH_rO" />
       </concept>
     </language>
@@ -350,7 +349,7 @@
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -1422,6 +1421,95 @@
                 </node>
               </node>
             </node>
+            <node concept="3cpWs8" id="26_mWGn0l4O" role="3cqZAp">
+              <node concept="3cpWsn" id="26_mWGn0l4R" role="3cpWs9">
+                <property role="TrG5h" value="resources" />
+                <node concept="2ShNRf" id="26_mWGn0l4T" role="33vP2m">
+                  <node concept="2Jqq0_" id="26_mWGn0l4V" role="2ShVmc">
+                    <node concept="3uibUv" id="26_mWGn0l4W" role="HW$YZ">
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="_YKpA" id="26_mWGn0l4X" role="1tU5fm">
+                  <node concept="3uibUv" id="26_mWGn0l4Z" role="_ZDj9">
+                    <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="26_mWGn0mD4" role="3cqZAp">
+              <node concept="2OqwBi" id="26_mWGn0mD6" role="3clFbG">
+                <node concept="2OqwBi" id="26_mWGn0mD9" role="2Oq$k0">
+                  <node concept="2O5UvJ" id="26_mWGn0mDc" role="2Oq$k0">
+                    <ref role="2O5UnU" node="26_mWGn0jwC" resolve="F1reMPSResourcesExtensionPoint" />
+                  </node>
+                  <node concept="SfwO_" id="26_mWGn0mDd" role="2OqNvi" />
+                </node>
+                <node concept="2es0OD" id="26_mWGn0mDe" role="2OqNvi">
+                  <node concept="1bVj0M" id="26_mWGn0mDj" role="23t8la">
+                    <node concept="gl6BB" id="26_mWGn0mDl" role="1bW2Oz">
+                      <property role="TrG5h" value="ext" />
+                      <node concept="2jxLKc" id="26_mWGn0mDn" role="1tU5fm" />
+                    </node>
+                    <node concept="3clFbS" id="26_mWGn0mDo" role="1bW5cS">
+                      <node concept="2Gpval" id="26_mWGn0mDp" role="3cqZAp">
+                        <node concept="2GrKxI" id="26_mWGn0mDt" role="2Gsz3X">
+                          <property role="TrG5h" value="func" />
+                        </node>
+                        <node concept="37vLTw" id="26_mWGn0mDu" role="2GsD0m">
+                          <ref role="3cqZAo" node="26_mWGn0mDl" />
+                        </node>
+                        <node concept="3clFbS" id="26_mWGn0mDv" role="2LFqv$">
+                          <node concept="SfApY" id="26_mWGn0mDw" role="3cqZAp">
+                            <node concept="3clFbS" id="26_mWGn0mDA" role="SfCbr">
+                              <node concept="3clFbF" id="26_mWGn0mDB" role="3cqZAp">
+                                <node concept="2OqwBi" id="26_mWGn0mDD" role="3clFbG">
+                                  <node concept="37vLTw" id="26_mWGn0mDG" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="26_mWGn0l4R" />
+                                  </node>
+                                  <node concept="TSZUe" id="26_mWGn0mDH" role="2OqNvi">
+                                    <node concept="2OqwBi" id="26_mWGn0mDJ" role="25WWJ7">
+                                      <node concept="2GrUjf" id="26_mWGn0mDM" role="2Oq$k0">
+                                        <ref role="2Gs0qQ" node="26_mWGn0mDt" />
+                                      </node>
+                                      <node concept="1Bd96e" id="26_mWGn0mDN" role="2OqNvi">
+                                        <node concept="37vLTw" id="26_mWGn0mDO" role="1BdPVh">
+                                          <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="TDmWw" id="26_mWGn0mDP" role="TEbGg">
+                              <node concept="3cpWsn" id="26_mWGn0mDT" role="TDEfY">
+                                <property role="TrG5h" value="e" />
+                                <node concept="3uibUv" id="26_mWGn0mDV" role="1tU5fm">
+                                  <ref role="3uigEE" to="wyt6:~Throwable" resolve="Throwable" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="26_mWGn0mDW" role="TDEfX">
+                                <node concept="2xdQw9" id="26_mWGn0mDX" role="3cqZAp">
+                                  <property role="2xdLsb" value="gZ5fksE/warn" />
+                                  <node concept="Xl_RD" id="26_mWGn0mDZ" role="9lYJi">
+                                    <property role="Xl_RC" value="Skipping an MCP resource that failed to register" />
+                                  </node>
+                                  <node concept="37vLTw" id="26_mWGn0mE0" role="9lYJj">
+                                    <ref role="3cqZAo" node="26_mWGn0mDT" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
             <node concept="3clFbH" id="12OCR9bsptr" role="3cqZAp" />
             <node concept="3cpWs8" id="5RzOk$jrFyI" role="3cqZAp">
               <node concept="3cpWsn" id="5RzOk$jrFyJ" role="3cpWs9">
@@ -1429,28 +1517,34 @@
                 <node concept="3uibUv" id="5RzOk$jrF0h" role="1tU5fm">
                   <ref role="3uigEE" to="ohr7:~McpSchema$ServerCapabilities" resolve="McpSchema.ServerCapabilities" />
                 </node>
-                <node concept="2OqwBi" id="5RzOk$jrFyK" role="33vP2m">
-                  <property role="hSjvv" value="true" />
-                  <node concept="2OqwBi" id="5RzOk$jrFyL" role="2Oq$k0">
-                    <property role="hSjvv" value="true" />
-                    <node concept="2OqwBi" id="5RzOk$jrFyM" role="2Oq$k0">
-                      <property role="hSjvv" value="true" />
-                      <node concept="2YIFZM" id="5RzOk$jrFyN" role="2Oq$k0">
-                        <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities.builder()" resolve="builder" />
-                        <ref role="1Pybhc" to="ohr7:~McpSchema$ServerCapabilities" resolve="McpSchema.ServerCapabilities" />
+                <node concept="2OqwBi" id="26_mWGn0vMX" role="33vP2m">
+                  <node concept="2OqwBi" id="26_mWGn0vLR" role="2Oq$k0">
+                    <node concept="2OqwBi" id="26_mWGn0vKL" role="2Oq$k0">
+                      <node concept="2OqwBi" id="26_mWGn0vJX" role="2Oq$k0">
+                        <node concept="2YIFZM" id="26_mWGn0vJm" role="2Oq$k0">
+                          <ref role="1Pybhc" to="ohr7:~McpSchema$ServerCapabilities" resolve="ServerCapabilities" />
+                          <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities.builder()" />
+                        </node>
+                        <node concept="liA8E" id="26_mWGn0vJY" role="2OqNvi">
+                          <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.tools(java.lang.Boolean)" resolve="tools" />
+                          <node concept="3clFbT" id="26_mWGn0vJZ" role="37wK5m">
+                            <property role="3clFbU" value="true" />
+                          </node>
+                        </node>
                       </node>
-                      <node concept="liA8E" id="5RzOk$jrFyO" role="2OqNvi">
-                        <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.tools(java.lang.Boolean)" resolve="tools" />
-                        <node concept="3clFbT" id="5RzOk$jrFyP" role="37wK5m">
+                      <node concept="liA8E" id="26_mWGn0vKM" role="2OqNvi">
+                        <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.resources(java.lang.Boolean,java.lang.Boolean)" resolve="resources" />
+                        <node concept="3clFbT" id="26_mWGn0vKN" role="37wK5m" />
+                        <node concept="3clFbT" id="26_mWGn0vKO" role="37wK5m">
                           <property role="3clFbU" value="true" />
                         </node>
                       </node>
                     </node>
-                    <node concept="liA8E" id="5RzOk$jrFyQ" role="2OqNvi">
+                    <node concept="liA8E" id="26_mWGn0vLS" role="2OqNvi">
                       <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.logging()" resolve="logging" />
                     </node>
                   </node>
-                  <node concept="liA8E" id="5RzOk$jrFyR" role="2OqNvi">
+                  <node concept="liA8E" id="26_mWGn0vMY" role="2OqNvi">
                     <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.build()" resolve="build" />
                   </node>
                 </node>
@@ -1462,63 +1556,73 @@
                 <node concept="3uibUv" id="2j1ljCNK$54" role="1tU5fm">
                   <ref role="3uigEE" to="zbzf:~McpSyncServer" resolve="McpSyncServer" />
                 </node>
-                <node concept="2OqwBi" id="2j1ljCNK$vw" role="33vP2m">
+                <node concept="2OqwBi" id="26_mWGn0RAz" role="33vP2m">
                   <property role="hSjvv" value="true" />
-                  <node concept="2OqwBi" id="2j1ljCNK$vx" role="2Oq$k0">
+                  <node concept="2OqwBi" id="26_mWGn0RAA" role="2Oq$k0">
                     <property role="hSjvv" value="true" />
-                    <node concept="2OqwBi" id="2j1ljCNK$vy" role="2Oq$k0">
+                    <node concept="2OqwBi" id="26_mWGn0RAD" role="2Oq$k0">
                       <property role="hSjvv" value="true" />
-                      <node concept="2OqwBi" id="2j1ljCNK$vz" role="2Oq$k0">
+                      <node concept="2OqwBi" id="26_mWGn0RAG" role="2Oq$k0">
                         <property role="hSjvv" value="true" />
-                        <node concept="2OqwBi" id="2j1ljCNK$v$" role="2Oq$k0">
+                        <node concept="2OqwBi" id="26_mWGn0RAJ" role="2Oq$k0">
                           <property role="hSjvv" value="true" />
-                          <node concept="2YIFZM" id="2j1ljCNK$v_" role="2Oq$k0">
-                            <ref role="37wK5l" to="zbzf:~McpServer.sync(io.modelcontextprotocol.spec.McpServerTransportProvider)" resolve="sync" />
-                            <ref role="1Pybhc" to="zbzf:~McpServer" resolve="McpServer" />
-                            <node concept="2ShNRf" id="26_mWGm_wNB" role="37wK5m">
-                              <node concept="1pGfFk" id="26_mWGm_wPf" role="2ShVmc">
-                                <ref role="37wK5l" node="26_mWGm_a1O" resolve="SerializedTransportProvider" />
-                                <node concept="37vLTw" id="26_mWGm_wPg" role="37wK5m">
-                                  <ref role="3cqZAo" node="4yis6bBEVj7" resolve="transportProvider" />
+                          <node concept="2OqwBi" id="26_mWGn0RAM" role="2Oq$k0">
+                            <property role="hSjvv" value="true" />
+                            <node concept="2YIFZM" id="26_mWGn0RAP" role="2Oq$k0">
+                              <ref role="37wK5l" to="zbzf:~McpServer.sync(io.modelcontextprotocol.spec.McpServerTransportProvider)" resolve="sync" />
+                              <ref role="1Pybhc" to="zbzf:~McpServer" resolve="McpServer" />
+                              <node concept="2ShNRf" id="26_mWGn0RAQ" role="37wK5m">
+                                <node concept="1pGfFk" id="26_mWGn0RAS" role="2ShVmc">
+                                  <property role="373rjd" value="true" />
+                                  <ref role="37wK5l" node="26_mWGm_a1O" />
+                                  <node concept="37vLTw" id="26_mWGn0RAT" role="37wK5m">
+                                    <ref role="3cqZAo" node="4yis6bBEVj7" resolve="transportProvider" />
+                                  </node>
                                 </node>
                               </node>
                             </node>
-                          </node>
-                          <node concept="liA8E" id="2j1ljCNK$vB" role="2OqNvi">
-                            <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.serverInfo(java.lang.String,java.lang.String)" resolve="serverInfo" />
-                            <node concept="37vLTw" id="2j1ljCNK$vC" role="37wK5m">
-                              <ref role="3cqZAo" node="5RzOk$jrN9G" resolve="SERVER_NAME" />
+                            <node concept="liA8E" id="26_mWGn0RAU" role="2OqNvi">
+                              <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.serverInfo(java.lang.String,java.lang.String)" resolve="serverInfo" />
+                              <node concept="37vLTw" id="26_mWGn0RAV" role="37wK5m">
+                                <ref role="3cqZAo" node="5RzOk$jrN9G" resolve="SERVER_NAME" />
+                              </node>
+                              <node concept="37vLTw" id="26_mWGn0RAW" role="37wK5m">
+                                <ref role="3cqZAo" node="5RzOk$js1bA" resolve="SERVER_VERSIONSTRING" />
+                              </node>
                             </node>
-                            <node concept="37vLTw" id="2j1ljCNK$vD" role="37wK5m">
-                              <ref role="3cqZAo" node="5RzOk$js1bA" resolve="SERVER_VERSIONSTRING" />
+                          </node>
+                          <node concept="liA8E" id="26_mWGn0RAX" role="2OqNvi">
+                            <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.capabilities(io.modelcontextprotocol.spec.McpSchema$ServerCapabilities)" resolve="capabilities" />
+                            <node concept="37vLTw" id="26_mWGn0RAY" role="37wK5m">
+                              <ref role="3cqZAo" node="5RzOk$jrFyJ" resolve="serverCaps" />
                             </node>
                           </node>
                         </node>
-                        <node concept="liA8E" id="2j1ljCNK$vE" role="2OqNvi">
-                          <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.capabilities(io.modelcontextprotocol.spec.McpSchema$ServerCapabilities)" resolve="capabilities" />
-                          <node concept="37vLTw" id="2j1ljCNK$vF" role="37wK5m">
-                            <ref role="3cqZAo" node="5RzOk$jrFyJ" resolve="serverCaps" />
+                        <node concept="liA8E" id="26_mWGn0RAZ" role="2OqNvi">
+                          <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.tools(java.util.List)" resolve="tools" />
+                          <node concept="37vLTw" id="26_mWGn0RB0" role="37wK5m">
+                            <ref role="3cqZAo" node="5RzOk$jolRg" resolve="list" />
                           </node>
                         </node>
                       </node>
-                      <node concept="liA8E" id="2j1ljCNK$vG" role="2OqNvi">
-                        <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.tools(java.util.List)" resolve="tools" />
-                        <node concept="37vLTw" id="2j1ljCNK$vH" role="37wK5m">
-                          <ref role="3cqZAo" node="5RzOk$jolRg" resolve="list" />
+                      <node concept="liA8E" id="26_mWGn0RB1" role="2OqNvi">
+                        <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.resources(java.util.List)" resolve="resources" />
+                        <node concept="37vLTw" id="26_mWGn0RB2" role="37wK5m">
+                          <ref role="3cqZAo" node="26_mWGn0l4R" resolve="resources" />
                         </node>
                       </node>
                     </node>
-                    <node concept="liA8E" id="2j1ljCNK$vI" role="2OqNvi">
+                    <node concept="liA8E" id="26_mWGn0RB3" role="2OqNvi">
                       <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.jsonSchemaValidator(io.modelcontextprotocol.json.schema.JsonSchemaValidator)" resolve="jsonSchemaValidator" />
-                      <node concept="2ShNRf" id="2j1ljCNK$vJ" role="37wK5m">
-                        <node concept="1pGfFk" id="2j1ljCNK$vK" role="2ShVmc">
+                      <node concept="2ShNRf" id="26_mWGn0RB4" role="37wK5m">
+                        <node concept="1pGfFk" id="26_mWGn0RB6" role="2ShVmc">
                           <property role="373rjd" value="true" />
                           <ref role="37wK5l" to="5csv:~DefaultJsonSchemaValidator.&lt;init&gt;()" resolve="DefaultJsonSchemaValidator" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="liA8E" id="2j1ljCNK$vL" role="2OqNvi">
+                  <node concept="liA8E" id="26_mWGn0RB7" role="2OqNvi">
                     <ref role="37wK5l" to="zbzf:~McpServer$SyncSpecification.build()" resolve="build" />
                   </node>
                 </node>
@@ -3933,6 +4037,20 @@
       </node>
     </node>
     <node concept="3Tm1VV" id="1$nMBq40rHg" role="1B3o_S" />
+  </node>
+  <node concept="vrV6u" id="26_mWGn0jwC">
+    <property role="3GE5qa" value="resources" />
+    <property role="TrG5h" value="F1reMPSResourcesExtensionPoint" />
+    <node concept="_YKpA" id="26_mWGn0jwE" role="luc8K">
+      <node concept="1ajhzC" id="26_mWGn0jwG" role="_ZDj9">
+        <node concept="3uibUv" id="26_mWGn0jwI" role="1ajw0F">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+        <node concept="3uibUv" id="26_mWGn0jwJ" role="1ajl9A">
+          <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+        </node>
+      </node>
+    </node>
   </node>
 </model>
 
