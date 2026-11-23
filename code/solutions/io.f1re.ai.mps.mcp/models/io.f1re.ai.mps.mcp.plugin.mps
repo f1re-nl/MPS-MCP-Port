@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model ref="r:2ff63e4e-d3c5-4094-b4e7-70a41cc7df53(io.f1re.ai.mps.mcp.plugin)">
   <persistence version="9" />
+  <attribute name="doNotGenerate" value="false" />
   <languages>
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
@@ -72,7 +73,7 @@
       </concept>
       <concept id="1217252428768" name="jetbrains.mps.lang.plugin.structure.ActionDataParameterReferenceOperation" flags="nn" index="1DTwFV" />
       <concept id="1204478074808" name="jetbrains.mps.lang.plugin.structure.ConceptFunctionParameter_MPSProject" flags="nn" index="1KvdUw" />
-      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ngI" index="1NuADB">
+      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ng" index="1NuADB">
         <child id="5538333046911298738" name="condition" index="1oa70y" />
       </concept>
     </language>
@@ -106,7 +107,7 @@
       <concept id="1188207840427" name="jetbrains.mps.baseLanguage.structure.AnnotationInstance" flags="nn" index="2AHcQZ">
         <reference id="1188208074048" name="annotation" index="2AI5Lk" />
       </concept>
-      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ngI" index="2AJDlI">
+      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ng" index="2AJDlI">
         <child id="1188208488637" name="annotation" index="2AJF6D" />
       </concept>
       <concept id="1154032098014" name="jetbrains.mps.baseLanguage.structure.AbstractLoopStatement" flags="nn" index="2LF5Ji">
@@ -170,7 +171,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1109279763828" name="jetbrains.mps.baseLanguage.structure.TypeVariableDeclaration" flags="ng" index="16euLQ" />
@@ -229,7 +230,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -259,7 +260,7 @@
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
       <concept id="1081855346303" name="jetbrains.mps.baseLanguage.structure.BreakStatement" flags="nn" index="3zACq4" />
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1144226303539" name="jetbrains.mps.baseLanguage.structure.ForeachStatement" flags="nn" index="1DcWWT">
@@ -282,6 +283,7 @@
         <child id="1163668922816" name="ifTrue" index="3K4E3e" />
         <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
+      <concept id="1082113931046" name="jetbrains.mps.baseLanguage.structure.ContinueStatement" flags="nn" index="3N13vt" />
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
@@ -335,7 +337,7 @@
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
       <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp" />
-      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ngI" index="2WEnae">
+      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ng" index="2WEnae">
         <reference id="1205756909548" name="member" index="2WH_rO" />
       </concept>
     </language>
@@ -351,7 +353,7 @@
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -1370,27 +1372,59 @@
                         <node concept="3clFbS" id="26_mWGmMN4o" role="2LFqv$">
                           <node concept="SfApY" id="26_mWGmMN4p" role="3cqZAp">
                             <node concept="3clFbS" id="26_mWGmMN4v" role="SfCbr">
-                              <node concept="3clFbF" id="26_mWGmMN4w" role="3cqZAp">
-                                <node concept="2OqwBi" id="26_mWGmMN4y" role="3clFbG">
-                                  <node concept="37vLTw" id="26_mWGmMN4_" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="5RzOk$jolRg" resolve="list" />
-                                  </node>
-                                  <node concept="TSZUe" id="26_mWGmMN4A" role="2OqNvi">
-                                    <node concept="2YIFZM" id="3J39X0ZdCjT" role="25WWJ7">
-                                      <ref role="37wK5l" to="sfyv:1mzXP19_Obq" resolve="wrap" />
-                                      <ref role="1Pybhc" to="sfyv:1mzXP19_F7F" resolve="ResultSizeGuard" />
-                                      <node concept="2OqwBi" id="3J39X0ZdDuV" role="37wK5m">
-                                        <node concept="2GrUjf" id="3J39X0ZdCSC" role="2Oq$k0">
+                              <node concept="9aQIb" id="1UKsNUU47ff" role="3cqZAp">
+                                <node concept="3clFbS" id="1UKsNUU47fh" role="9aQI4">
+                                  <node concept="3cpWs8" id="1UKsNUU47fi" role="3cqZAp">
+                                    <node concept="3cpWsn" id="1UKsNUU47fl" role="3cpWs9">
+                                      <property role="TrG5h" value="contribution" />
+                                      <node concept="3uibUv" id="1UKsNUU47fn" role="1tU5fm">
+                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                                      </node>
+                                      <node concept="2OqwBi" id="1UKsNUU47fo" role="33vP2m">
+                                        <node concept="2GrUjf" id="1UKsNUU47fr" role="2Oq$k0">
                                           <ref role="2Gs0qQ" node="26_mWGmMN4m" resolve="func" />
                                         </node>
-                                        <node concept="1Bd96e" id="3J39X0ZdGbx" role="2OqNvi">
-                                          <node concept="37vLTw" id="3J39X0ZdGNi" role="1BdPVh">
+                                        <node concept="1Bd96e" id="1UKsNUU47fs" role="2OqNvi">
+                                          <node concept="37vLTw" id="1UKsNUU47ft" role="1BdPVh">
                                             <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
                                           </node>
                                         </node>
                                       </node>
-                                      <node concept="37vLTw" id="3J39X0ZdITT" role="37wK5m">
-                                        <ref role="3cqZAo" node="4yis6bBEVj3" resolve="jsonMapper" />
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbJ" id="1UKsNUU47fu" role="3cqZAp">
+                                    <node concept="3clFbC" id="1UKsNUU4DIX" role="3clFbw">
+                                      <node concept="37vLTw" id="1UKsNUU47f$" role="3uHU7B">
+                                        <ref role="3cqZAo" node="1UKsNUU47fl" resolve="contribution" />
+                                      </node>
+                                      <node concept="10Nm6u" id="1UKsNUU47f_" role="3uHU7w" />
+                                    </node>
+                                    <node concept="3clFbS" id="1UKsNUU47fA" role="3clFbx">
+                                      <node concept="2xdQw9" id="1UKsNUU47fN" role="3cqZAp">
+                                        <property role="2xdLsb" value="gZ5fksE/warn" />
+                                        <node concept="Xl_RD" id="1UKsNUU47fP" role="9lYJi">
+                                          <property role="Xl_RC" value="Skipping an MCP tool that a contribution returned as null" />
+                                        </node>
+                                      </node>
+                                      <node concept="3N13vt" id="1UKsNUU4W_p" role="3cqZAp" />
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbF" id="1UKsNUU47fB" role="3cqZAp">
+                                    <node concept="2OqwBi" id="1UKsNUU47fD" role="3clFbG">
+                                      <node concept="37vLTw" id="1UKsNUU47fG" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="5RzOk$jolRg" resolve="list" />
+                                      </node>
+                                      <node concept="TSZUe" id="1UKsNUU47fH" role="2OqNvi">
+                                        <node concept="2YIFZM" id="3J39X0ZdCjT" role="25WWJ7">
+                                          <ref role="37wK5l" to="sfyv:1mzXP19_Obq" resolve="wrap" />
+                                          <ref role="1Pybhc" to="sfyv:1mzXP19_F7F" resolve="ResultSizeGuard" />
+                                          <node concept="37vLTw" id="3J39X0ZenUN" role="37wK5m">
+                                            <ref role="3cqZAo" node="1UKsNUU47fl" resolve="contribution" />
+                                          </node>
+                                          <node concept="37vLTw" id="3J39X0ZdITT" role="37wK5m">
+                                            <ref role="3cqZAo" node="4yis6bBEVj3" resolve="jsonMapper" />
+                                          </node>
+                                        </node>
                                       </node>
                                     </node>
                                   </node>
@@ -1470,19 +1504,51 @@
                         <node concept="3clFbS" id="26_mWGn0mDv" role="2LFqv$">
                           <node concept="SfApY" id="26_mWGn0mDw" role="3cqZAp">
                             <node concept="3clFbS" id="26_mWGn0mDA" role="SfCbr">
-                              <node concept="3clFbF" id="26_mWGn0mDB" role="3cqZAp">
-                                <node concept="2OqwBi" id="26_mWGn0mDD" role="3clFbG">
-                                  <node concept="37vLTw" id="26_mWGn0mDG" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="26_mWGn0l4R" />
-                                  </node>
-                                  <node concept="TSZUe" id="26_mWGn0mDH" role="2OqNvi">
-                                    <node concept="2OqwBi" id="26_mWGn0mDJ" role="25WWJ7">
-                                      <node concept="2GrUjf" id="26_mWGn0mDM" role="2Oq$k0">
-                                        <ref role="2Gs0qQ" node="26_mWGn0mDt" />
+                              <node concept="9aQIb" id="1UKsNUU47fS" role="3cqZAp">
+                                <node concept="3clFbS" id="1UKsNUU47fU" role="9aQI4">
+                                  <node concept="3cpWs8" id="1UKsNUU47fV" role="3cqZAp">
+                                    <node concept="3cpWsn" id="1UKsNUU47fY" role="3cpWs9">
+                                      <property role="TrG5h" value="contribution" />
+                                      <node concept="3uibUv" id="1UKsNUU47g0" role="1tU5fm">
+                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
                                       </node>
-                                      <node concept="1Bd96e" id="26_mWGn0mDN" role="2OqNvi">
-                                        <node concept="37vLTw" id="26_mWGn0mDO" role="1BdPVh">
-                                          <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                      <node concept="2OqwBi" id="1UKsNUU47g1" role="33vP2m">
+                                        <node concept="2GrUjf" id="1UKsNUU47g4" role="2Oq$k0">
+                                          <ref role="2Gs0qQ" node="26_mWGn0mDt" resolve="func" />
+                                        </node>
+                                        <node concept="1Bd96e" id="1UKsNUU47g5" role="2OqNvi">
+                                          <node concept="37vLTw" id="1UKsNUU47g6" role="1BdPVh">
+                                            <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbJ" id="1UKsNUU47g7" role="3cqZAp">
+                                    <node concept="3clFbC" id="1UKsNUU54ag" role="3clFbw">
+                                      <node concept="37vLTw" id="1UKsNUU47gd" role="3uHU7B">
+                                        <ref role="3cqZAo" node="1UKsNUU47fY" resolve="contribution" />
+                                      </node>
+                                      <node concept="10Nm6u" id="1UKsNUU47ge" role="3uHU7w" />
+                                    </node>
+                                    <node concept="3clFbS" id="1UKsNUU47gf" role="3clFbx">
+                                      <node concept="2xdQw9" id="1UKsNUU47gs" role="3cqZAp">
+                                        <property role="2xdLsb" value="gZ5fksE/warn" />
+                                        <node concept="Xl_RD" id="1UKsNUU47gu" role="9lYJi">
+                                          <property role="Xl_RC" value="Skipping an MCP resource that a contribution returned as null" />
+                                        </node>
+                                      </node>
+                                      <node concept="3N13vt" id="1UKsNUU5qbD" role="3cqZAp" />
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbF" id="1UKsNUU47gg" role="3cqZAp">
+                                    <node concept="2OqwBi" id="1UKsNUU47gi" role="3clFbG">
+                                      <node concept="37vLTw" id="1UKsNUU47gl" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="26_mWGn0l4R" resolve="resources" />
+                                      </node>
+                                      <node concept="TSZUe" id="1UKsNUU47gm" role="2OqNvi">
+                                        <node concept="37vLTw" id="1UKsNUU47go" role="25WWJ7">
+                                          <ref role="3cqZAo" node="1UKsNUU47fY" resolve="contribution" />
                                         </node>
                                       </node>
                                     </node>
@@ -1555,19 +1621,49 @@
                         <node concept="3clFbS" id="26_mWGnGYjk" role="2LFqv$">
                           <node concept="SfApY" id="26_mWGnGYjl" role="3cqZAp">
                             <node concept="3clFbS" id="26_mWGnGYjr" role="SfCbr">
-                              <node concept="3clFbF" id="26_mWGnGYjs" role="3cqZAp">
-                                <node concept="2OqwBi" id="26_mWGnGYju" role="3clFbG">
-                                  <node concept="37vLTw" id="26_mWGnGYjx" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="26_mWGnGWM8" />
-                                  </node>
-                                  <node concept="TSZUe" id="26_mWGnGYjy" role="2OqNvi">
-                                    <node concept="2OqwBi" id="26_mWGnGYj$" role="25WWJ7">
-                                      <node concept="2GrUjf" id="26_mWGnGYjB" role="2Oq$k0">
-                                        <ref role="2Gs0qQ" node="26_mWGnGYji" />
+                              <node concept="9aQIb" id="1UKsNUU47gx" role="3cqZAp">
+                                <node concept="3clFbS" id="1UKsNUU47gz" role="9aQI4">
+                                  <node concept="3cpWs8" id="1UKsNUU47g$" role="3cqZAp">
+                                    <node concept="3cpWsn" id="1UKsNUU47gB" role="3cpWs9">
+                                      <property role="TrG5h" value="contribution" />
+                                      <node concept="17QB3L" id="1UKsNUU47gD" role="1tU5fm" />
+                                      <node concept="2OqwBi" id="1UKsNUU47gE" role="33vP2m">
+                                        <node concept="2GrUjf" id="1UKsNUU47gH" role="2Oq$k0">
+                                          <ref role="2Gs0qQ" node="26_mWGnGYji" resolve="func" />
+                                        </node>
+                                        <node concept="1Bd96e" id="1UKsNUU47gI" role="2OqNvi">
+                                          <node concept="37vLTw" id="1UKsNUU47gJ" role="1BdPVh">
+                                            <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                          </node>
+                                        </node>
                                       </node>
-                                      <node concept="1Bd96e" id="26_mWGnGYjC" role="2OqNvi">
-                                        <node concept="37vLTw" id="26_mWGnGYjD" role="1BdPVh">
-                                          <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbJ" id="1UKsNUU47gK" role="3cqZAp">
+                                    <node concept="3clFbC" id="1UKsNUU5_DK" role="3clFbw">
+                                      <node concept="37vLTw" id="1UKsNUU47gQ" role="3uHU7B">
+                                        <ref role="3cqZAo" node="1UKsNUU47gB" resolve="contribution" />
+                                      </node>
+                                      <node concept="10Nm6u" id="1UKsNUU47gR" role="3uHU7w" />
+                                    </node>
+                                    <node concept="3clFbS" id="1UKsNUU47gS" role="3clFbx">
+                                      <node concept="2xdQw9" id="1UKsNUU47h5" role="3cqZAp">
+                                        <property role="2xdLsb" value="gZ5fksE/warn" />
+                                        <node concept="Xl_RD" id="1UKsNUU47h7" role="9lYJi">
+                                          <property role="Xl_RC" value="Skipping MCP server instructions that a contribution returned as null" />
+                                        </node>
+                                      </node>
+                                      <node concept="3N13vt" id="1UKsNUU5U3Y" role="3cqZAp" />
+                                    </node>
+                                  </node>
+                                  <node concept="3clFbF" id="1UKsNUU47gT" role="3cqZAp">
+                                    <node concept="2OqwBi" id="1UKsNUU47gV" role="3clFbG">
+                                      <node concept="37vLTw" id="1UKsNUU47gY" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="26_mWGnGWM8" resolve="instructions" />
+                                      </node>
+                                      <node concept="TSZUe" id="1UKsNUU47gZ" role="2OqNvi">
+                                        <node concept="37vLTw" id="1UKsNUU47h1" role="25WWJ7">
+                                          <ref role="3cqZAo" node="1UKsNUU47gB" resolve="contribution" />
                                         </node>
                                       </node>
                                     </node>
@@ -2839,8 +2935,8 @@
           <node concept="3clFbT" id="26_mWGmmCxU" role="3cqZAk" />
         </node>
       </node>
-      <node concept="3Tm6S6" id="26_mWGmmCxV" role="1B3o_S" />
       <node concept="10P_77" id="26_mWGmmCxW" role="3clF45" />
+      <node concept="3Tm1VV" id="1UKsNUU1wLw" role="1B3o_S" />
     </node>
   </node>
   <node concept="sE7Ow" id="3wOqysq7LLo">
