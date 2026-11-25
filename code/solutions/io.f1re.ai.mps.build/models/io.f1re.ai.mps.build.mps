@@ -478,6 +478,16 @@
             <ref role="3bR37D" node="5RzOk$jslq7" resolve="io.f1re.ai.mps.mcp" />
           </node>
         </node>
+        <node concept="1SiIV0" id="Y0qizJGfgJ" role="3bR37C">
+          <node concept="3bR9La" id="Y0qizJGfgK" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="Y0qizJGfgL" role="3bR37C">
+          <node concept="3bR9La" id="Y0qizJGfgM" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L2N" resolve="jetbrains.mps.baseLanguage.tuples.runtime" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="1ooV1OtUs2D" role="2G$12L">
         <property role="BnDLt" value="true" />
