@@ -30,6 +30,7 @@
     <import index="o4m9" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:tools.jackson.databind.json(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="18ew" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.util(MPS.Core/)" />
     <import index="i5cy" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.concurrent.atomic(JDK/)" />
+    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.utils.plugin)" />
   </imports>
   <registry>
     <language id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin">
@@ -1321,15 +1322,22 @@
                               <node concept="3$u5V9" id="5RzOk$jrsMA" role="2OqNvi">
                                 <node concept="1bVj0M" id="5RzOk$jrsMC" role="23t8la">
                                   <node concept="3clFbS" id="5RzOk$jrsMD" role="1bW5cS">
-                                    <node concept="3clFbF" id="5RzOk$jrusG" role="3cqZAp">
-                                      <node concept="2OqwBi" id="5RzOk$jrvrR" role="3clFbG">
-                                        <node concept="37vLTw" id="5RzOk$jrusF" role="2Oq$k0">
-                                          <ref role="3cqZAo" node="5RzOk$jrsME" resolve="func" />
-                                        </node>
-                                        <node concept="1Bd96e" id="5RzOk$jrzeC" role="2OqNvi">
-                                          <node concept="37vLTw" id="5RzOk$jrzVy" role="1BdPVh">
-                                            <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                    <node concept="3clFbF" id="3iYc200X4pd" role="3cqZAp">
+                                      <node concept="2YIFZM" id="3iYc200X7lP" role="3clFbG">
+                                        <ref role="37wK5l" to="sfyv:1mzXP19_Obq" resolve="wrap" />
+                                        <ref role="1Pybhc" to="sfyv:1mzXP19_F7F" resolve="ResultSizeGuard" />
+                                        <node concept="2OqwBi" id="5RzOk$jrvrR" role="37wK5m">
+                                          <node concept="37vLTw" id="5RzOk$jrusF" role="2Oq$k0">
+                                            <ref role="3cqZAo" node="5RzOk$jrsME" resolve="func" />
                                           </node>
+                                          <node concept="1Bd96e" id="5RzOk$jrzeC" role="2OqNvi">
+                                            <node concept="37vLTw" id="5RzOk$jrzVy" role="1BdPVh">
+                                              <ref role="3cqZAo" node="urMXpvIf0R" resolve="project" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node concept="37vLTw" id="3iYc200Xef8" role="37wK5m">
+                                          <ref role="3cqZAo" node="4yis6bBEVj3" resolve="jsonMapper" />
                                         </node>
                                       </node>
                                     </node>
