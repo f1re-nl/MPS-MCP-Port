@@ -33,18 +33,21 @@ plugins {
 }
 
 // Published as io.f1re.ai.mps:mcp-server:<version>@zip. The publish workflow
-// passes the release version (-Pversion=2024.1.6.<n>); local builds are
-// snapshots of the MPS version this branch targets.
+// passes the release version (-Pversion=<mpsVersion>.<n>, from the tag);
+// local builds are snapshots of the MPS version this branch targets.
 group = 'io.f1re.ai.mps'
 if (version == 'unspecified') {
-    version = '2024.1.6-SNAPSHOT'
+    version = "${mpsVersion}-SNAPSHOT"
+} else if (!version.toString().startsWith("${mpsVersion}.")) {
+    // A tag pushed on another version branch's commit would otherwise publish
+    // that plugin under the wrong MPS version.
+    throw new GradleException("Version ${version} does not match this branch's MPS ${mpsVersion}: tag releases as v${mpsVersion}.<n>")
 }
 
 import de.itemis.mps.gradle.tasks.MpsGenerate
 import de.itemis.mps.gradle.RunAntScript
 
 ext {
-    mpsVersion = '2024.1.6'
     mpsHomeDir = file("$buildDir/mps")
     artifactsDir = file("$buildDir/artifacts")
 
@@ -152,7 +155,15 @@ tasks.register('testMps', RunAntScript) {
     // <launchtests> forks MPS with this classpath, so it takes jdom from MPS's
     // own util-8.jar: the older jdomForAnt jar shadows it and MPS fails to
     // start (NoSuchMethodError on org.jdom.Element).
-    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files("$mpsHomeDir/lib/util-8.jar")
+    // util-8.jar carries org.jdom in MPS 2024.1.6, 2025.1.3 and 2026.1.1; fail
+    // clearly if another MPS version moves it, rather than in the forked MPS.
+    def mpsUtilJar = file("$mpsHomeDir/lib/util-8.jar")
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files(mpsUtilJar)
+    doFirst {
+        if (!mpsUtilJar.exists()) {
+            throw new GradleException("MPS ${mpsVersion} has no ${mpsUtilJar}; testMps needs the jar that carries org.jdom in this MPS version")
+        }
+    }
 }
 
 tasks.named('check') {
