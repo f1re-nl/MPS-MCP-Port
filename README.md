@@ -28,8 +28,11 @@ points for tools, resources and instructions, and troubleshooting.
 
 ## Publishing and depending on the server
 
-Pushing a tag `v<version>` (for example `v2024.1.6.1`) runs the tests and publishes the plugin zip
-to GitHub Packages as `io.f1re.ai.mps:mcp-server:<version>@zip`. The zip holds the `MpsMcpBackport`
+Each version branch builds against the MPS version in its `gradle.properties` (`mpsVersion`), the
+only build setting that differs between branches. Pushing a tag `v<mpsVersion>.<n>` on that branch
+(for example `v2024.1.6.1`) runs the tests and publishes the plugin zip to GitHub Packages as
+`io.f1re.ai.mps:mcp-server:<mpsVersion>.<n>@zip`; the build rejects a tag that does not start with
+the branch's `mpsVersion`. The zip holds the `MpsMcpBackport`
 plugin folder, including `scripts/mcp-bridge.js`.
 
 GitHub Packages needs a token even to download. Each user creates their own classic personal access

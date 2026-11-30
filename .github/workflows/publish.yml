@@ -1,8 +1,10 @@
 name: Publish the MCP server
 
-# Pushing a tag v<version> (e.g. v2024.1.6.1) builds, tests and publishes
-# io.f1re.ai.mps:mcp-server:<version> to GitHub Packages. Versions are
-# immutable there, so every release needs a new tag.
+# Pushing a tag v<mpsVersion>.<n> (e.g. v2024.1.6.1) on a version branch builds,
+# tests and publishes io.f1re.ai.mps:mcp-server:<mpsVersion>.<n> to GitHub
+# Packages. The build refuses a tag whose version does not start with the
+# branch's mpsVersion (gradle.properties). Versions are immutable there, so
+# every release needs a new tag.
 on:
   push:
     tags: [ "v*" ]
