@@ -34633,11 +34633,11 @@
                                                 <ref role="37wK5l" to="dush:~PersistenceFacade.asString(org.jetbrains.mps.openapi.module.SModuleReference)" resolve="asString" />
                                                 <node concept="2OqwBi" id="4ZsewflYvTO" role="37wK5m">
                                                   <node concept="2OqwBi" id="5giq1vhLsDQ" role="2Oq$k0">
-                                                    <node concept="37vLTw" id="5giq1vhLoF3" role="2Oq$k0">
-                                                      <ref role="3cqZAo" node="5giq1vhJVjn" resolve="mr" />
-                                                    </node>
                                                     <node concept="liA8E" id="5giq1vhLBdH" role="2OqNvi">
                                                       <ref role="37wK5l" to="upz5:vUyTRnKaZr" resolve="_0" />
+                                                    </node>
+                                                    <node concept="37vLTw" id="5giq1vhLoF3" role="2Oq$k0">
+                                                      <ref role="3cqZAo" node="5giq1vhJVjn" resolve="mr" />
                                                     </node>
                                                   </node>
                                                   <node concept="liA8E" id="4ZsewflYvTP" role="2OqNvi">
