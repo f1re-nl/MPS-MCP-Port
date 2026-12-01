@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="io.f1re.ai.mps.mcp.test.runtime" uuid="03e5b3b6-cf44-4116-bf0a-09c2acfd9bf5" moduleVersion="0" compileInMPS="false">
+<solution name="io.f1re.ai.mps.mcp.test.runtime" uuid="03e5b3b6-cf44-4116-bf0a-09c2acfd9bf5" moduleVersion="0" compileInMPS="true">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot location="models" />
     </modelRoot>
   </models>
   <facets>
-    <facet type="java" compile="mps" classes="mps" ext="no">
+    <facet type="java" compile="mps" classes="mps" ext="no" languageLevel="JAVA_10">
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
   </facets>
