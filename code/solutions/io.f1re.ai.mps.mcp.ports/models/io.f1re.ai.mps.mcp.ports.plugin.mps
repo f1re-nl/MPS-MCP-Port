@@ -1177,7 +1177,7 @@
             </node>
             <node concept="2YIFZM" id="6CwkNK26JHf" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
               <node concept="37vLTw" id="5nWn_qyNG9c" role="37wK5m">
                 <ref role="3cqZAo" node="5nWn_qyNFW$" resolve="jsonOrPath" />
               </node>
@@ -1953,9 +1953,9 @@
           </node>
           <node concept="3clFbS" id="5nWn_qyNN4s" role="3clFbx">
             <node concept="3cpWs6" id="5nWn_qyNN4t" role="3cqZAp">
-              <node concept="2YIFZM" id="5nWn_qyNN74" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <node concept="2YIFZM" id="1nDQJ8nWp73" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qyCDxB" resolve="resolveNodeReference" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="5nWn_qyNN75" role="37wK5m">
                   <ref role="3cqZAo" node="5nWn_qyNN40" resolve="repository" />
                 </node>
@@ -1972,9 +1972,9 @@
             <node concept="3uibUv" id="5nWn_qyNN4z" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="5nWn_qyNN79" role="33vP2m">
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <node concept="2YIFZM" id="1nDQJ8nWp7b" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCMpl" resolve="resolveNodeReference" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="5nWn_qyNN7a" role="37wK5m">
                 <ref role="3cqZAo" node="5nWn_qyNN3Y" resolve="mpsProject" />
               </node>
@@ -2000,9 +2000,9 @@
           </node>
         </node>
         <node concept="3cpWs6" id="5nWn_qyNN4J" role="3cqZAp">
-          <node concept="2YIFZM" id="5nWn_qyNN7e" role="3cqZAk">
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+          <node concept="2YIFZM" id="1nDQJ8nWp74" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyCDxB" resolve="resolveNodeReference" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="5nWn_qyNN7f" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qyNN40" resolve="repository" />
             </node>
@@ -2708,9 +2708,9 @@
                     <node concept="37vLTw" id="5nWn_qyO8ms" role="37vLTJ">
                       <ref role="3cqZAo" node="5nWn_qyO8lY" resolve="targetRef" />
                     </node>
-                    <node concept="2YIFZM" id="5nWn_qyO8q4" role="37vLTx">
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <node concept="2YIFZM" id="1nDQJ8nWp75" role="37vLTx">
                       <ref role="37wK5l" to="sfyv:5nWn_qyCDxB" resolve="resolveNodeReference" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="5nWn_qyO8q5" role="37wK5m">
                         <ref role="3cqZAo" node="5nWn_qyO8ls" resolve="repository" />
                       </node>
@@ -2728,9 +2728,9 @@
                   <node concept="37vLTw" id="5nWn_qyO8mk" role="37vLTJ">
                     <ref role="3cqZAo" node="5nWn_qyO8lY" resolve="targetRef" />
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JER" role="37vLTx">
+                  <node concept="2YIFZM" id="1nDQJ8nWp7h" role="37vLTx">
                     <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="5nWn_qyO8qa" role="37wK5m">
                       <ref role="3cqZAo" node="5nWn_qyO8lM" resolve="mpsProject" />
                     </node>
@@ -3272,9 +3272,9 @@
                     </node>
                     <node concept="10Nm6u" id="5nWn_qyOejO" role="3uHU7w" />
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JFi" role="3K4E3e">
+                  <node concept="2YIFZM" id="1nDQJ8nWp7S" role="3K4E3e">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="5nWn_qyOeA4" role="37wK5m">
                       <ref role="3cqZAo" node="5nWn_qyOeiW" resolve="mpsProject" />
                     </node>
@@ -3282,9 +3282,9 @@
                       <ref role="3cqZAo" node="5nWn_qyOej5" resolve="conceptRef" />
                     </node>
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JF8" role="3K4GZi">
+                  <node concept="2YIFZM" id="1nDQJ8nWp7F" role="3K4GZi">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="2OqwBi" id="5nWn_qyOf_Q" role="37wK5m">
                       <node concept="37vLTw" id="5nWn_qyOfrL" role="2Oq$k0">
                         <ref role="3cqZAo" node="5nWn_qyOeiN" resolve="model" />
@@ -3370,9 +3370,9 @@
                     </node>
                     <node concept="10Nm6u" id="5nWn_qyOekq" role="3uHU7w" />
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JFj" role="3K4E3e">
+                  <node concept="2YIFZM" id="1nDQJ8nWp7T" role="3K4E3e">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="5nWn_qyOeAi" role="37wK5m">
                       <ref role="3cqZAo" node="5nWn_qyOeiW" resolve="mpsProject" />
                     </node>
@@ -3380,9 +3380,9 @@
                       <ref role="3cqZAo" node="5nWn_qyOeiZ" resolve="conceptName" />
                     </node>
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JF9" role="3K4GZi">
+                  <node concept="2YIFZM" id="1nDQJ8nWp7G" role="3K4GZi">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="2OqwBi" id="5nWn_qyOfA1" role="37wK5m">
                       <node concept="37vLTw" id="5nWn_qyOfs5" role="2Oq$k0">
                         <ref role="3cqZAo" node="5nWn_qyOeiN" resolve="model" />
@@ -9388,7 +9388,7 @@
                     <node concept="1pGfFk" id="5nWn_qyQKs6" role="2ShVmc">
                       <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                       <node concept="2YIFZM" id="5nWn_qyQLds" role="37wK5m">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                         <node concept="Xl_RD" id="5nWn_qyQLdt" role="37wK5m">
                           <property role="Xl_RC" value="Parameter 'models' is missing for scope 'models'" />
@@ -9436,9 +9436,9 @@
                     <node concept="3uibUv" id="5nWn_qyQKm3" role="1tU5fm">
                       <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JFT" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nWp8D" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyGWr3" resolve="resolveModelPreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="5nWn_qyQKsi" role="37wK5m">
                         <ref role="3cqZAo" node="5nWn_qyQKkF" resolve="mpsProject" />
                       </node>
@@ -9505,7 +9505,7 @@
                     <node concept="1pGfFk" id="5nWn_qyQKsJ" role="2ShVmc">
                       <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                       <node concept="2YIFZM" id="5nWn_qyQLk3" role="37wK5m">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                         <node concept="3cpWs3" id="5nWn_qyQLk4" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyQLk5" role="3uHU7B">
@@ -9596,7 +9596,7 @@
                     <node concept="1pGfFk" id="5nWn_qyQK$4" role="2ShVmc">
                       <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                       <node concept="2YIFZM" id="5nWn_qyQLkb" role="37wK5m">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                         <node concept="Xl_RD" id="5nWn_qyQLkc" role="37wK5m">
                           <property role="Xl_RC" value="Parameter 'modules' is missing for scope 'modules'" />
@@ -9644,9 +9644,9 @@
                     <node concept="3uibUv" id="5nWn_qyQKnb" role="1tU5fm">
                       <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JG1" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nXHEU" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="5nWn_qyQK$g" role="37wK5m">
                         <ref role="3cqZAo" node="5nWn_qyQKkF" resolve="mpsProject" />
                       </node>
@@ -9713,7 +9713,7 @@
                     <node concept="1pGfFk" id="5nWn_qyQK$H" role="2ShVmc">
                       <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                       <node concept="2YIFZM" id="5nWn_qyQLqM" role="37wK5m">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                         <node concept="3cpWs3" id="5nWn_qyQLqN" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyQLqO" role="3uHU7B">
@@ -9804,7 +9804,7 @@
                     <node concept="1pGfFk" id="5nWn_qyQKG2" role="2ShVmc">
                       <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                       <node concept="2YIFZM" id="5nWn_qyQLqU" role="37wK5m">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                         <node concept="Xl_RD" id="5nWn_qyQLqV" role="37wK5m">
                           <property role="Xl_RC" value="Parameter 'roots' is missing for scope 'roots'" />
@@ -9872,9 +9872,9 @@
                     <node concept="3uibUv" id="5nWn_qyQKop" role="1tU5fm">
                       <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JES" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nWp7i" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="5nWn_qyQKGk" role="37wK5m">
                         <ref role="3cqZAo" node="5nWn_qyQKkF" resolve="mpsProject" />
                       </node>
@@ -9925,7 +9925,7 @@
                         <node concept="1pGfFk" id="5nWn_qyQKGD" role="2ShVmc">
                           <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
                           <node concept="2YIFZM" id="5nWn_qyQLrb" role="37wK5m">
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                             <node concept="3cpWs3" id="5nWn_qyQLrc" role="37wK5m">
                               <node concept="3cpWs3" id="5nWn_qyQLrd" role="3uHU7B">
@@ -10036,7 +10036,7 @@
             <node concept="1pGfFk" id="5nWn_qyQKLz" role="2ShVmc">
               <ref role="37wK5l" node="5nWn_qyNFVh" resolve="AbstractNodeOps.SearchScopeResolution.Err" />
               <node concept="2YIFZM" id="5nWn_qyQLvL" role="37wK5m">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                 <node concept="3cpWs3" id="5nWn_qyQLvM" role="37wK5m">
                   <node concept="Xl_RD" id="5nWn_qyQLvN" role="3uHU7B">
@@ -10929,9 +10929,9 @@
             <node concept="3uibUv" id="4Zsewfm3h$S" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGs" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFq" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm3hZX" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm3h$D" resolve="mpsProject" />
               </node>
@@ -11089,7 +11089,7 @@
           <node concept="3clFbS" id="4Zsewfm3h_R" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3h_S" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i0p" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="3cpWs3" id="4Zsewfm3i0q" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm3i0r" role="3uHU7B">
@@ -11251,7 +11251,7 @@
                 <node concept="3clFbS" id="4Zsewfm3hBf" role="3clFbx">
                   <node concept="3cpWs6" id="4Zsewfm3hBg" role="3cqZAp">
                     <node concept="2YIFZM" id="4Zsewfm3i12" role="3cqZAk">
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                       <node concept="3cpWs3" id="4Zsewfm3i13" role="37wK5m">
                         <node concept="3cpWs3" id="4Zsewfm3i14" role="3uHU7B">
@@ -11338,7 +11338,7 @@
               <node concept="3clFbS" id="4Zsewfm3hAJ" role="3clFbx">
                 <node concept="3cpWs6" id="4Zsewfm3hAK" role="3cqZAp">
                   <node concept="2YIFZM" id="4Zsewfm3i1o" role="3cqZAk">
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                     <node concept="2OqwBi" id="4Zsewfm3i1p" role="37wK5m">
                       <node concept="1eOMI4" id="4Zsewfm3i1q" role="2Oq$k0">
@@ -11390,7 +11390,7 @@
             <node concept="3clFbS" id="4Zsewfm3hBL" role="1zc67A">
               <node concept="3cpWs6" id="4Zsewfm3hBM" role="3cqZAp">
                 <node concept="2YIFZM" id="4Zsewfm3i1$" role="3cqZAk">
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
                   <node concept="2OqwBi" id="4Zsewfm3iJG" role="37wK5m">
                     <node concept="37vLTw" id="4Zsewfm3ie4" role="2Oq$k0">
@@ -11475,7 +11475,7 @@
             <node concept="3clFbS" id="4Zsewfm3hCj" role="1zc67A">
               <node concept="3cpWs6" id="4Zsewfm3hCk" role="3cqZAp">
                 <node concept="2YIFZM" id="4Zsewfm3i1W" role="3cqZAk">
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                   <node concept="3cpWs3" id="4Zsewfm3i1X" role="37wK5m">
                     <node concept="Xl_RD" id="4Zsewfm3i1Y" role="3uHU7B">
@@ -11546,7 +11546,7 @@
           <node concept="3clFbS" id="4Zsewfm3hCz" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hC$" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i25" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm3i26" role="37wK5m">
                   <property role="Xl_RC" value="Failed to instantiate child node from JSON" />
@@ -11931,9 +11931,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfm3hEq" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFw" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp88" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfm3i3Y" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfm3h_i" resolve="model" />
             </node>
@@ -11946,7 +11946,7 @@
             <node concept="1rXfSq" id="4Zsewfm3i42" role="37wK5m">
               <ref role="37wK5l" node="5nWn_qyOT5W" resolve="withFixReferencesInfo" />
               <node concept="2YIFZM" id="4Zsewfm3iqJ" role="37wK5m">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qyL8bY" resolve="nodeInfoJsonObjectWithIndex" />
                 <node concept="37vLTw" id="4Zsewfm3iqK" role="37wK5m">
                   <ref role="3cqZAo" node="4Zsewfm3hC1" resolve="newChild" />
@@ -12006,9 +12006,9 @@
             <node concept="3uibUv" id="4Zsewfm3hEO" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGt" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFr" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm3i4c" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm3hED" resolve="mpsProject" />
               </node>
@@ -12119,7 +12119,7 @@
           <node concept="3clFbS" id="4Zsewfm3hFw" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hFx" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i4k" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="3cpWs3" id="4Zsewfm3i4l" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm3i4m" role="3uHU7B">
@@ -12170,7 +12170,7 @@
           <node concept="3clFbS" id="4Zsewfm3hFO" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hFP" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i4z" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm3i4$" role="37wK5m">
                   <property role="Xl_RC" value="Node has no containment link" />
@@ -12198,7 +12198,7 @@
             <node concept="3clFbS" id="4Zsewfm3hGa" role="1zc67A">
               <node concept="3cpWs6" id="4Zsewfm3hGb" role="3cqZAp">
                 <node concept="2YIFZM" id="4Zsewfm3i4E" role="3cqZAk">
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
                   <node concept="2OqwBi" id="4Zsewfm3iLF" role="37wK5m">
                     <node concept="37vLTw" id="4Zsewfm3iro" role="2Oq$k0">
@@ -12283,7 +12283,7 @@
             <node concept="3clFbS" id="4Zsewfm3hGG" role="1zc67A">
               <node concept="3cpWs6" id="4Zsewfm3hGH" role="3cqZAp">
                 <node concept="2YIFZM" id="4Zsewfm3i52" role="3cqZAk">
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                   <node concept="3cpWs3" id="4Zsewfm3i53" role="37wK5m">
                     <node concept="Xl_RD" id="4Zsewfm3i54" role="3uHU7B">
@@ -12354,7 +12354,7 @@
           <node concept="3clFbS" id="4Zsewfm3hGW" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hGX" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i5b" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm3i5c" role="37wK5m">
                   <property role="Xl_RC" value="Failed to instantiate new child node from JSON" />
@@ -12599,9 +12599,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfm3hI1" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFx" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp89" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfm3i6z" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfm3hFe" resolve="model" />
             </node>
@@ -12614,7 +12614,7 @@
             <node concept="1rXfSq" id="4Zsewfm3i6B" role="37wK5m">
               <ref role="37wK5l" node="5nWn_qyOT5W" resolve="withFixReferencesInfo" />
               <node concept="2YIFZM" id="4Zsewfm3i_2" role="37wK5m">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
                 <node concept="37vLTw" id="4Zsewfm3i_3" role="37wK5m">
                   <ref role="3cqZAo" node="4Zsewfm3hFn" resolve="parent" />
@@ -12668,9 +12668,9 @@
             <node concept="3uibUv" id="4Zsewfm3hIp" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGu" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFs" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm3i6L" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm3hIg" resolve="mpsProject" />
               </node>
@@ -12781,7 +12781,7 @@
           <node concept="3clFbS" id="4Zsewfm3hJ5" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hJ6" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i6T" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="3cpWs3" id="4Zsewfm3i6U" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm3i6V" role="3uHU7B">
@@ -12821,7 +12821,7 @@
           <node concept="3clFbS" id="4Zsewfm3hJl" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm3hJm" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm3i78" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm3i79" role="37wK5m">
                   <property role="Xl_RC" value="Node has no containment link" />
@@ -12921,9 +12921,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfm3hJP" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFy" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8a" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfm3i7F" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfm3hIN" resolve="model" />
             </node>
@@ -12934,7 +12934,7 @@
             <ref role="37wK5l" to="sfyv:5nWn_qy_8PL" resolve="okJson" />
             <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
             <node concept="2YIFZM" id="4Zsewfm3iHt" role="37wK5m">
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
               <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
               <node concept="37vLTw" id="4Zsewfm3iHu" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm3hIW" resolve="parent" />
@@ -13041,7 +13041,7 @@
                 <node concept="3clFbS" id="4Zsewfm3hL0" role="9aQI4">
                   <node concept="3cpWs6" id="4Zsewfm3hL1" role="3cqZAp">
                     <node concept="2YIFZM" id="4Zsewfm3i7N" role="3cqZAk">
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                       <node concept="Xl_RD" id="4Zsewfm3i7O" role="37wK5m">
                         <property role="Xl_RC" value="Invalid parameters for child update" />
@@ -13774,9 +13774,9 @@
             <node concept="3uibUv" id="4Zsewfm4ztd" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGv" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFt" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm4zzh" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm4zt2" resolve="mpsProject" />
               </node>
@@ -13934,7 +13934,7 @@
           <node concept="3clFbS" id="4Zsewfm4zuc" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm4zud" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm4zzH" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="3cpWs3" id="4Zsewfm4zzI" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm4zzJ" role="3uHU7B">
@@ -14265,9 +14265,9 @@
                       </node>
                     </node>
                     <node concept="3clFbF" id="4Zsewfm4zvX" role="3cqZAp">
-                      <node concept="2YIFZM" id="6CwkNK26JFz" role="3clFbG">
+                      <node concept="2YIFZM" id="1nDQJ8nWp8b" role="3clFbG">
                         <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                         <node concept="37vLTw" id="4Zsewfm4z$I" role="37wK5m">
                           <ref role="3cqZAo" node="4Zsewfm4ztB" resolve="model" />
                         </node>
@@ -14275,7 +14275,7 @@
                     </node>
                     <node concept="3cpWs6" id="4Zsewfm4zw0" role="3cqZAp">
                       <node concept="2YIFZM" id="4Zsewfm4z$L" role="3cqZAk">
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                         <node concept="37vLTw" id="4Zsewfm4z$M" role="37wK5m">
                           <ref role="3cqZAo" node="4Zsewfm4zvK" resolve="detail" />
@@ -14295,9 +14295,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfm4zwb" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JF$" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8c" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfm4z$T" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfm4ztB" resolve="model" />
             </node>
@@ -14332,7 +14332,7 @@
                     <ref role="3cqZAo" node="4Zsewfm4zwe" resolve="info" />
                   </node>
                   <node concept="2YIFZM" id="4Zsewfm4z$W" role="37vLTx">
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
                     <node concept="37vLTw" id="4Zsewfm4z$X" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm4ztu" resolve="node" />
@@ -14351,7 +14351,7 @@
                 <node concept="1rXfSq" id="4Zsewfm4zws" role="37vLTx">
                   <ref role="37wK5l" node="5nWn_qyOT5W" resolve="withFixReferencesInfo" />
                   <node concept="2YIFZM" id="4Zsewfm4z_0" role="37wK5m">
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
                     <node concept="37vLTw" id="4Zsewfm4z_1" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm4ztu" resolve="node" />
@@ -14983,7 +14983,7 @@
           <node concept="3clFbS" id="4Zsewfm5MQ2" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm5MQ3" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm5NnT" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm5NnU" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'conceptRef' is missing" />
@@ -15266,7 +15266,7 @@
               <node concept="3clFbS" id="4Zsewfm5MRF" role="3clFbx">
                 <node concept="3cpWs6" id="4Zsewfm5MRG" role="3cqZAp">
                   <node concept="2YIFZM" id="4Zsewfm5NoU" role="3cqZAk">
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                     <node concept="Xl_RD" id="4Zsewfm5NoV" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'propertyFilter' must be an object {\&quot;name\&quot;: \&quot;&lt;propertyName&gt;\&quot;, \&quot;value\&quot;: \&quot;&lt;expectedValue&gt;\&quot;}" />
@@ -15328,9 +15328,9 @@
             <node concept="3uibUv" id="4Zsewfm5MS0" role="1tU5fm">
               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JFk" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7U" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm5Np5" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm5MPM" resolve="mpsProject" />
               </node>
@@ -15350,7 +15350,7 @@
           <node concept="3clFbS" id="4Zsewfm5MS9" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm5MSa" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm5Np9" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                 <node concept="3cpWs3" id="4Zsewfm5Npa" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm5Npb" role="3uHU7B">
@@ -15840,7 +15840,7 @@
           <node concept="3clFbS" id="4Zsewfm5MUZ" role="3clFbx">
             <node concept="3cpWs6" id="4Zsewfm5MV0" role="3cqZAp">
               <node concept="2YIFZM" id="4Zsewfm5NzF" role="3cqZAk">
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
                 <node concept="Xl_RD" id="4Zsewfm5NzG" role="37wK5m">
                   <property role="Xl_RC" value="Operation canceled" />
@@ -15971,7 +15971,7 @@
                 <node concept="liA8E" id="4Zsewfm5NQ6" role="2OqNvi">
                   <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                   <node concept="2YIFZM" id="4Zsewfm5NSi" role="37wK5m">
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <ref role="37wK5l" to="sfyv:5nWn_qyL8bO" resolve="nodeInfoJson" />
                     <node concept="37vLTw" id="4Zsewfm5NSj" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm5MVK" resolve="node" />
@@ -15997,7 +15997,7 @@
         </node>
         <node concept="3cpWs6" id="4Zsewfm5MVR" role="3cqZAp">
           <node concept="2YIFZM" id="4Zsewfm5N$h" role="3cqZAk">
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <ref role="37wK5l" to="sfyv:5nWn_qyMn0e" resolve="finalizeResult" />
             <node concept="2OqwBi" id="4Zsewfm5NSt" role="37wK5m">
               <node concept="37vLTw" id="4Zsewfm5NQn" role="2Oq$k0">
@@ -18204,7 +18204,7 @@
                         <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                         <node concept="2YIFZM" id="6CwkNK26JEl" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8Sy" resolve="invalidReference" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="3cpWs3" id="5nWn_qyBM7K" role="37wK5m">
                             <node concept="3cpWs3" id="5nWn_qyBM7L" role="3uHU7B">
                               <node concept="3cpWs3" id="5nWn_qyBM7M" role="3uHU7B">
@@ -18364,7 +18364,7 @@
                       <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                       <node concept="2YIFZM" id="6CwkNK26JAs" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyBM8z" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyBM8$" role="3uHU7B">
                             <node concept="Xl_RD" id="5nWn_qyBM8_" role="3uHU7B">
@@ -18407,7 +18407,7 @@
                       <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                       <node concept="2YIFZM" id="6CwkNK26JAt" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyBM8I" role="37wK5m">
                           <node concept="Xl_RD" id="5nWn_qyBM8J" role="3uHU7B">
                             <property role="Xl_RC" value="Target directory does not exist or is not a directory: " />
@@ -18485,7 +18485,7 @@
                   <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                   <node concept="2YIFZM" id="6CwkNK26JAu" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyBM9m" role="37wK5m">
                       <property role="Xl_RC" value="No 'targetDirectory' was provided and the open MPS project has no base path to derive one from. Pass 'targetDirectory' explicitly." />
                     </node>
@@ -18518,7 +18518,7 @@
                     <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                     <node concept="2YIFZM" id="6CwkNK26JAv" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="5nWn_qyBM9t" role="37wK5m">
                         <node concept="3cpWs3" id="5nWn_qyBM9u" role="3uHU7B">
                           <node concept="3cpWs3" id="5nWn_qyBM9v" role="3uHU7B">
@@ -18612,7 +18612,7 @@
                   <ref role="37wK5l" node="5nWn_qyBJaz" resolve="JetBrainsMPSInitMcpToolset.Err" />
                   <node concept="2YIFZM" id="6CwkNK26JAw" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qyBMa8" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qyBMa9" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qyBMaa" role="3uHU7B">
@@ -21820,9 +21820,9 @@
                             <node concept="3uibUv" id="4jrJNj04ep1" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGh" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFf" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj04ep3" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj04aC5" resolve="mpsProject" />
                               </node>
@@ -21909,7 +21909,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JD_" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj04epB" role="37wK5m">
                                       <node concept="Xl_RD" id="4jrJNj04epC" role="3uHU7B">
                                         <property role="Xl_RC" value="Model is not editable or doesn't support imports: " />
@@ -21962,7 +21962,7 @@
                                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                     <node concept="2YIFZM" id="6CwkNK26JDA" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="3cpWs3" id="4jrJNj04epV" role="37wK5m">
                                         <node concept="Xl_RD" id="4jrJNj04epW" role="3uHU7B">
                                           <property role="Xl_RC" value="Invalid target model reference: " />
@@ -22184,7 +22184,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JDB" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="2OqwBi" id="4jrJNj04erj" role="37wK5m">
                         <node concept="37vLTw" id="4jrJNj04eb5" role="2Oq$k0">
                           <ref role="3cqZAo" node="4jrJNj04aEm" resolve="e" />
@@ -22429,7 +22429,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAx" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4jrJNj04dsb" role="37wK5m">
                       <node concept="3cpWs3" id="4jrJNj04dsc" role="3uHU7B">
                         <node concept="Xl_RD" id="4jrJNj04dsd" role="3uHU7B">
@@ -22487,9 +22487,9 @@
                             <node concept="3uibUv" id="4jrJNj04erS" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGi" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFg" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj04erU" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj04aE2" resolve="mpsProject" />
                               </node>
@@ -22576,7 +22576,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JDC" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj04esu" role="37wK5m">
                                       <node concept="Xl_RD" id="4jrJNj04esv" role="3uHU7B">
                                         <property role="Xl_RC" value="Model is not editable or doesn't support imports: " />
@@ -22665,9 +22665,9 @@
                                 <node concept="3uibUv" id="4jrJNj04esW" role="1tU5fm">
                                   <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JFU" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nWp8E" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyGWr3" resolve="resolveModelPreferringProject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="4jrJNj04esY" role="37wK5m">
                                     <ref role="3cqZAo" node="4jrJNj04aE2" resolve="mpsProject" />
                                   </node>
@@ -22691,7 +22691,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JAy" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4jrJNj04et9" role="37wK5m">
                                           <node concept="Xl_RD" id="4jrJNj04eta" role="3uHU7B">
                                             <property role="Xl_RC" value="Target model not found: " />
@@ -23764,9 +23764,9 @@
                             <node concept="3uibUv" id="4jrJNj04Ipu" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGj" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFh" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj04Ipw" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj04HUk" resolve="mpsProject" />
                               </node>
@@ -23853,7 +23853,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JDD" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj04Iq4" role="37wK5m">
                                       <node concept="Xl_RD" id="4jrJNj04Iq5" role="3uHU7B">
                                         <property role="Xl_RC" value="Model is not editable or doesn't support used languages: " />
@@ -24018,7 +24018,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JAz" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4jrJNj04Ir7" role="37wK5m">
                                           <node concept="Xl_RD" id="4jrJNj04Ir8" role="3uHU7B">
                                             <property role="Xl_RC" value="Language not found in model's used languages: " />
@@ -24337,7 +24337,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JA$" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4jrJNj04It7" role="37wK5m">
                                           <node concept="Xl_RD" id="4jrJNj04It8" role="3uHU7B">
                                             <property role="Xl_RC" value="Devkit not found in model's used devkits: " />
@@ -24470,7 +24470,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JA_" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="4jrJNj04ItT" role="37wK5m">
                                   <node concept="3cpWs3" id="4jrJNj04ItU" role="3uHU7B">
                                     <node concept="Xl_RD" id="4jrJNj04ItV" role="3uHU7B">
@@ -24607,7 +24607,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAA" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4jrJNj05hdv" role="37wK5m">
                       <node concept="3cpWs3" id="4jrJNj05hdw" role="3uHU7B">
                         <node concept="Xl_RD" id="4jrJNj05hdx" role="3uHU7B">
@@ -24665,9 +24665,9 @@
                             <node concept="3uibUv" id="4jrJNj05izV" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGk" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFi" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj05izX" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj05gKE" resolve="mpsProject" />
                               </node>
@@ -24754,7 +24754,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JDE" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj05i$x" role="37wK5m">
                                       <node concept="Xl_RD" id="4jrJNj05i$y" role="3uHU7B">
                                         <property role="Xl_RC" value="Model is not editable or doesn't support used languages: " />
@@ -24809,9 +24809,9 @@
                                 <node concept="3uibUv" id="4jrJNj05i$N" role="1tU5fm">
                                   <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JHW" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nYoer" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qzt$f0" resolve="resolveLanguagePreferringProject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="4jrJNj05i$P" role="37wK5m">
                                     <ref role="3cqZAo" node="4jrJNj05gKE" resolve="mpsProject" />
                                   </node>
@@ -24835,9 +24835,9 @@
                                     <node concept="3uibUv" id="4jrJNj05i$Y" role="1tU5fm">
                                       <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                                     </node>
-                                    <node concept="2YIFZM" id="6CwkNK26JFX" role="33vP2m">
+                                    <node concept="2YIFZM" id="1nDQJ8nXHEQ" role="33vP2m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qyHuUY" resolve="resolveModule" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                       <node concept="37vLTw" id="4jrJNj05i_0" role="37wK5m">
                                         <ref role="3cqZAo" node="4jrJNj05gKE" resolve="mpsProject" />
                                       </node>
@@ -24897,7 +24897,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JAB" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4jrJNj05i_o" role="37wK5m">
                                           <node concept="Xl_RD" id="4jrJNj05i_p" role="3uHU7B">
                                             <property role="Xl_RC" value="Language not found: " />
@@ -25243,9 +25243,9 @@
                                 <node concept="3uibUv" id="4jrJNj05iBr" role="1tU5fm">
                                   <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JG2" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nXHEV" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="4jrJNj05iBt" role="37wK5m">
                                     <ref role="3cqZAo" node="4jrJNj05gKE" resolve="mpsProject" />
                                   </node>
@@ -25275,7 +25275,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JAC" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4jrJNj05iBE" role="37wK5m">
                                           <node concept="Xl_RD" id="4jrJNj05iBF" role="3uHU7B">
                                             <property role="Xl_RC" value="Devkit not found: " />
@@ -25495,7 +25495,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JAD" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="4jrJNj05iCX" role="37wK5m">
                                   <node concept="3cpWs3" id="4jrJNj05iCY" role="3uHU7B">
                                     <node concept="Xl_RD" id="4jrJNj05iCZ" role="3uHU7B">
@@ -26116,7 +26116,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAE" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4jrJNj062yv" role="37wK5m">
                       <ref role="3cqZAo" node="4jrJNj0625l" resolve="validationError" />
                     </node>
@@ -26164,9 +26164,9 @@
                             <node concept="3uibUv" id="4jrJNj06392" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JFY" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHER" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHuUY" resolve="resolveModule" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj06394" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj0625e" resolve="mpsProject" />
                               </node>
@@ -26193,7 +26193,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAF" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj0639g" role="37wK5m">
                                       <node concept="3cpWs3" id="4jrJNj0639h" role="3uHU7B">
                                         <node concept="Xl_RD" id="4jrJNj0639i" role="3uHU7B">
@@ -26302,7 +26302,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAG" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4jrJNj0639X" role="37wK5m">
                                       <node concept="3cpWs3" id="4jrJNj0639Y" role="3uHU7B">
                                         <node concept="3cpWs3" id="4jrJNj0639Z" role="3uHU7B">
@@ -26371,7 +26371,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAH" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="Xl_RD" id="4jrJNj063ap" role="37wK5m">
                                       <property role="Xl_RC" value="Failed to create model" />
                                     </node>
@@ -26512,7 +26512,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE2O" resolve="ResultValues.ToolOk" />
                               <node concept="2YIFZM" id="6CwkNK26JHY" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qzt$fL" resolve="modelInfoJsonObject" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="37vLTw" id="4jrJNj063bh" role="37wK5m">
                                   <ref role="3cqZAo" node="4jrJNj063aa" resolve="model" />
                                 </node>
@@ -26967,9 +26967,9 @@
                             <node concept="3uibUv" id="4jrJNj06Qwn" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGl" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFj" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj06Qwp" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj06Pou" resolve="mpsProject" />
                               </node>
@@ -27208,7 +27208,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JAI" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="Xl_RD" id="4jrJNj06QxQ" role="37wK5m">
                                   <property role="Xl_RC" value="Deletion not supported for this module type" />
                                 </node>
@@ -27322,7 +27322,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAJ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4jrJNj06PSJ" role="37wK5m">
                       <node concept="3cpWs3" id="4jrJNj06PSK" role="3uHU7B">
                         <node concept="Xl_RD" id="4jrJNj06PSL" role="3uHU7B">
@@ -27376,7 +27376,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAK" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4jrJNj06PSU" role="37wK5m">
                       <ref role="3cqZAo" node="4jrJNj06PqH" resolve="validationError" />
                     </node>
@@ -27424,9 +27424,9 @@
                             <node concept="3uibUv" id="4jrJNj06QyI" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGm" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFk" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4jrJNj06QyK" role="37wK5m">
                                 <ref role="3cqZAo" node="4jrJNj06Pq8" resolve="mpsProject" />
                               </node>
@@ -27525,7 +27525,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE2O" resolve="ResultValues.ToolOk" />
                               <node concept="2YIFZM" id="6CwkNK26JHZ" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qzt$fL" resolve="modelInfoJsonObject" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="37vLTw" id="4jrJNj06Qzn" role="37wK5m">
                                   <ref role="3cqZAo" node="4jrJNj06Qz1" resolve="model" />
                                 </node>
@@ -28975,7 +28975,7 @@
                         <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                         <node concept="2YIFZM" id="6CwkNK26JAL" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="3cpWs3" id="1aA$GYNhodD" role="37wK5m">
                             <node concept="3cpWs3" id="1aA$GYNhodE" role="3uHU7B">
                               <node concept="Xl_RD" id="1aA$GYNhodF" role="3uHU7B">
@@ -29513,9 +29513,9 @@
                             <node concept="3uibUv" id="1aA$GYNhq3w" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG3" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHEW" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="1aA$GYNhq3y" role="37wK5m">
                                 <ref role="3cqZAo" node="1aA$GYNhmW_" resolve="mpsProject" />
                               </node>
@@ -29539,7 +29539,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAM" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq3H" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq3I" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq3J" role="3uHU7B">
@@ -29585,7 +29585,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAN" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq40" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq41" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq42" role="3uHU7B">
@@ -29617,9 +29617,9 @@
                             <node concept="3uibUv" id="1aA$GYNhq4a" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG4" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHEX" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="1aA$GYNhq4c" role="37wK5m">
                                 <ref role="3cqZAo" node="1aA$GYNhmW_" resolve="mpsProject" />
                               </node>
@@ -29643,7 +29643,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAO" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq4n" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq4o" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq4p" role="3uHU7B">
@@ -29883,7 +29883,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAP" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq5O" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq5P" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq5Q" role="3uHU7B">
@@ -30356,9 +30356,9 @@
                             <node concept="3uibUv" id="1aA$GYNhq9s" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG5" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHEY" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="1aA$GYNhq9u" role="37wK5m">
                                 <ref role="3cqZAo" node="1aA$GYNhn11" resolve="mpsProject" />
                               </node>
@@ -30382,7 +30382,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAQ" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq9D" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq9E" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq9F" role="3uHU7B">
@@ -30428,7 +30428,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAR" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhq9W" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhq9X" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhq9Y" role="3uHU7B">
@@ -30460,9 +30460,9 @@
                             <node concept="3uibUv" id="1aA$GYNhqa6" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG6" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHEZ" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="1aA$GYNhqa8" role="37wK5m">
                                 <ref role="3cqZAo" node="1aA$GYNhn11" resolve="mpsProject" />
                               </node>
@@ -30486,7 +30486,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JAS" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="1aA$GYNhqaj" role="37wK5m">
                                       <node concept="3cpWs3" id="1aA$GYNhqak" role="3uHU7B">
                                         <node concept="Xl_RD" id="1aA$GYNhqal" role="3uHU7B">
@@ -31078,7 +31078,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAT" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="1aA$GYNhp8J" role="37wK5m">
                       <node concept="3cpWs3" id="1aA$GYNhp8K" role="3uHU7B">
                         <node concept="Xl_RD" id="1aA$GYNhp8L" role="3uHU7B">
@@ -31132,7 +31132,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAU" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="1aA$GYNhp8U" role="37wK5m">
                       <node concept="3cpWs3" id="1aA$GYNhp8V" role="3uHU7B">
                         <node concept="Xl_RD" id="1aA$GYNhp8W" role="3uHU7B">
@@ -31856,9 +31856,9 @@
             <node concept="3uibUv" id="vMNxm7l7RC" role="1tU5fm">
               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JG7" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHF0" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="vMNxm7lith" role="37wK5m">
                 <ref role="3cqZAo" node="vMNxm7l7Rx" resolve="mpsProject" />
               </node>
@@ -31882,7 +31882,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAV" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="vMNxm7liwZ" role="37wK5m">
                       <node concept="3cpWs3" id="vMNxm7lix0" role="3uHU7B">
                         <node concept="Xl_RD" id="vMNxm7lix1" role="3uHU7B">
@@ -32223,7 +32223,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JHh" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="2OqwBi" id="vMNxm7liZC" role="37wK5m">
                   <node concept="37vLTw" id="vMNxm7liZs" role="2Oq$k0">
                     <ref role="3cqZAo" node="vMNxm7l7RA" resolve="module" />
@@ -32669,9 +32669,9 @@
                 <node concept="37vLTw" id="vMNxm7mES7" role="37vLTJ">
                   <ref role="3cqZAo" node="vMNxm7mERR" resolve="module" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JG8" role="37vLTx">
+                <node concept="2YIFZM" id="1nDQJ8nXHF1" role="37vLTx">
                   <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="vMNxm7mEUh" role="37wK5m">
                     <ref role="3cqZAo" node="vMNxm7mERM" resolve="mpsProject" />
                   </node>
@@ -32695,7 +32695,7 @@
                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                       <node concept="2YIFZM" id="6CwkNK26JAW" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="vMNxm7mEY2" role="37wK5m">
                           <node concept="3cpWs3" id="vMNxm7mEY3" role="3uHU7B">
                             <node concept="Xl_RD" id="vMNxm7mEY4" role="3uHU7B">
@@ -33044,7 +33044,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHi" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="2OqwBi" id="vMNxm7mFrb" role="37wK5m">
                       <node concept="37vLTw" id="vMNxm7mFqZ" role="2Oq$k0">
                         <ref role="3cqZAo" node="vMNxm7mERR" resolve="module" />
@@ -34046,7 +34046,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAX" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="vMNxm7oHlE" role="37wK5m">
                       <property role="Xl_RC" value="At least one search text is required" />
                     </node>
@@ -34214,7 +34214,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JAY" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="vMNxm7oHtz" role="37wK5m">
                       <node concept="Xl_RD" id="vMNxm7oHt$" role="3uHU7B">
                         <property role="Xl_RC" value="Search word(s) too short (min 2 characters): " />
@@ -34275,9 +34275,9 @@
                 <node concept="3uibUv" id="vMNxm7oGSi" role="1tU5fm">
                   <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JFV" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nWp8F" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyGWr3" resolve="resolveModelPreferringProject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="vMNxm7oGYJ" role="37wK5m">
                     <ref role="3cqZAo" node="vMNxm7oGQ0" resolve="mpsProject" />
                   </node>
@@ -34301,7 +34301,7 @@
                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                       <node concept="2YIFZM" id="6CwkNK26JAZ" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="vMNxm7oHtV" role="37wK5m">
                           <node concept="3cpWs3" id="vMNxm7oHtW" role="3uHU7B">
                             <node concept="Xl_RD" id="vMNxm7oHtX" role="3uHU7B">
@@ -34617,7 +34617,7 @@
                           </node>
                           <node concept="2YIFZM" id="6CwkNK26JHC" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="vMNxm7oI0T" role="37wK5m">
                               <ref role="3cqZAo" node="vMNxm7oGUB" resolve="concept" />
                             </node>
@@ -35402,7 +35402,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JHD" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="37vLTw" id="vMNxm7stx2" role="37wK5m">
                   <ref role="3cqZAo" node="vMNxm7srIT" resolve="concept" />
                 </node>
@@ -35551,7 +35551,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHE" role="3K4E3e">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7stxy" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srJF" resolve="superConcept" />
                     </node>
@@ -35607,7 +35607,7 @@
                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                   <node concept="2YIFZM" id="6CwkNK26JHF" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7stxA" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srK7" resolve="si" />
                     </node>
@@ -35726,7 +35726,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JGE" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyKMw1" resolve="getDoc" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="37vLTw" id="vMNxm7styb" role="37wK5m">
                   <ref role="3cqZAo" node="vMNxm7srKf" resolve="declNode" />
                 </node>
@@ -35746,7 +35746,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JGG" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyKMwU" resolve="getDeprecationInfo" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="37vLTw" id="vMNxm7styf" role="37wK5m">
                   <ref role="3cqZAo" node="vMNxm7srKf" resolve="declNode" />
                 </node>
@@ -35889,7 +35889,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JGF" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyKMw1" resolve="getDoc" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7styD" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srL6" resolve="pDecl" />
                     </node>
@@ -35909,7 +35909,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JGH" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyKMwU" resolve="getDeprecationInfo" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7styH" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srL6" resolve="pDecl" />
                     </node>
@@ -35993,7 +35993,7 @@
                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                   <node concept="2YIFZM" id="6CwkNK26JHQ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhuL" resolve="referenceLinkJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7styL" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srLQ" resolve="l" />
                     </node>
@@ -36070,7 +36070,7 @@
                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                   <node concept="2YIFZM" id="6CwkNK26JHR" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhvT" resolve="containmentLinkInfoJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7styR" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7srMd" resolve="l" />
                     </node>
@@ -36187,7 +36187,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JB0" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="vMNxm7stab" role="37wK5m">
                       <property role="Xl_RC" value="Either 'conceptRefs' or 'languageRefs' must be provided" />
                     </node>
@@ -36301,9 +36301,9 @@
                     <node concept="3uibUv" id="vMNxm7srNp" role="1tU5fm">
                       <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JFl" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nWp7V" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="vMNxm7srUs" role="37wK5m">
                         <ref role="3cqZAo" node="vMNxm7srMs" resolve="mpsProject" />
                       </node>
@@ -36405,9 +36405,9 @@
                     <node concept="3uibUv" id="vMNxm7srO1" role="1tU5fm">
                       <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JHX" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nYoes" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qzt$f0" resolve="resolveLanguagePreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="vMNxm7srUL" role="37wK5m">
                         <ref role="3cqZAo" node="vMNxm7srMs" resolve="mpsProject" />
                       </node>
@@ -36498,7 +36498,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JB1" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="vMNxm7stmV" role="37wK5m">
                       <node concept="Xl_RD" id="vMNxm7stmW" role="3uHU7B">
                         <property role="Xl_RC" value="None of the requested concept(s)/language(s) could be resolved: " />
@@ -37622,7 +37622,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHG" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="vMNxm7uvhu" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7utSc" resolve="c" />
                     </node>
@@ -38119,7 +38119,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JB2" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="vMNxm7vzKx" role="37wK5m">
                                     <node concept="3cpWs3" id="vMNxm7vzKy" role="3uHU7B">
                                       <node concept="Xl_RD" id="vMNxm7vzKz" role="3uHU7B">
@@ -38177,7 +38177,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JB3" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="Xl_RD" id="vMNxm7vzKG" role="37wK5m">
                                       <property role="Xl_RC" value="Parameter 'concept' is required" />
                                     </node>
@@ -38199,9 +38199,9 @@
                             <node concept="3uibUv" id="vMNxm7vzj6" role="1tU5fm">
                               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JFm" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nWp7W" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="vMNxm7vzpL" role="37wK5m">
                                 <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                               </node>
@@ -38225,7 +38225,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JB4" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7vzKN" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7vzKO" role="3uHU7B">
                                         <node concept="Xl_RD" id="vMNxm7vzKP" role="3uHU7B">
@@ -38273,9 +38273,9 @@
                             <node concept="3uibUv" id="vMNxm7vzjx" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG9" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHF2" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="vMNxm7vzqi" role="37wK5m">
                                 <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                               </node>
@@ -38493,7 +38493,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JB5" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="Xl_RD" id="vMNxm7vzVm" role="37wK5m">
                                     <property role="Xl_RC" value="Parameters 'concept' and 'propertyName' are required" />
                                   </node>
@@ -38515,9 +38515,9 @@
                           <node concept="3uibUv" id="vMNxm7vzgr" role="1tU5fm">
                             <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                           </node>
-                          <node concept="2YIFZM" id="6CwkNK26JFn" role="33vP2m">
+                          <node concept="2YIFZM" id="1nDQJ8nWp7X" role="33vP2m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="vMNxm7vzsO" role="37wK5m">
                               <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                             </node>
@@ -38541,7 +38541,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JB6" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="vMNxm7vzVt" role="37wK5m">
                                     <node concept="3cpWs3" id="vMNxm7vzVu" role="3uHU7B">
                                       <node concept="Xl_RD" id="vMNxm7vzVv" role="3uHU7B">
@@ -38639,7 +38639,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JB7" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="vMNxm7vzW7" role="37wK5m">
                                     <node concept="3cpWs3" id="vMNxm7vzW8" role="3uHU7B">
                                       <node concept="3cpWs3" id="vMNxm7vzW9" role="3uHU7B">
@@ -38700,7 +38700,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JB8" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="vMNxm7vzWy" role="37wK5m">
                                     <node concept="3cpWs3" id="vMNxm7vzWz" role="3uHU7B">
                                       <node concept="Xl_RD" id="vMNxm7vzW$" role="3uHU7B">
@@ -39019,7 +39019,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JB9" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="Xl_RD" id="vMNxm7v$ip" role="37wK5m">
                                   <property role="Xl_RC" value="Parameters 'parentConcept' and 'role' are required" />
                                 </node>
@@ -39041,9 +39041,9 @@
                         <node concept="3uibUv" id="vMNxm7vzeB" role="1tU5fm">
                           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                         </node>
-                        <node concept="2YIFZM" id="6CwkNK26JFo" role="33vP2m">
+                        <node concept="2YIFZM" id="1nDQJ8nWp7Y" role="33vP2m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                           <node concept="37vLTw" id="vMNxm7vzxi" role="37wK5m">
                             <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                           </node>
@@ -39067,7 +39067,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JBa" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="vMNxm7v$iw" role="37wK5m">
                                   <node concept="3cpWs3" id="vMNxm7v$ix" role="3uHU7B">
                                     <node concept="Xl_RD" id="vMNxm7v$iy" role="3uHU7B">
@@ -39124,7 +39124,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JBb" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="vMNxm7v$iF" role="37wK5m">
                                   <node concept="3cpWs3" id="vMNxm7v$iG" role="3uHU7B">
                                     <node concept="3cpWs3" id="vMNxm7v$iH" role="3uHU7B">
@@ -39166,9 +39166,9 @@
                         <node concept="3uibUv" id="vMNxm7vzfp" role="1tU5fm">
                           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                         </node>
-                        <node concept="2YIFZM" id="6CwkNK26JFa" role="33vP2m">
+                        <node concept="2YIFZM" id="1nDQJ8nWp7H" role="33vP2m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                           <node concept="37vLTw" id="vMNxm7vzyb" role="37wK5m">
                             <ref role="3cqZAo" node="vMNxm7vz83" resolve="repo" />
                           </node>
@@ -39319,7 +39319,7 @@
                             <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                             <node concept="2YIFZM" id="6CwkNK26JBc" role="37wK5m">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="Xl_RD" id="vMNxm7v$n1" role="37wK5m">
                                 <property role="Xl_RC" value="Parameters 'parentConcept' and 'role' are required" />
                               </node>
@@ -39341,9 +39341,9 @@
                       <node concept="3uibUv" id="vMNxm7vzcd" role="1tU5fm">
                         <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                       </node>
-                      <node concept="2YIFZM" id="6CwkNK26JFp" role="33vP2m">
+                      <node concept="2YIFZM" id="1nDQJ8nWp7Z" role="33vP2m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                         <node concept="37vLTw" id="vMNxm7vz$y" role="37wK5m">
                           <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                         </node>
@@ -39367,7 +39367,7 @@
                             <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                             <node concept="2YIFZM" id="6CwkNK26JBd" role="37wK5m">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="3cpWs3" id="vMNxm7v$n8" role="37wK5m">
                                 <node concept="3cpWs3" id="vMNxm7v$n9" role="3uHU7B">
                                   <node concept="Xl_RD" id="vMNxm7v$na" role="3uHU7B">
@@ -39446,7 +39446,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBe" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7v$nj" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7v$nk" role="3uHU7B">
                                         <node concept="3cpWs3" id="vMNxm7v$nl" role="3uHU7B">
@@ -39531,7 +39531,7 @@
                                 <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                 <node concept="2YIFZM" id="6CwkNK26JBf" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="vMNxm7v$nI" role="37wK5m">
                                     <node concept="3cpWs3" id="vMNxm7v$nJ" role="3uHU7B">
                                       <node concept="3cpWs3" id="vMNxm7v$nK" role="3uHU7B">
@@ -39622,7 +39622,7 @@
                         </node>
                         <node concept="2YIFZM" id="6CwkNK26JHH" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="vMNxm7v$K1" role="37wK5m">
                             <ref role="3cqZAo" node="vMNxm7vzcy" resolve="targetConcept" />
                           </node>
@@ -39699,7 +39699,7 @@
                           <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                           <node concept="2YIFZM" id="6CwkNK26JBg" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="Xl_RD" id="vMNxm7v$vN" role="37wK5m">
                               <property role="Xl_RC" value="Parameter 'concept' is required" />
                             </node>
@@ -39721,9 +39721,9 @@
                     <node concept="3uibUv" id="vMNxm7vzaM" role="1tU5fm">
                       <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JFq" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nWp80" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="vMNxm7vzCw" role="37wK5m">
                         <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                       </node>
@@ -39747,7 +39747,7 @@
                           <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                           <node concept="2YIFZM" id="6CwkNK26JBh" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="3cpWs3" id="vMNxm7v$vU" role="37wK5m">
                               <node concept="3cpWs3" id="vMNxm7v$vV" role="3uHU7B">
                                 <node concept="Xl_RD" id="vMNxm7v$vW" role="3uHU7B">
@@ -39907,7 +39907,7 @@
                         <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                         <node concept="2YIFZM" id="6CwkNK26JBi" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="Xl_RD" id="vMNxm7v$$z" role="37wK5m">
                             <property role="Xl_RC" value="Parameter 'concept' is required" />
                           </node>
@@ -39929,9 +39929,9 @@
                   <node concept="3uibUv" id="vMNxm7vz9M" role="1tU5fm">
                     <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JFr" role="33vP2m">
+                  <node concept="2YIFZM" id="1nDQJ8nWp81" role="33vP2m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="vMNxm7vzFp" role="37wK5m">
                       <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                     </node>
@@ -39955,7 +39955,7 @@
                         <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                         <node concept="2YIFZM" id="6CwkNK26JBj" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="3cpWs3" id="vMNxm7v$$E" role="37wK5m">
                             <node concept="3cpWs3" id="vMNxm7v$$F" role="3uHU7B">
                               <node concept="Xl_RD" id="vMNxm7v$$G" role="3uHU7B">
@@ -40095,7 +40095,7 @@
                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                       <node concept="2YIFZM" id="6CwkNK26JBk" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="vMNxm7v$CD" role="37wK5m">
                           <property role="Xl_RC" value="Parameters 'concept' and 'superConcept' are required" />
                         </node>
@@ -40117,9 +40117,9 @@
                 <node concept="3uibUv" id="vMNxm7vz8G" role="1tU5fm">
                   <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JFs" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nWp82" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="vMNxm7vzHX" role="37wK5m">
                     <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                   </node>
@@ -40135,9 +40135,9 @@
                 <node concept="3uibUv" id="vMNxm7vz8M" role="1tU5fm">
                   <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JFt" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nWp83" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="vMNxm7vzI2" role="37wK5m">
                     <ref role="3cqZAo" node="vMNxm7vz7W" resolve="mpsProject" />
                   </node>
@@ -40169,7 +40169,7 @@
                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                       <node concept="2YIFZM" id="6CwkNK26JBl" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="vMNxm7v$CK" role="37wK5m">
                           <property role="Xl_RC" value="Could not resolve concept(s)" />
                         </node>
@@ -40570,7 +40570,7 @@
                                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                                       <node concept="2YIFZM" id="6CwkNK26JE9" role="37wK5m">
                                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                                         <node concept="3cpWs3" id="vMNxm7wLBo" role="37wK5m">
                                                           <node concept="Xl_RD" id="vMNxm7wLBp" role="3uHU7B">
                                                             <property role="Xl_RC" value="Invalid JSON parameters: " />
@@ -40759,9 +40759,9 @@
                             <node concept="3uibUv" id="vMNxm7$QpF" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGa" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHF3" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="vMNxm7$QpH" role="37wK5m">
                                 <ref role="3cqZAo" node="vMNxm7$P8R" resolve="mpsProject" />
                               </node>
@@ -40785,7 +40785,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBm" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7$QpS" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7$QpT" role="3uHU7B">
                                         <node concept="Xl_RD" id="vMNxm7$QpU" role="3uHU7B">
@@ -41015,9 +41015,9 @@
                             <node concept="3uibUv" id="vMNxm7$Qrn" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGb" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHF4" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="vMNxm7$Qrp" role="37wK5m">
                                 <ref role="3cqZAo" node="vMNxm7$Pa7" resolve="mpsProject" />
                               </node>
@@ -41041,7 +41041,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBn" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7$Qr$" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7$Qr_" role="3uHU7B">
                                         <node concept="Xl_RD" id="vMNxm7$QrA" role="3uHU7B">
@@ -41114,7 +41114,7 @@
                                 <ref role="37wK5l" to="33ny:~LinkedHashMap.&lt;init&gt;(java.util.Map)" resolve="LinkedHashMap" />
                                 <node concept="2YIFZM" id="6CwkNK26JHj" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="2OqwBi" id="7OOySuvPCUC" role="37wK5m">
                                     <node concept="37vLTw" id="7OOySuvPCN8" role="2Oq$k0">
                                       <ref role="3cqZAo" node="vMNxm7$Qrm" resolve="module" />
@@ -41240,7 +41240,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBo" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="vMNxm7$PTZ" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'newName' is required for RENAME" />
                     </node>
@@ -41275,7 +41275,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBp" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="vMNxm7$PU6" role="37wK5m">
                       <node concept="3cpWs3" id="vMNxm7$PU7" role="3uHU7B">
                         <node concept="Xl_RD" id="vMNxm7$PU8" role="3uHU7B">
@@ -41333,9 +41333,9 @@
                             <node concept="3uibUv" id="vMNxm7$Qt0" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGc" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHF5" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="vMNxm7$Qt2" role="37wK5m">
                                 <ref role="3cqZAo" node="vMNxm7$Pbg" resolve="mpsProject" />
                               </node>
@@ -41359,7 +41359,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBq" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7$Qtd" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7$Qte" role="3uHU7B">
                                         <node concept="Xl_RD" id="vMNxm7$Qtf" role="3uHU7B">
@@ -41405,7 +41405,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBr" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="vMNxm7$Qtw" role="37wK5m">
                                       <node concept="3cpWs3" id="vMNxm7$Qtx" role="3uHU7B">
                                         <node concept="Xl_RD" id="vMNxm7$Qty" role="3uHU7B">
@@ -41447,7 +41447,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBs" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="Xl_RD" id="vMNxm7$QtL" role="37wK5m">
                                       <property role="Xl_RC" value="Generator modules cannot be renamed directly; rename the parent Language instead (the rename cascades into owned generators)." />
                                     </node>
@@ -41727,7 +41727,7 @@
                                 <ref role="37wK5l" to="33ny:~LinkedHashMap.&lt;init&gt;(java.util.Map)" resolve="LinkedHashMap" />
                                 <node concept="2YIFZM" id="6CwkNK26JHk" role="37wK5m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="2OqwBi" id="vMNxm7$QB5" role="37wK5m">
                                     <node concept="37vLTw" id="vMNxm7$Qvk" role="2Oq$k0">
                                       <ref role="3cqZAo" node="vMNxm7$Qv5" resolve="renamed" />
@@ -41957,7 +41957,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBt" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="vMNxm7$Q9R" role="37wK5m">
                       <node concept="3cpWs3" id="vMNxm7$Q9S" role="3uHU7B">
                         <node concept="Xl_RD" id="vMNxm7$Q9T" role="3uHU7B">
@@ -43727,7 +43727,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBu" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4T8ZQirLSZ5" role="37wK5m">
                       <node concept="Xl_RD" id="4T8ZQirLSZ6" role="3uHU7B">
                         <property role="Xl_RC" value="Target descriptor file already exists: " />
@@ -43762,7 +43762,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JBv" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="4T8ZQirLSZe" role="37wK5m">
                         <node concept="Xl_RD" id="4T8ZQirLSZf" role="3uHU7B">
                           <property role="Xl_RC" value="Failed to write descriptor file: " />
@@ -43861,7 +43861,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBw" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="4T8ZQirLSZF" role="37wK5m">
                       <property role="Xl_RC" value="Could not resolve a virtual-filesystem handle for the written descriptor file" />
                     </node>
@@ -43894,7 +43894,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JBx" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="4T8ZQirLSZM" role="37wK5m">
                         <node concept="Xl_RD" id="4T8ZQirLSZN" role="3uHU7B">
                           <property role="Xl_RC" value="Failed to parse the written descriptor file: " />
@@ -44176,7 +44176,7 @@
                 <ref role="37wK5l" to="33ny:~LinkedHashMap.&lt;init&gt;(java.util.Map)" resolve="LinkedHashMap" />
                 <node concept="2YIFZM" id="6CwkNK26JHl" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="4T8ZQirLTdU" role="37wK5m">
                     <node concept="37vLTw" id="4T8ZQirLT8V" role="2Oq$k0">
                       <ref role="3cqZAo" node="4T8ZQirLSAI" resolve="newModule" />
@@ -44285,7 +44285,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBy" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="4T8ZQirLT2A" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'name' is required" />
                     </node>
@@ -44320,7 +44320,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBz" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4T8ZQirLT2H" role="37wK5m">
                       <node concept="3cpWs3" id="4T8ZQirLT2I" role="3uHU7B">
                         <node concept="Xl_RD" id="4T8ZQirLT2J" role="3uHU7B">
@@ -44370,7 +44370,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JB$" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4T8ZQirLT37" role="37wK5m">
                       <node concept="3cpWs3" id="4T8ZQirLT38" role="3uHU7B">
                         <node concept="Xl_RD" id="4T8ZQirLT39" role="3uHU7B">
@@ -44453,7 +44453,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JB_" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4T8ZQirLT3i" role="37wK5m">
                       <node concept="3cpWs3" id="4T8ZQirLT3j" role="3uHU7B">
                         <node concept="Xl_RD" id="4T8ZQirLT3k" role="3uHU7B">
@@ -44520,7 +44520,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JBA" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="4T8ZQirLT5K" role="37wK5m">
                       <property role="Xl_RC" value="Facets are not supported for type 'devkit'" />
                     </node>
@@ -45580,9 +45580,9 @@
                             <node concept="3uibUv" id="4T8ZQis47vT" role="1tU5fm">
                               <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGd" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHF6" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4T8ZQis47vV" role="37wK5m">
                                 <ref role="3cqZAo" node="4T8ZQis46AT" resolve="mpsProject" />
                               </node>
@@ -45606,7 +45606,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBB" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4T8ZQis47w6" role="37wK5m">
                                       <node concept="3cpWs3" id="4T8ZQis47w7" role="3uHU7B">
                                         <node concept="Xl_RD" id="4T8ZQis47w8" role="3uHU7B">
@@ -45652,7 +45652,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBC" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4T8ZQis47wp" role="37wK5m">
                                       <node concept="3cpWs3" id="4T8ZQis47wq" role="3uHU7B">
                                         <node concept="Xl_RD" id="4T8ZQis47wr" role="3uHU7B">
@@ -45936,7 +45936,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JBD" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4T8ZQis47y9" role="37wK5m">
                                       <node concept="3cpWs3" id="4T8ZQis47ya" role="3uHU7B">
                                         <node concept="Xl_RD" id="4T8ZQis47yb" role="3uHU7B">
@@ -46026,7 +46026,7 @@
                                         <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                         <node concept="2YIFZM" id="6CwkNK26JBE" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="3cpWs3" id="4T8ZQis47yM" role="37wK5m">
                                             <node concept="Xl_RD" id="4T8ZQis47yN" role="3uHU7B">
                                               <property role="Xl_RC" value="Invalid settingsJson: " />
@@ -48055,7 +48055,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oNN" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBF" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p2C" role="37wK5m">
                   <property role="Xl_RC" value="Node is a root node" />
                 </node>
@@ -48096,7 +48096,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oO3" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBG" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p2N" role="37wK5m">
                   <property role="Xl_RC" value="Node does not have a containment role" />
                 </node>
@@ -48125,7 +48125,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oOe" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBH" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p2Y" role="37wK5m">
                   <property role="Xl_RC" value="Node is not in a multiple role" />
                 </node>
@@ -48269,7 +48269,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oP6" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBI" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p3o" role="37wK5m">
                   <property role="Xl_RC" value="Node is a root node" />
                 </node>
@@ -48310,7 +48310,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oPm" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBJ" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p3z" role="37wK5m">
                   <property role="Xl_RC" value="Node does not have a containment role" />
                 </node>
@@ -48339,7 +48339,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oPx" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBK" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p3I" role="37wK5m">
                   <property role="Xl_RC" value="Node is not in a multiple role" />
                 </node>
@@ -48446,7 +48446,7 @@
                   <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                   <node concept="2YIFZM" id="6CwkNK26JGR" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL8bO" resolve="nodeInfoJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4Zsewfm8pce" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm8oQ5" resolve="sibling" />
                     </node>
@@ -48472,7 +48472,7 @@
         <node concept="3cpWs6" id="4Zsewfm8oQd" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JHb" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyMn0e" resolve="finalizeResult" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <node concept="2OqwBi" id="4Zsewfm8pco" role="37wK5m">
               <node concept="37vLTw" id="4Zsewfm8p9V" role="2Oq$k0">
                 <ref role="3cqZAo" node="4Zsewfm8oPB" resolve="sb" />
@@ -48532,7 +48532,7 @@
             <node concept="3cpWs6" id="4Zsewfm8oQy" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBL" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8p4t" role="37wK5m">
                   <property role="Xl_RC" value="Node is a root node or not in a containment role" />
                 </node>
@@ -48552,7 +48552,7 @@
             <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
             <node concept="2YIFZM" id="6CwkNK26JHS" role="37wK5m">
               <ref role="37wK5l" to="sfyv:5nWn_qyXhvT" resolve="containmentLinkInfoJsonObject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
               <node concept="37vLTw" id="4Zsewfm8pae" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm8oQo" resolve="link" />
               </node>
@@ -48905,7 +48905,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KCM" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBM" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8KQZ" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'nodeReference' is missing" />
                 </node>
@@ -48941,9 +48941,9 @@
             <node concept="3uibUv" id="4Zsewfm8KCY" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JET" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7j" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm8KRa" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm8KCv" resolve="mpsProject" />
               </node>
@@ -48992,7 +48992,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KDi" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBN" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm8KRk" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm8KRl" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm8KRm" role="3uHU7B">
@@ -49081,7 +49081,7 @@
                         <node concept="3cpWs6" id="4Zsewfm8KES" role="3cqZAp">
                           <node concept="2YIFZM" id="6CwkNK26JBO" role="3cqZAk">
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="3cpWs3" id="4Zsewfm8KRL" role="37wK5m">
                               <node concept="Xl_RD" id="4Zsewfm8KRM" role="3uHU7B">
                                 <property role="Xl_RC" value="Unsupported operation: " />
@@ -49165,7 +49165,7 @@
                       <node concept="3cpWs6" id="4Zsewfm8KEg" role="3cqZAp">
                         <node concept="2YIFZM" id="6CwkNK26JBP" role="3cqZAk">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="3cpWs3" id="4Zsewfm8KRY" role="37wK5m">
                             <node concept="3cpWs3" id="4Zsewfm8KRZ" role="3uHU7B">
                               <node concept="Xl_RD" id="4Zsewfm8KS0" role="3uHU7B">
@@ -49196,7 +49196,7 @@
                         <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                         <node concept="2YIFZM" id="6CwkNK26JHo" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyWNal" resolve="modelReferenceJsonObject" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="2OqwBi" id="4Zsewfm8L6l" role="37wK5m">
                             <node concept="37vLTw" id="4Zsewfm8L0j" role="2Oq$k0">
                               <ref role="3cqZAo" node="4Zsewfm8KE0" resolve="model" />
@@ -49219,7 +49219,7 @@
                   <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                   <node concept="2YIFZM" id="6CwkNK26JGI" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="2OqwBi" id="4Zsewfm8L6x" role="37wK5m">
                       <node concept="37vLTw" id="4Zsewfm8L0n" role="2Oq$k0">
                         <ref role="3cqZAo" node="4Zsewfm8KD2" resolve="node" />
@@ -49263,7 +49263,7 @@
                   <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                   <node concept="2YIFZM" id="6CwkNK26JGJ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4Zsewfm8KXq" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm8KDy" resolve="parent" />
                     </node>
@@ -49328,7 +49328,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KFk" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBQ" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8KSw" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'nodeReference' is missing" />
                 </node>
@@ -49415,9 +49415,9 @@
             <node concept="3uibUv" id="4Zsewfm8KFO" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JEU" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7k" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm8KSI" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm8KF3" resolve="mpsProject" />
               </node>
@@ -49466,7 +49466,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KG8" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBR" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm8KSS" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm8KST" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm8KSU" role="3uHU7B">
@@ -49749,7 +49749,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KHE" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JDF" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm8KTT" role="37wK5m">
                   <property role="Xl_RC" value="Operation canceled" />
                 </node>
@@ -49842,7 +49842,7 @@
                   <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                   <node concept="2YIFZM" id="6CwkNK26JGS" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL8bO" resolve="nodeInfoJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4Zsewfm8L5$" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm8KIb" resolve="n" />
                     </node>
@@ -49868,7 +49868,7 @@
         <node concept="3cpWs6" id="4Zsewfm8KIi" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JHc" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyMn0e" resolve="finalizeResult" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <node concept="2OqwBi" id="4Zsewfm8L5I" role="37wK5m">
               <node concept="37vLTw" id="4Zsewfm8KZD" role="2Oq$k0">
                 <ref role="3cqZAo" node="4Zsewfm8KHH" resolve="sb" />
@@ -49935,7 +49935,7 @@
             <node concept="3cpWs6" id="4Zsewfm8KIE" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBS" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm8KUs" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm8KUt" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm8KUu" role="3uHU7B">
@@ -50365,7 +50365,7 @@
                                     <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEA" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="4Zsewfm92mv" role="37wK5m">
                                         <property role="Xl_RC" value="Querying MPS nodes" />
                                       </node>
@@ -50472,7 +50472,7 @@
                                         <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                         <node concept="2YIFZM" id="6CwkNK26JEa" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="3cpWs3" id="4Zsewfm92n8" role="37wK5m">
                                             <node concept="Xl_RD" id="4Zsewfm92n9" role="3uHU7B">
                                               <property role="Xl_RC" value="Invalid JSON parameters: " />
@@ -50639,9 +50639,9 @@
             <node concept="3uibUv" id="4Zsewfm9nj2" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGw" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFu" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm9nta" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm9niL" resolve="mpsProject" />
               </node>
@@ -50732,9 +50732,9 @@
             <node concept="3uibUv" id="4Zsewfm9njB" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JEV" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7l" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm9ntf" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm9niL" resolve="mpsProject" />
               </node>
@@ -50783,7 +50783,7 @@
             <node concept="3cpWs6" id="4Zsewfm9njV" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBT" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9ntp" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9ntq" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm9ntr" role="3uHU7B">
@@ -50918,7 +50918,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nkE" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBU" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nu9" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nua" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfm9nub" role="3uHU7B">
@@ -50975,7 +50975,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nkY" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBV" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nut" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nuu" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfm9nuv" role="3uHU7B">
@@ -51083,7 +51083,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nlD" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBW" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nv4" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nv5" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfm9nv6" role="3uHU7B">
@@ -51150,7 +51150,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nlY" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBX" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nvp" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nvq" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfm9nvr" role="3uHU7B">
@@ -51199,7 +51199,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nmh" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBY" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nvG" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nvH" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm9nvI" role="3uHU7B">
@@ -51323,7 +51323,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nmW" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JBZ" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9nwh" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9nwi" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfm9nwj" role="3uHU7B">
@@ -51414,7 +51414,7 @@
                 <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                 <node concept="2YIFZM" id="6CwkNK26JGT" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyL8bY" resolve="nodeInfoJsonObjectWithIndex" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="37vLTw" id="4Zsewfm9oFy" role="37wK5m">
                     <ref role="3cqZAo" node="4Zsewfm9njF" resolve="childNode" />
                   </node>
@@ -51563,9 +51563,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfm9noj" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JF_" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8d" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfm9nx1" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfm9njs" resolve="model" />
             </node>
@@ -51577,7 +51577,7 @@
             <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
             <node concept="2YIFZM" id="6CwkNK26JGU" role="37wK5m">
               <ref role="37wK5l" to="sfyv:5nWn_qyL8bY" resolve="nodeInfoJsonObjectWithIndex" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
               <node concept="37vLTw" id="4Zsewfm9oIM" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm9njF" resolve="childNode" />
               </node>
@@ -51811,7 +51811,7 @@
             <node concept="3cpWs6" id="4Zsewfm9npF" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC0" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9ow1" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'nodeReference' is missing" />
                 </node>
@@ -51853,7 +51853,7 @@
             <node concept="3cpWs6" id="4Zsewfm9npX" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC1" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9ow8" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'childRole' is missing" />
                 </node>
@@ -51895,7 +51895,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nqf" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC2" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9owf" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'childNodeRef' is missing" />
                 </node>
@@ -51945,7 +51945,7 @@
             <node concept="3cpWs6" id="4Zsewfm9nqv" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC3" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9owC" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'position' is missing" />
                 </node>
@@ -52151,9 +52151,9 @@
             <node concept="3uibUv" id="4Zsewfm9K1N" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JEO" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7c" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCMpl" resolve="resolveNodeReference" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfm9Kd$" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm9K1w" resolve="mpsProject" />
               </node>
@@ -52176,9 +52176,9 @@
                 <node concept="37vLTw" id="4Zsewfm9K1Z" role="37vLTJ">
                   <ref role="3cqZAo" node="4Zsewfm9K1L" resolve="sNodeRef" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JEM" role="37vLTx">
+                <node concept="2YIFZM" id="1nDQJ8nWp76" role="37vLTx">
                   <ref role="37wK5l" to="sfyv:5nWn_qyCDxB" resolve="resolveNodeReference" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="4Zsewfm9KdD" role="37wK5m">
                     <ref role="3cqZAo" node="4Zsewfm9K1H" resolve="repo" />
                   </node>
@@ -52229,7 +52229,7 @@
             <node concept="3cpWs6" id="4Zsewfm9K2j" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC4" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9KdN" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9KdO" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm9KdP" role="3uHU7B">
@@ -52294,7 +52294,7 @@
             <node concept="3cpWs6" id="4Zsewfm9K2H" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JC5" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9Ke2" role="37wK5m">
                   <property role="Xl_RC" value="Source model is not editable" />
                 </node>
@@ -52346,7 +52346,7 @@
             <node concept="3fqX7Q" id="4Zsewfm9K33" role="3uHU7w">
               <node concept="2YIFZM" id="6CwkNK26JEL" role="3fr31v">
                 <ref role="37wK5l" to="sfyv:5nWn_qyCyn6" resolve="isModelInSelectedProject" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" />
                 <node concept="37vLTw" id="4Zsewfm9Ke9" role="37wK5m">
                   <ref role="3cqZAo" node="4Zsewfm9K1w" resolve="mpsProject" />
                 </node>
@@ -52360,7 +52360,7 @@
             <node concept="3cpWs6" id="4Zsewfm9K39" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEx" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8T2" resolve="crossProjectErr" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfm9Kee" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfm9Kef" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfm9Keg" role="3uHU7B">
@@ -52397,7 +52397,7 @@
                 <node concept="3cpWs6" id="4Zsewfm9K7Q" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JC6" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="4Zsewfm9Kem" role="37wK5m">
                       <property role="Xl_RC" value="Either 'newParentRef' or 'modelReference' must be provided for MOVE_NODE_TO_PARENT" />
                     </node>
@@ -52418,9 +52418,9 @@
                   <node concept="3uibUv" id="4Zsewfm9K6H" role="1tU5fm">
                     <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                   </node>
-                  <node concept="2YIFZM" id="6CwkNK26JGn" role="33vP2m">
+                  <node concept="2YIFZM" id="1nDQJ8nXHFl" role="33vP2m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="4Zsewfm9Ket" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm9K1w" resolve="mpsProject" />
                     </node>
@@ -52491,9 +52491,9 @@
                     <node concept="10Nm6u" id="4Zsewfm9K7b" role="3uHU7w" />
                   </node>
                   <node concept="3fqX7Q" id="4Zsewfm9K7c" role="3uHU7w">
-                    <node concept="2YIFZM" id="6CwkNK26JGf" role="3fr31v">
+                    <node concept="2YIFZM" id="1nDQJ8nXHFd" role="3fr31v">
                       <ref role="37wK5l" to="sfyv:5nWn_qyJd5Z" resolve="isModuleInProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="4Zsewfm9Key" role="37wK5m">
                         <ref role="3cqZAo" node="4Zsewfm9K1H" resolve="repo" />
                       </node>
@@ -52507,7 +52507,7 @@
                   <node concept="3cpWs6" id="4Zsewfm9K7i" role="3cqZAp">
                     <node concept="2YIFZM" id="6CwkNK26JEy" role="3cqZAk">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8T2" resolve="crossProjectErr" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="4Zsewfm9KeB" role="37wK5m">
                         <node concept="3cpWs3" id="4Zsewfm9KeC" role="3uHU7B">
                           <node concept="Xl_RD" id="4Zsewfm9KeD" role="3uHU7B">
@@ -52550,9 +52550,9 @@
                 </node>
               </node>
               <node concept="3clFbF" id="4Zsewfm9K7w" role="3cqZAp">
-                <node concept="2YIFZM" id="6CwkNK26JFA" role="3clFbG">
+                <node concept="2YIFZM" id="1nDQJ8nWp8e" role="3clFbG">
                   <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="4Zsewfm9KeO" role="37wK5m">
                     <ref role="3cqZAo" node="4Zsewfm9K6Y" resolve="targetModel" />
                   </node>
@@ -52582,9 +52582,9 @@
                 </node>
                 <node concept="3clFbS" id="4Zsewfm9K7G" role="3clFbx">
                   <node concept="3clFbF" id="4Zsewfm9K7H" role="3cqZAp">
-                    <node concept="2YIFZM" id="6CwkNK26JFB" role="3clFbG">
+                    <node concept="2YIFZM" id="1nDQJ8nWp8f" role="3clFbG">
                       <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="4Zsewfm9KeX" role="37wK5m">
                         <ref role="3cqZAo" node="4Zsewfm9K2N" resolve="sourceEditableModel" />
                       </node>
@@ -52598,7 +52598,7 @@
                   <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                   <node concept="2YIFZM" id="6CwkNK26JGK" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="4Zsewfm9Kk9" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm9K23" resolve="node" />
                     </node>
@@ -52619,7 +52619,7 @@
                 <node concept="3cpWs6" id="4Zsewfm9K3s" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JC7" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="4Zsewfm9Kf6" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'role' is missing for MOVE_NODE_TO_PARENT with newParentRef" />
                     </node>
@@ -52639,9 +52639,9 @@
                 <node concept="3uibUv" id="4Zsewfm9K3$" role="1tU5fm">
                   <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JGx" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nXHFv" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="4Zsewfm9Kfd" role="37wK5m">
                     <ref role="3cqZAo" node="4Zsewfm9K1w" resolve="mpsProject" />
                   </node>
@@ -52735,9 +52735,9 @@
                   <node concept="10Nm6u" id="4Zsewfm9K4b" role="3uHU7w" />
                 </node>
                 <node concept="3fqX7Q" id="4Zsewfm9K4c" role="3uHU7w">
-                  <node concept="2YIFZM" id="6CwkNK26JGg" role="3fr31v">
+                  <node concept="2YIFZM" id="1nDQJ8nXHFe" role="3fr31v">
                     <ref role="37wK5l" to="sfyv:5nWn_qyJd5Z" resolve="isModuleInProject" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="4Zsewfm9Kfi" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm9K1H" resolve="repo" />
                     </node>
@@ -52751,7 +52751,7 @@
                 <node concept="3cpWs6" id="4Zsewfm9K4i" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JEz" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8T2" resolve="crossProjectErr" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4Zsewfm9Kfn" role="37wK5m">
                       <node concept="3cpWs3" id="4Zsewfm9Kfo" role="3uHU7B">
                         <node concept="Xl_RD" id="4Zsewfm9Kfp" role="3uHU7B">
@@ -52843,7 +52843,7 @@
                 <node concept="3cpWs6" id="4Zsewfm9K4Q" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JC8" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4Zsewfm9KfR" role="37wK5m">
                       <node concept="3cpWs3" id="4Zsewfm9KfS" role="3uHU7B">
                         <node concept="3cpWs3" id="4Zsewfm9KfT" role="3uHU7B">
@@ -52915,7 +52915,7 @@
                 <node concept="3cpWs6" id="4Zsewfm9K5g" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JC9" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="4Zsewfm9Kgb" role="37wK5m">
                       <node concept="3cpWs3" id="4Zsewfm9Kgc" role="3uHU7B">
                         <node concept="3cpWs3" id="4Zsewfm9Kgd" role="3uHU7B">
@@ -53122,9 +53122,9 @@
               </node>
             </node>
             <node concept="3clFbF" id="4Zsewfm9K6h" role="3cqZAp">
-              <node concept="2YIFZM" id="6CwkNK26JFC" role="3clFbG">
+              <node concept="2YIFZM" id="1nDQJ8nWp8g" role="3clFbG">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="4Zsewfm9Kh4" role="37wK5m">
                   <ref role="3cqZAo" node="4Zsewfm9K3Y" resolve="targetModel" />
                 </node>
@@ -53154,9 +53154,9 @@
               </node>
               <node concept="3clFbS" id="4Zsewfm9K6t" role="3clFbx">
                 <node concept="3clFbF" id="4Zsewfm9K6u" role="3cqZAp">
-                  <node concept="2YIFZM" id="6CwkNK26JFD" role="3clFbG">
+                  <node concept="2YIFZM" id="1nDQJ8nWp8h" role="3clFbG">
                     <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                     <node concept="37vLTw" id="4Zsewfm9Khd" role="37wK5m">
                       <ref role="3cqZAo" node="4Zsewfm9K2N" resolve="sourceEditableModel" />
                     </node>
@@ -53170,7 +53170,7 @@
                 <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
                 <node concept="2YIFZM" id="6CwkNK26JGV" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyL8bY" resolve="nodeInfoJsonObjectWithIndex" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="37vLTw" id="4Zsewfm9KoM" role="37wK5m">
                     <ref role="3cqZAo" node="4Zsewfm9K23" resolve="node" />
                   </node>
@@ -53418,7 +53418,7 @@
             <node concept="3cpWs6" id="4Zsewfm9K9g" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCa" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfm9KhR" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'nodeReference' is missing" />
                 </node>
@@ -54215,9 +54215,9 @@
                                 <node concept="37vLTw" id="4Zsewfmac9v" role="37vLTJ">
                                   <ref role="3cqZAo" node="4Zsewfmac9o" resolve="model" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JFQ" role="37vLTx">
+                                <node concept="2YIFZM" id="1nDQJ8nWp8z" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyGFj3" resolve="resolveModel" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="4Zsewfmacmb" role="37wK5m">
                                     <ref role="3cqZAo" node="4Zsewfmac7Y" resolve="mpsProject" />
                                   </node>
@@ -54353,9 +54353,9 @@
                                 <node concept="37vLTw" id="4Zsewfmacak" role="37vLTJ">
                                   <ref role="3cqZAo" node="4Zsewfmacad" resolve="module" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JFZ" role="37vLTx">
+                                <node concept="2YIFZM" id="1nDQJ8nXHES" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyHuUY" resolve="resolveModule" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="4Zsewfmacm$" role="37wK5m">
                                     <ref role="3cqZAo" node="4Zsewfmac7Y" resolve="mpsProject" />
                                   </node>
@@ -55250,7 +55250,7 @@
             <node concept="3cpWs6" id="4Zsewfmacev" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEq" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4ZsewfmacqP" role="37wK5m">
                   <node concept="3cpWs3" id="4ZsewfmacqQ" role="3uHU7B">
                     <node concept="3cpWs3" id="4ZsewfmacqR" role="3uHU7B">
@@ -55451,7 +55451,7 @@
             <node concept="3cpWs6" id="4Zsewfmacfu" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEr" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfmacs0" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'models' must be a JSON array of model references, e.g. {\&quot;models\&quot;: [\&quot;&lt;modelRef&gt;\&quot;]}" />
                 </node>
@@ -55483,7 +55483,7 @@
             <node concept="3cpWs6" id="4ZsewfmacfF" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEs" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfmacs9" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'modules' must be a JSON array of module references, e.g. {\&quot;modules\&quot;: [\&quot;&lt;moduleRef&gt;\&quot;]}" />
                 </node>
@@ -55590,7 +55590,7 @@
             <node concept="3cpWs6" id="4Zsewfmacgg" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCb" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4ZsewfmacsM" role="37wK5m">
                   <property role="Xl_RC" value="Parameters 'models' and 'modules' must not be provided when 'wholeProject' is true" />
                 </node>
@@ -55658,7 +55658,7 @@
                     <node concept="3cpWs6" id="4ZsewfmacgE" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JEt" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4Zsewfmact4" role="37wK5m">
                           <property role="Xl_RC" value="All 'models' entries must be strings" />
                         </node>
@@ -55743,7 +55743,7 @@
                     <node concept="3cpWs6" id="4Zsewfmach9" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JEu" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4Zsewfmactp" role="37wK5m">
                           <property role="Xl_RC" value="All 'modules' entries must be strings" />
                         </node>
@@ -55826,7 +55826,7 @@
             <node concept="3cpWs6" id="4ZsewfmachC" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEv" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="2OqwBi" id="4ZsewfmadWJ" role="37wK5m">
                   <node concept="37vLTw" id="4ZsewfmadWI" role="2Oq$k0">
                     <ref role="3cqZAo" node="4Zsewfmachy" resolve="invalid" />
@@ -55875,7 +55875,7 @@
             <node concept="3cpWs6" id="4LEX8dmrTFY" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEw" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8SM" resolve="makeInputInvalid" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4LEX8dmsOTz" role="37wK5m">
                   <property role="Xl_RC" value="None of the requested modules or models could be resolved" />
                 </node>
@@ -55925,9 +55925,9 @@
             <node concept="3uibUv" id="4ZsewfmachR" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:4ZsewflRogs" resolve="AbstractOps.MakeResult" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JI4" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nZ0wl" role="33vP2m">
               <ref role="37wK5l" to="sfyv:4ZsewflYto_" resolve="performMake" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
               <node concept="37vLTw" id="4ZsewfmactC" role="37wK5m">
                 <ref role="3cqZAo" node="4ZsewfmacbB" resolve="mpsProject" />
               </node>
@@ -56163,7 +56163,7 @@
               <node concept="3cpWs6" id="4ZsewfmaciW" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JCc" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="4ZsewfmacuA" role="37wK5m">
                     <node concept="Xl_RD" id="4ZsewfmacuB" role="3uHU7B">
                       <property role="Xl_RC" value="Failed to serialize make result: " />
@@ -56221,7 +56221,7 @@
         <node concept="3cpWs6" id="4Zsewfmacj6" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JHd" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyMn0e" resolve="finalizeResult" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <node concept="37vLTw" id="4ZsewfmacuV" role="37wK5m">
               <ref role="3cqZAo" node="4ZsewfmaciG" resolve="resultJson" />
             </node>
@@ -56255,9 +56255,9 @@
             <node concept="3uibUv" id="4Zsewfmb6ro" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGy" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFw" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4Zsewfmb6HX" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfmb6rh" resolve="mpsProject" />
               </node>
@@ -56391,9 +56391,9 @@
           </node>
           <node concept="3clFbS" id="4Zsewfmb6sa" role="3clFbx">
             <node concept="3clFbF" id="4Zsewfmb6sb" role="3cqZAp">
-              <node concept="2YIFZM" id="6CwkNK26JFE" role="3clFbG">
+              <node concept="2YIFZM" id="1nDQJ8nWp8i" role="3clFbG">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="4Zsewfmb6Ih" role="37wK5m">
                   <ref role="3cqZAo" node="4Zsewfmb6rM" resolve="model" />
                 </node>
@@ -56572,7 +56572,7 @@
             <node concept="3cpWs6" id="4Zsewfmb6sX" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCd" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="4Zsewfmb6IS" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'nodeReference' is missing" />
                 </node>
@@ -56871,7 +56871,7 @@
             <node concept="3cpWs6" id="4Zsewfmb6uI" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCe" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfmb6KK" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfmb6KL" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfmb6KM" role="3uHU7B">
@@ -57180,7 +57180,7 @@
                                     <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEB" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="4Zsewfmb7FY" role="37wK5m">
                                         <property role="Xl_RC" value="Altering MPS nodes" />
                                       </node>
@@ -57287,7 +57287,7 @@
                                         <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                         <node concept="2YIFZM" id="6CwkNK26JEb" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="3cpWs3" id="4Zsewfmb7GB" role="37wK5m">
                                             <node concept="Xl_RD" id="4Zsewfmb7GC" role="3uHU7B">
                                               <property role="Xl_RC" value="Invalid JSON parameters: " />
@@ -57676,7 +57676,7 @@
                                     <node concept="3cpWs6" id="4Zsewfmc4Zp" role="3cqZAp">
                                       <node concept="2YIFZM" id="6CwkNK26JCf" role="3cqZAk">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="4Zsewfmc4Zr" role="37wK5m">
                                           <node concept="3cpWs3" id="4Zsewfmc4Zs" role="3uHU7B">
                                             <node concept="Xl_RD" id="4Zsewfmc4Zt" role="3uHU7B">
@@ -57810,7 +57810,7 @@
                                               <node concept="3cpWs6" id="4Zsewfmc50f" role="3cqZAp">
                                                 <node concept="2YIFZM" id="6CwkNK26JCg" role="3cqZAk">
                                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                                   <node concept="3cpWs3" id="4Zsewfmc50h" role="37wK5m">
                                                     <node concept="Xl_RD" id="4Zsewfmc50i" role="3uHU7B">
                                                       <property role="Xl_RC" value="Failed to serialize problems: " />
@@ -57856,9 +57856,9 @@
                                                   </node>
                                                   <node concept="liA8E" id="4Zsewfmc50z" role="2OqNvi">
                                                     <ref role="37wK5l" to="x0b9:~ObjectMapper.writeValueAsString(java.lang.Object)" resolve="writeValueAsString" />
-                                                    <node concept="2YIFZM" id="6CwkNK26JI3" role="37wK5m">
+                                                    <node concept="2YIFZM" id="1nDQJ8nZ0wj" role="37wK5m">
                                                       <ref role="37wK5l" to="sfyv:4ZsewflO$uR" resolve="modelWithProblemsJsonObject" />
-                                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                                       <node concept="37vLTw" id="4Zsewfmc50_" role="37wK5m">
                                                         <ref role="3cqZAo" node="4Zsewfmc4Z8" resolve="model" />
                                                       </node>
@@ -57875,7 +57875,7 @@
                                         <node concept="3cpWs6" id="4Zsewfmc50B" role="3cqZAp">
                                           <node concept="2YIFZM" id="6CwkNK26JH6" role="3cqZAk">
                                             <ref role="37wK5l" to="sfyv:5nWn_qyMmZM" resolve="saveToTempFileResult" />
-                                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                             <node concept="37vLTw" id="4Zsewfmc50D" role="37wK5m">
                                               <ref role="3cqZAo" node="4Zsewfmc50a" resolve="json" />
                                             </node>
@@ -57931,9 +57931,9 @@
                                     </node>
                                   </node>
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JI7" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nZ0ws" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                   <node concept="37vLTw" id="32TFNLE2qjk" role="37wK5m">
                                     <ref role="3cqZAo" node="4Zsewfmc3uS" resolve="mpsProject" />
                                   </node>
@@ -57950,9 +57950,9 @@
                             </node>
                             <node concept="3clFbJ" id="4Zsewfmc50Z" role="3cqZAp">
                               <node concept="3fqX7Q" id="4Zsewfmc510" role="3clFbw">
-                                <node concept="2YIFZM" id="6CwkNK26JI0" role="3fr31v">
+                                <node concept="2YIFZM" id="1nDQJ8nZ0wc" role="3fr31v">
                                   <ref role="37wK5l" to="sfyv:4ZsewflNyS9" resolve="hasAnyProblems" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                   <node concept="37vLTw" id="4Zsewfmc512" role="37wK5m">
                                     <ref role="3cqZAo" node="4Zsewfmc4Yx" resolve="node" />
                                   </node>
@@ -57977,7 +57977,7 @@
                                         <node concept="3cpWs6" id="4Zsewfmc51c" role="3cqZAp">
                                           <node concept="2YIFZM" id="6CwkNK26JCh" role="3cqZAk">
                                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                             <node concept="3cpWs3" id="4Zsewfmc51e" role="37wK5m">
                                               <node concept="Xl_RD" id="4Zsewfmc51f" role="3uHU7B">
                                                 <property role="Xl_RC" value="Failed to serialize problems: " />
@@ -58029,9 +58029,9 @@
                                                   </node>
                                                   <node concept="liA8E" id="4Zsewfmc51$" role="2OqNvi">
                                                     <ref role="37wK5l" to="x0b9:~ObjectMapper.writeValueAsString(java.lang.Object)" resolve="writeValueAsString" />
-                                                    <node concept="2YIFZM" id="6CwkNK26JI1" role="37wK5m">
+                                                    <node concept="2YIFZM" id="1nDQJ8nZ0wf" role="37wK5m">
                                                       <ref role="37wK5l" to="sfyv:4ZsewflO$jl" resolve="nodeWithProblemsJsonObject" />
-                                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                                       <node concept="37vLTw" id="4Zsewfmc51A" role="37wK5m">
                                                         <ref role="3cqZAo" node="4Zsewfmc4Yx" resolve="node" />
                                                       </node>
@@ -58062,9 +58062,9 @@
                                                 </node>
                                                 <node concept="liA8E" id="4Zsewfmc51K" role="2OqNvi">
                                                   <ref role="37wK5l" to="x0b9:~ObjectMapper.writeValueAsString(java.lang.Object)" resolve="writeValueAsString" />
-                                                  <node concept="2YIFZM" id="6CwkNK26JI2" role="37wK5m">
+                                                  <node concept="2YIFZM" id="1nDQJ8nZ0wg" role="37wK5m">
                                                     <ref role="37wK5l" to="sfyv:4ZsewflO$tS" resolve="nodeWithProblemsListJsonArray" />
-                                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                                     <node concept="37vLTw" id="4Zsewfmc51M" role="37wK5m">
                                                       <ref role="3cqZAo" node="4Zsewfmc4Yx" resolve="node" />
                                                     </node>
@@ -58083,7 +58083,7 @@
                                   <node concept="3cpWs6" id="4Zsewfmc51O" role="3cqZAp">
                                     <node concept="2YIFZM" id="6CwkNK26JH7" role="3cqZAk">
                                       <ref role="37wK5l" to="sfyv:5nWn_qyMmZM" resolve="saveToTempFileResult" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="37vLTw" id="4Zsewfmc51Q" role="37wK5m">
                                         <ref role="3cqZAo" node="4Zsewfmc517" resolve="json" />
                                       </node>
@@ -58316,7 +58316,7 @@
                                     <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEC" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="4Zsewfmc4Wq" role="37wK5m">
                                         <property role="Xl_RC" value="Checking MPS problems" />
                                       </node>
@@ -58576,9 +58576,9 @@
                             <node concept="3uibUv" id="4Zsewfmde7q" role="1tU5fm">
                               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JEW" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nWp7m" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4Zsewfmde7s" role="37wK5m">
                                 <ref role="3cqZAo" node="4Zsewfmd9F$" resolve="mpsProject" />
                               </node>
@@ -58633,7 +58633,7 @@
                                   <ref role="37wK5l" to="i5cy:~AtomicReference.set(java.lang.Object)" resolve="set" />
                                   <node concept="2YIFZM" id="6CwkNK26JCi" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="4Zsewfmde7L" role="37wK5m">
                                       <node concept="3cpWs3" id="4Zsewfmde7M" role="3uHU7B">
                                         <node concept="Xl_RD" id="4Zsewfmde7N" role="3uHU7B">
@@ -58780,7 +58780,7 @@
                                         <ref role="37wK5l" to="i5cy:~AtomicReference.set(java.lang.Object)" resolve="set" />
                                         <node concept="2YIFZM" id="6CwkNK26JCj" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="3cpWs3" id="4Zsewfmde8I" role="37wK5m">
                                             <node concept="Xl_RD" id="4Zsewfmde8J" role="3uHU7B">
                                               <property role="Xl_RC" value="Failed to serialize node text: " />
@@ -58847,7 +58847,7 @@
                                   <ref role="37wK5l" to="i5cy:~AtomicReference.set(java.lang.Object)" resolve="set" />
                                   <node concept="2YIFZM" id="6CwkNK26JH8" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyMmZM" resolve="saveToTempFileResult" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="37vLTw" id="4Zsewfmde94" role="37wK5m">
                                       <ref role="3cqZAo" node="4Zsewfmde8B" resolve="jsonText" />
                                     </node>
@@ -59025,7 +59025,7 @@
             <node concept="3cpWs6" id="4ZsewfmekYL" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEm" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8Sy" resolve="invalidReference" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfmel1r" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfmel1s" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfmel1t" role="3uHU7B">
@@ -59095,9 +59095,9 @@
                             <node concept="3uibUv" id="4ZsewfmeleU" role="1tU5fm">
                               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JEX" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nWp7n" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="4ZsewfmeleW" role="37wK5m">
                                 <ref role="3cqZAo" node="4ZsewfmekY1" resolve="mpsProject" />
                               </node>
@@ -59118,7 +59118,7 @@
                             <node concept="3cpWs6" id="4Zsewfmelf3" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JEn" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8Sy" resolve="invalidReference" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="4Zsewfmelf5" role="37wK5m">
                                   <node concept="3cpWs3" id="4Zsewfmelf6" role="3uHU7B">
                                     <node concept="Xl_RD" id="4Zsewfmelf7" role="3uHU7B">
@@ -59167,7 +59167,7 @@
                             <node concept="3cpWs6" id="4Zsewfmelfn" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JCk" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="4Zsewfmelfp" role="37wK5m">
                                   <node concept="3cpWs3" id="4Zsewfmelfq" role="3uHU7B">
                                     <node concept="Xl_RD" id="4Zsewfmelfr" role="3uHU7B">
@@ -59194,10 +59194,10 @@
                         <node concept="3cpWs6" id="4Zsewfmelfx" role="3cqZAp">
                           <node concept="2YIFZM" id="6CwkNK26JH9" role="3cqZAk">
                             <ref role="37wK5l" to="sfyv:5nWn_qyMmZM" resolve="saveToTempFileResult" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="2YIFZM" id="6CwkNK26JHT" role="37wK5m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyXOtt" resolve="nodeHierarchyToJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="37vLTw" id="4Zsewfmelf$" role="37wK5m">
                                 <ref role="3cqZAo" node="4Zsewfmelfc" resolve="node" />
                               </node>
@@ -59441,7 +59441,7 @@
                                     <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JED" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="4ZsewfmgnAh" role="37wK5m">
                                         <property role="Xl_RC" value="Printing MPS node" />
                                       </node>
@@ -59856,9 +59856,9 @@
             <node concept="3uibUv" id="4Zsewfmhr1c" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGz" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFx" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="4ZsewfmhrjM" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfmhr11" resolve="mpsProject" />
               </node>
@@ -60017,7 +60017,7 @@
             <node concept="3cpWs6" id="4Zsewfmhr2c" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCl" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4Zsewfmhrkf" role="37wK5m">
                   <node concept="3cpWs3" id="4Zsewfmhrkg" role="3uHU7B">
                     <node concept="3cpWs3" id="4Zsewfmhrkh" role="3uHU7B">
@@ -60077,9 +60077,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="4Zsewfmhr2w" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFF" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8j" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="4Zsewfmhrk_" role="37wK5m">
               <ref role="3cqZAo" node="4Zsewfmhr1A" resolve="model" />
             </node>
@@ -60091,7 +60091,7 @@
             <ref role="1Pybhc" to="sfyv:niTYWedjO4" resolve="ResultValues" />
             <node concept="2YIFZM" id="6CwkNK26JGL" role="37wK5m">
               <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
               <node concept="37vLTw" id="4ZsewfmhrJu" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfmhr1t" resolve="node" />
               </node>
@@ -60765,7 +60765,7 @@
             <node concept="3cpWs6" id="4Zsewfmhr6b" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCm" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4ZsewfmhrmN" role="37wK5m">
                   <node concept="3cpWs3" id="4ZsewfmhrmO" role="3uHU7B">
                     <node concept="Xl_RD" id="4ZsewfmhrmP" role="3uHU7B">
@@ -60814,7 +60814,7 @@
             <node concept="3cpWs6" id="4Zsewfmhr6w" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JCn" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="4ZsewfmhrmY" role="37wK5m">
                   <node concept="3cpWs3" id="4ZsewfmhrmZ" role="3uHU7B">
                     <node concept="Xl_RD" id="4Zsewfmhrn0" role="3uHU7B">
@@ -60874,7 +60874,7 @@
                     <node concept="3cpWs6" id="4Zsewfmhrby" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JCo" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4Zsewfmhrni" role="37wK5m">
                           <property role="Xl_RC" value="ADD is not a valid operation for REFERENCE" />
                         </node>
@@ -60899,7 +60899,7 @@
                     <node concept="3cpWs6" id="4ZsewfmhrbI" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JCp" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4Zsewfmhrnp" role="37wK5m">
                           <property role="Xl_RC" value="references is required for SET REFERENCE" />
                         </node>
@@ -61021,7 +61021,7 @@
                               </node>
                               <node concept="2YIFZM" id="6CwkNK26JCq" role="37vLTx">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="Xl_RD" id="4ZsewfmhrnF" role="37wK5m">
                                   <property role="Xl_RC" value="Invalid reference triplet: expected at least 3 elements" />
                                 </node>
@@ -61241,7 +61241,7 @@
                                   </node>
                                   <node concept="2YIFZM" id="6CwkNK26JCr" role="37vLTx">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="Xl_RD" id="4ZsewfmhroB" role="37wK5m">
                                       <property role="Xl_RC" value="referenceRole (triplet[1]) must not be null or empty" />
                                     </node>
@@ -61264,7 +61264,7 @@
                                 </node>
                                 <node concept="2YIFZM" id="6CwkNK26JCs" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="Xl_RD" id="4ZsewfmhroI" role="37wK5m">
                                     <property role="Xl_RC" value="nodeReference (triplet[0]) must not be null or empty" />
                                   </node>
@@ -61467,7 +61467,7 @@
                   <node concept="3cpWs6" id="4Zsewfmhr86" role="3cqZAp">
                     <node concept="2YIFZM" id="6CwkNK26JCt" role="3cqZAk">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="Xl_RD" id="4ZsewfmhryJ" role="37wK5m">
                         <property role="Xl_RC" value="ADD is not a valid operation for PROPERTY" />
                       </node>
@@ -61492,7 +61492,7 @@
                   <node concept="3cpWs6" id="4Zsewfmhr8i" role="3cqZAp">
                     <node concept="2YIFZM" id="6CwkNK26JCu" role="3cqZAk">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="Xl_RD" id="4ZsewfmhryQ" role="37wK5m">
                         <property role="Xl_RC" value="properties is required for SET PROPERTY" />
                       </node>
@@ -61614,7 +61614,7 @@
                             </node>
                             <node concept="2YIFZM" id="6CwkNK26JCv" role="37vLTx">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="Xl_RD" id="4Zsewfmhrz8" role="37wK5m">
                                 <property role="Xl_RC" value="Invalid property triplet: expected at least 3 elements" />
                               </node>
@@ -61834,7 +61834,7 @@
                                 </node>
                                 <node concept="2YIFZM" id="6CwkNK26JCw" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="Xl_RD" id="4Zsewfmhr$4" role="37wK5m">
                                     <property role="Xl_RC" value="propertyName (triplet[1]) must not be null or empty" />
                                   </node>
@@ -61857,7 +61857,7 @@
                               </node>
                               <node concept="2YIFZM" id="6CwkNK26JCx" role="37vLTx">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="Xl_RD" id="4Zsewfmhr$b" role="37wK5m">
                                   <property role="Xl_RC" value="nodeReference (triplet[0]) must not be null or empty" />
                                 </node>
@@ -62069,7 +62069,7 @@
                       <node concept="3cpWs6" id="4Zsewfmhr7F" role="3cqZAp">
                         <node concept="2YIFZM" id="6CwkNK26JCy" role="3cqZAk">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="Xl_RD" id="4ZsewfmhrIc" role="37wK5m">
                             <property role="Xl_RC" value="childNodeRef is required for SET CHILD" />
                           </node>
@@ -62117,7 +62117,7 @@
                     <node concept="3cpWs6" id="4Zsewfmhr6W" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JCz" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4ZsewfmhrIj" role="37wK5m">
                           <property role="Xl_RC" value="nodeReference is required for ADD CHILD" />
                         </node>
@@ -62142,7 +62142,7 @@
                     <node concept="3cpWs6" id="4Zsewfmhr78" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JC$" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4ZsewfmhrIq" role="37wK5m">
                           <property role="Xl_RC" value="childRole is required for ADD CHILD" />
                         </node>
@@ -62167,7 +62167,7 @@
                     <node concept="3cpWs6" id="4Zsewfmhr7k" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JC_" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="4ZsewfmhrIx" role="37wK5m">
                           <property role="Xl_RC" value="childJson is required for ADD CHILD" />
                         </node>
@@ -62591,7 +62591,7 @@
                                     <ref role="37wK5l" node="4Zsewfm91tf" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEE" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="4ZsewfmiGhg" role="37wK5m">
                                         <property role="Xl_RC" value="Updating MPS node" />
                                       </node>
@@ -63552,7 +63552,7 @@
                           <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                           <node concept="2YIFZM" id="6CwkNK26JHp" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyWNal" resolve="modelReferenceJsonObject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="5nWn_qyZ2ka" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyZ1hN" resolve="modelImport" />
                             </node>
@@ -63651,7 +63651,7 @@
                           <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                           <node concept="2YIFZM" id="6CwkNK26JHs" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyWNaz" resolve="languageReferenceJsonObject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="5nWn_qyZ2ke" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyZ1io" resolve="language" />
                             </node>
@@ -63707,7 +63707,7 @@
                         </node>
                         <node concept="2YIFZM" id="6CwkNK26JHm" role="33vP2m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="5nWn_qyZ1mN" role="37wK5m">
                             <ref role="3cqZAo" node="5nWn_qyZ1jT" resolve="devkitRef" />
                           </node>
@@ -63931,7 +63931,7 @@
                                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                                   <node concept="2YIFZM" id="6CwkNK26JHt" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyWNaz" resolve="languageReferenceJsonObject" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="37vLTw" id="5nWn_qyZ2mw" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qyZ1jI" resolve="lang" />
                                     </node>
@@ -64061,7 +64061,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHw" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="5nWn_qyZ2mL" role="37wK5m">
                       <ref role="3cqZAo" node="5nWn_qyZ1k1" resolve="engaged" />
                     </node>
@@ -64215,7 +64215,7 @@
                       <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                       <node concept="2YIFZM" id="6CwkNK26JHU" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyXOtE" resolve="nodeHierarchyJsonObject" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="37vLTw" id="5nWn_qyZ2n3" role="37wK5m">
                           <ref role="3cqZAo" node="5nWn_qyZ1kT" resolve="root" />
                         </node>
@@ -64549,7 +64549,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHu" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyWNaL" resolve="namedReferenceJsonArray" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3K4zz7" id="5nWn_qyZjbQ" role="37wK5m">
                       <node concept="3y3z36" id="5nWn_qyZjbR" role="3K4Cdx">
                         <node concept="37vLTw" id="5nWn_qyZjbS" role="3uHU7B">
@@ -64723,7 +64723,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHv" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyWNaL" resolve="namedReferenceJsonArray" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3K4zz7" id="5nWn_qyZjcA" role="37wK5m">
                       <node concept="3y3z36" id="5nWn_qyZjcB" role="3K4Cdx">
                         <node concept="37vLTw" id="5nWn_qyZjcC" role="3uHU7B">
@@ -64857,7 +64857,7 @@
                   </node>
                   <node concept="2YIFZM" id="6CwkNK26JHx" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3K4zz7" id="5nWn_qyZjdc" role="37wK5m">
                       <node concept="3y3z36" id="5nWn_qyZjdd" role="3K4Cdx">
                         <node concept="37vLTw" id="5nWn_qyZjde" role="3uHU7B">
@@ -64979,7 +64979,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JHy" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz0AjU" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjju" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgWr" resolve="langDescriptor" />
@@ -65060,7 +65060,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JHz" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz0Gkk" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjjP" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgWr" resolve="langDescriptor" />
@@ -65174,7 +65174,7 @@
                           <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                           <node concept="2YIFZM" id="6CwkNK26JHq" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyWNal" resolve="modelReferenceJsonObject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="5nWn_qyZjen" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyZgXu" resolve="accessoryModel" />
                             </node>
@@ -65240,7 +65240,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JH$" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz0M94" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjkc" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgXG" resolve="genDescriptor" />
@@ -65334,7 +65334,7 @@
                           </node>
                           <node concept="2YIFZM" id="6CwkNK26JHn" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyWN9Y" resolve="moduleReferenceJsonObject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="2OqwBi" id="5nWn_qz0RMa" role="37wK5m">
                               <node concept="37vLTw" id="5nWn_qyZjkz" role="2Oq$k0">
                                 <ref role="3cqZAo" node="5nWn_qyZgXG" resolve="genDescriptor" />
@@ -65389,7 +65389,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JH_" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz0RMp" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjkB" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgYr" resolve="dkDescriptor" />
@@ -65470,7 +65470,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JHA" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz0XMN" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjkY" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgYr" resolve="dkDescriptor" />
@@ -65551,7 +65551,7 @@
                       </node>
                       <node concept="2YIFZM" id="6CwkNK26JHB" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qyWNbI" resolve="namedReferenceJsonArray" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="2OqwBi" id="5nWn_qz13Bz" role="37wK5m">
                           <node concept="37vLTw" id="5nWn_qyZjll" role="2Oq$k0">
                             <ref role="3cqZAo" node="5nWn_qyZgYr" resolve="dkDescriptor" />
@@ -65645,7 +65645,7 @@
                           </node>
                           <node concept="2YIFZM" id="6CwkNK26JHr" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyWNal" resolve="modelReferenceJsonObject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="2OqwBi" id="5nWn_qz19sk" role="37wK5m">
                               <node concept="37vLTw" id="5nWn_qyZjlG" role="2Oq$k0">
                                 <ref role="3cqZAo" node="5nWn_qyZgYr" resolve="dkDescriptor" />
@@ -67475,7 +67475,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCA" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qz3m3y" role="37wK5m">
                       <property role="Xl_RC" value="ClassLoaderManager not found" />
                     </node>
@@ -67622,7 +67622,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JCB" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="5nWn_qz3m5e" role="37wK5m">
                         <node concept="3cpWs3" id="5nWn_qz3m5f" role="3uHU7B">
                           <node concept="3cpWs3" id="5nWn_qz3m5g" role="3uHU7B">
@@ -68204,7 +68204,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JDG" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qz48Bw" role="37wK5m">
                       <property role="Xl_RC" value="Parameters 'startingPoint' and 'moduleKind' cannot be used together." />
                     </node>
@@ -68320,9 +68320,9 @@
                                   <node concept="37vLTw" id="5nWn_qz490x" role="3K4Cdx">
                                     <ref role="3cqZAo" node="5nWn_qz48fW" resolve="includeStubModules" />
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JEY" role="3K4E3e">
+                                  <node concept="2YIFZM" id="1nDQJ8nWp7o" role="3K4E3e">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz490z" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68330,9 +68330,9 @@
                                       <ref role="3cqZAo" node="5nWn_qz48g6" resolve="startingPoint" />
                                     </node>
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JEP" role="3K4GZi">
+                                  <node concept="2YIFZM" id="1nDQJ8nWp7d" role="3K4GZi">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyCMpl" resolve="resolveNodeReference" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz490A" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68390,7 +68390,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE2O" resolve="ResultValues.ToolOk" />
                                       <node concept="2YIFZM" id="6CwkNK26JHV" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qyXOtE" resolve="nodeHierarchyJsonObject" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="37vLTw" id="5nWn_qz490Y" role="37wK5m">
                                           <ref role="3cqZAo" node="5nWn_qz490D" resolve="node" />
                                         </node>
@@ -68413,9 +68413,9 @@
                                   <node concept="37vLTw" id="5nWn_qz4914" role="3K4Cdx">
                                     <ref role="3cqZAo" node="5nWn_qz48fW" resolve="includeStubModules" />
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JFW" role="3K4E3e">
+                                  <node concept="2YIFZM" id="1nDQJ8nWp8G" role="3K4E3e">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyGWr3" resolve="resolveModelPreferringProject" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz4916" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68423,9 +68423,9 @@
                                       <ref role="3cqZAo" node="5nWn_qz48g6" resolve="startingPoint" />
                                     </node>
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JFR" role="3K4GZi">
+                                  <node concept="2YIFZM" id="1nDQJ8nWp8$" role="3K4GZi">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyGFj3" resolve="resolveModel" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz4919" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68484,9 +68484,9 @@
                                   <node concept="37vLTw" id="5nWn_qz491u" role="3K4Cdx">
                                     <ref role="3cqZAo" node="5nWn_qz48fW" resolve="includeStubModules" />
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JGe" role="3K4E3e">
+                                  <node concept="2YIFZM" id="1nDQJ8nXHF7" role="3K4E3e">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyHKWb" resolve="resolveModulePreferringProject" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz491w" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68494,9 +68494,9 @@
                                       <ref role="3cqZAo" node="5nWn_qz48g6" resolve="startingPoint" />
                                     </node>
                                   </node>
-                                  <node concept="2YIFZM" id="6CwkNK26JG0" role="3K4GZi">
+                                  <node concept="2YIFZM" id="1nDQJ8nXHET" role="3K4GZi">
                                     <ref role="37wK5l" to="sfyv:5nWn_qyHuUY" resolve="resolveModule" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                     <node concept="37vLTw" id="5nWn_qz491z" role="37wK5m">
                                       <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                     </node>
@@ -68524,7 +68524,7 @@
                                     <node concept="10P_77" id="5nWn_qz491H" role="1tU5fm" />
                                     <node concept="2YIFZM" id="6CwkNK26JEK" role="33vP2m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qyCrdT" resolve="isModuleInSelectedProject" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" />
                                       <node concept="37vLTw" id="5nWn_qz491J" role="37wK5m">
                                         <ref role="3cqZAo" node="5nWn_qz48fU" resolve="mpsProject" />
                                       </node>
@@ -68580,7 +68580,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JCC" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="5nWn_qz4924" role="37wK5m">
                                           <node concept="3cpWs3" id="5nWn_qz4925" role="3uHU7B">
                                             <node concept="Xl_RD" id="5nWn_qz4926" role="3uHU7B">
@@ -68612,7 +68612,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JCD" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="5nWn_qz492g" role="37wK5m">
                                       <node concept="3cpWs3" id="5nWn_qz492h" role="3uHU7B">
                                         <node concept="Xl_RD" id="5nWn_qz492i" role="3uHU7B">
@@ -69832,7 +69832,7 @@
                                   </node>
                                   <node concept="2YIFZM" id="6CwkNK26JDH" role="37vLTx">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="5nWn_qz518X" role="37wK5m">
                                       <node concept="Xl_RD" id="5nWn_qz518Y" role="3uHU7B">
                                         <property role="Xl_RC" value="Failed to serialize result: " />
@@ -69867,7 +69867,7 @@
                                 </node>
                                 <node concept="2YIFZM" id="6CwkNK26JHe" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyMn0e" resolve="finalizeResult" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="2OqwBi" id="5nWn_qz52ci" role="37wK5m">
                                     <node concept="2ShNRf" id="5nWn_qz527o" role="2Oq$k0">
                                       <node concept="1pGfFk" id="5nWn_qz527r" role="2ShVmc">
@@ -70585,7 +70585,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCE" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qySs7S" role="37wK5m">
                       <property role="Xl_RC" value="Missing 'nodeReference'" />
                     </node>
@@ -70645,9 +70645,9 @@
                         <property role="TrG5h" value="get" />
                         <node concept="3clFbS" id="5nWn_qySsBw" role="3clF47">
                           <node concept="3cpWs6" id="5nWn_qySsBx" role="3cqZAp">
-                            <node concept="2YIFZM" id="6CwkNK26JEZ" role="3cqZAk">
+                            <node concept="2YIFZM" id="1nDQJ8nWp7p" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qySsBz" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qySrCX" resolve="mpsProject" />
                               </node>
@@ -70687,7 +70687,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JEo" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8Sy" resolve="invalidReference" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qySs8y" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qySs8z" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qySs8$" role="3uHU7B">
@@ -71463,9 +71463,9 @@
                             <node concept="3uibUv" id="5nWn_qyTbOL" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGo" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFm" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qyTbON" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyTbyC" resolve="mpsProject" />
                               </node>
@@ -71538,9 +71538,9 @@
                             <node concept="3uibUv" id="5nWn_qyTbPe" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIUiE" resolve="AbstractOps.RootableConceptResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGD" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFC" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyK8b$" resolve="resolveRootableConcept" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qyTbPg" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyTbyC" resolve="mpsProject" />
                               </node>
@@ -71924,9 +71924,9 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="5nWn_qyTbRu" role="3cqZAp">
-                          <node concept="2YIFZM" id="6CwkNK26JFG" role="3clFbG">
+                          <node concept="2YIFZM" id="1nDQJ8nWp8k" role="3clFbG">
                             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="5nWn_qyTbRw" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyTbP4" resolve="model" />
                             </node>
@@ -71938,7 +71938,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE2O" resolve="ResultValues.ToolOk" />
                               <node concept="2YIFZM" id="6CwkNK26JGM" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="37vLTw" id="5nWn_qyTbR_" role="37wK5m">
                                   <ref role="3cqZAo" node="5nWn_qyTbPF" resolve="newNode" />
                                 </node>
@@ -72468,7 +72468,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JCF" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="2OqwBi" id="5nWn_qyTJM_" role="37wK5m">
                         <node concept="37vLTw" id="5nWn_qyTJIW" role="2Oq$k0">
                           <ref role="3cqZAo" node="5nWn_qyTIPj" resolve="e" />
@@ -72531,7 +72531,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JEc" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyTJdz" role="37wK5m">
                       <property role="Xl_RC" value="JSON input is null or empty" />
                     </node>
@@ -72559,7 +72559,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JEd" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="5nWn_qyTJdC" role="37wK5m">
                         <node concept="Xl_RD" id="5nWn_qyTJdD" role="3uHU7B">
                           <property role="Xl_RC" value="Failed to parse JSON: " />
@@ -72658,7 +72658,7 @@
                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                       <node concept="2YIFZM" id="6CwkNK26JCG" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyTJev" role="37wK5m">
                           <node concept="Xl_RD" id="5nWn_qyTJew" role="3uHU7B">
                             <property role="Xl_RC" value="Expected a JSON object or array, got " />
@@ -72739,7 +72739,7 @@
                           <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                           <node concept="2YIFZM" id="6CwkNK26JCH" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="3cpWs3" id="5nWn_qyTJhb" role="37wK5m">
                               <node concept="3cpWs3" id="5nWn_qyTJhc" role="3uHU7B">
                                 <node concept="Xl_RD" id="5nWn_qyTJhd" role="3uHU7B">
@@ -72821,9 +72821,9 @@
                             <node concept="3uibUv" id="5nWn_qyTJN_" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JGp" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFn" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qyTJNB" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyTIOZ" resolve="mpsProject" />
                               </node>
@@ -73139,9 +73139,9 @@
                                 <node concept="3uibUv" id="5nWn_qyTJPz" role="1tU5fm">
                                   <ref role="3uigEE" to="sfyv:5nWn_qyIUiE" resolve="AbstractOps.RootableConceptResolution" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JGC" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nXHFB" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyK89t" resolve="resolveRootableConcept" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="5nWn_qyTJP_" role="37wK5m">
                                     <ref role="3cqZAo" node="5nWn_qyTIOZ" resolve="mpsProject" />
                                   </node>
@@ -73208,7 +73208,7 @@
                                         <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                         <node concept="2YIFZM" id="6CwkNK26JCI" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="3cpWs3" id="5nWn_qyTJQ1" role="37wK5m">
                                             <node concept="3cpWs3" id="5nWn_qyTJQ2" role="3uHU7B">
                                               <node concept="3cpWs3" id="5nWn_qyTJQ3" role="3uHU7B">
@@ -73295,7 +73295,7 @@
                                       <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JCJ" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="5nWn_qyTJQy" role="37wK5m">
                                           <node concept="3cpWs3" id="5nWn_qyTJQz" role="3uHU7B">
                                             <node concept="Xl_RD" id="5nWn_qyTJQ$" role="3uHU7B">
@@ -73430,7 +73430,7 @@
                                         <ref role="37wK5l" node="5nWn_qyOT5W" resolve="withFixReferencesInfo" />
                                         <node concept="2YIFZM" id="6CwkNK26JGN" role="37wK5m">
                                           <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                           <node concept="37vLTw" id="5nWn_qyTJTf" role="37wK5m">
                                             <ref role="3cqZAo" node="5nWn_qyTJR6" resolve="newNode" />
                                           </node>
@@ -73522,9 +73522,9 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="5nWn_qyTJRN" role="3cqZAp">
-                          <node concept="2YIFZM" id="6CwkNK26JFH" role="3clFbG">
+                          <node concept="2YIFZM" id="1nDQJ8nWp8l" role="3clFbG">
                             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="5nWn_qyTJRP" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyTJNS" resolve="model" />
                             </node>
@@ -74182,9 +74182,9 @@
                             <node concept="3uibUv" id="5nWn_qyUFch" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG$" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFy" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qyUFcj" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyUEzg" resolve="mpsProject" />
                               </node>
@@ -74293,7 +74293,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JCK" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="5nWn_qyUFd0" role="37wK5m">
                                       <node concept="3cpWs3" id="5nWn_qyUFd1" role="3uHU7B">
                                         <node concept="Xl_RD" id="5nWn_qyUFd2" role="3uHU7B">
@@ -74333,9 +74333,9 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="5nWn_qyUFdd" role="3cqZAp">
-                          <node concept="2YIFZM" id="6CwkNK26JFI" role="3clFbG">
+                          <node concept="2YIFZM" id="1nDQJ8nWp8m" role="3clFbG">
                             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="5nWn_qyUFdf" role="37wK5m">
                               <ref role="3cqZAo" node="5nWn_qyUFcH" resolve="model" />
                             </node>
@@ -74513,7 +74513,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCL" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qyUEY_" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qyUEYA" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qyUEYB" role="3uHU7B">
@@ -74556,7 +74556,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JCM" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="2OqwBi" id="5nWn_qyUFe8" role="37wK5m">
                         <node concept="37vLTw" id="5nWn_qyUFab" role="2Oq$k0">
                           <ref role="3cqZAo" node="5nWn_qyUE_A" resolve="e" />
@@ -74619,7 +74619,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JEe" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyUEYR" role="37wK5m">
                       <property role="Xl_RC" value="JSON input is null or empty" />
                     </node>
@@ -74647,7 +74647,7 @@
                     <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                     <node concept="2YIFZM" id="6CwkNK26JEf" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="2OqwBi" id="5nWn_qyUFem" role="37wK5m">
                         <node concept="37vLTw" id="5nWn_qyUFai" role="2Oq$k0">
                           <ref role="3cqZAo" node="5nWn_qyUEAX" resolve="e" />
@@ -74719,7 +74719,7 @@
                           <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                           <node concept="2YIFZM" id="6CwkNK26JCN" role="37wK5m">
                             <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="3cpWs3" id="5nWn_qyUEZN" role="37wK5m">
                               <node concept="Xl_RD" id="5nWn_qyUEZO" role="3uHU7B">
                                 <property role="Xl_RC" value="Expected a JSON object, got " />
@@ -74786,7 +74786,7 @@
                               <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                               <node concept="2YIFZM" id="6CwkNK26JCO" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="5nWn_qyUF0z" role="37wK5m">
                                   <node concept="3cpWs3" id="5nWn_qyUF0$" role="3uHU7B">
                                     <node concept="Xl_RD" id="5nWn_qyUF0_" role="3uHU7B">
@@ -74899,9 +74899,9 @@
                             <node concept="3uibUv" id="5nWn_qyUFfo" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
                             </node>
-                            <node concept="2YIFZM" id="6CwkNK26JG_" role="33vP2m">
+                            <node concept="2YIFZM" id="1nDQJ8nXHFz" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                               <node concept="37vLTw" id="5nWn_qyUFfq" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyUE$O" resolve="mpsProject" />
                               </node>
@@ -75010,7 +75010,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JCP" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="3cpWs3" id="5nWn_qyUFg7" role="37wK5m">
                                       <node concept="3cpWs3" id="5nWn_qyUFg8" role="3uHU7B">
                                         <node concept="Xl_RD" id="5nWn_qyUFg9" role="3uHU7B">
@@ -75109,9 +75109,9 @@
                               </node>
                             </node>
                             <node concept="3clFbF" id="5nWn_qyUFgE" role="3cqZAp">
-                              <node concept="2YIFZM" id="6CwkNK26JFJ" role="3clFbG">
+                              <node concept="2YIFZM" id="1nDQJ8nWp8n" role="3clFbG">
                                 <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                 <node concept="37vLTw" id="5nWn_qyUFgG" role="37wK5m">
                                   <ref role="3cqZAo" node="5nWn_qyUFfO" resolve="model" />
                                 </node>
@@ -75126,7 +75126,7 @@
                                     <ref role="37wK5l" node="5nWn_qyOT5W" resolve="withFixReferencesInfo" />
                                     <node concept="2YIFZM" id="6CwkNK26JGO" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="37vLTw" id="5nWn_qyUFgM" role="37wK5m">
                                         <ref role="3cqZAo" node="5nWn_qyUFfF" resolve="node" />
                                       </node>
@@ -76101,7 +76101,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCQ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyVeEq" role="37wK5m">
                       <property role="Xl_RC" value="Scope 'roots' is not supported by f1re-mcp-search-root-node-by-name; use 'all', 'editable', 'models', or 'modules'." />
                     </node>
@@ -76467,46 +76467,60 @@
                                 <node concept="3Tqbb2" id="Y0qizJrbtA" role="1tU5fm" />
                               </node>
                               <node concept="3clFbS" id="5nWn_qyVfiY" role="2LFqv$">
-                                <node concept="3clFbJ" id="5nWn_qyVfiZ" role="3cqZAp">
-                                  <node concept="2OqwBi" id="5nWn_qyVfj0" role="3clFbw">
-                                    <node concept="37vLTw" id="5nWn_qyVfj1" role="2Oq$k0">
-                                      <ref role="3cqZAo" node="5nWn_qyVbVv" resolve="nameSet" />
-                                    </node>
-                                    <node concept="liA8E" id="5nWn_qyVfj2" role="2OqNvi">
-                                      <ref role="37wK5l" to="33ny:~Set.contains(java.lang.Object)" resolve="contains" />
-                                      <node concept="2OqwBi" id="Y0qizJt8q4" role="37wK5m">
-                                        <node concept="1eOMI4" id="Y0qizJt8q7" role="2Oq$k0">
-                                          <node concept="1PxgMI" id="Y0qizJt8q9" role="1eOMHV">
-                                            <node concept="37vLTw" id="Y0qizJt8qc" role="1m5AlR">
-                                              <ref role="3cqZAo" node="5nWn_qyVfiW" resolve="root" />
+                                <node concept="3clFbJ" id="1nDQJ8o8dyJ" role="3cqZAp">
+                                  <node concept="3clFbS" id="1nDQJ8o8dyL" role="3clFbx">
+                                    <node concept="3clFbJ" id="5nWn_qyVfiZ" role="3cqZAp">
+                                      <node concept="2OqwBi" id="5nWn_qyVfj0" role="3clFbw">
+                                        <node concept="37vLTw" id="5nWn_qyVfj1" role="2Oq$k0">
+                                          <ref role="3cqZAo" node="5nWn_qyVbVv" resolve="nameSet" />
+                                        </node>
+                                        <node concept="liA8E" id="5nWn_qyVfj2" role="2OqNvi">
+                                          <ref role="37wK5l" to="33ny:~Set.contains(java.lang.Object)" resolve="contains" />
+                                          <node concept="2OqwBi" id="Y0qizJt8q4" role="37wK5m">
+                                            <node concept="1eOMI4" id="Y0qizJt8q7" role="2Oq$k0">
+                                              <node concept="1PxgMI" id="Y0qizJt8q9" role="1eOMHV">
+                                                <node concept="37vLTw" id="Y0qizJt8qc" role="1m5AlR">
+                                                  <ref role="3cqZAo" node="5nWn_qyVfiW" resolve="root" />
+                                                </node>
+                                                <node concept="chp4Y" id="Y0qizJt8qd" role="3oSUPX">
+                                                  <ref role="cht4Q" to="tpck:h0TrEE$" resolve="INamedConcept" />
+                                                </node>
+                                              </node>
                                             </node>
-                                            <node concept="chp4Y" id="Y0qizJt8qd" role="3oSUPX">
-                                              <ref role="cht4Q" to="tpck:h0TrEE$" resolve="INamedConcept" />
+                                            <node concept="3TrcHB" id="Y0qizJt8qe" role="2OqNvi">
+                                              <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
                                             </node>
                                           </node>
                                         </node>
-                                        <node concept="3TrcHB" id="Y0qizJt8qe" role="2OqNvi">
-                                          <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                                      </node>
+                                      <node concept="3clFbS" id="5nWn_qyVfj5" role="3clFbx">
+                                        <node concept="3clFbF" id="5nWn_qyVfj6" role="3cqZAp">
+                                          <node concept="2OqwBi" id="5nWn_qyVfj7" role="3clFbG">
+                                            <node concept="37vLTw" id="5nWn_qyVfj8" role="2Oq$k0">
+                                              <ref role="3cqZAo" node="5nWn_qyVfiF" resolve="results" />
+                                            </node>
+                                            <node concept="liA8E" id="5nWn_qyVfj9" role="2OqNvi">
+                                              <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
+                                              <node concept="2YIFZM" id="6CwkNK26JGP" role="37wK5m">
+                                                <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
+                                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
+                                                <node concept="37vLTw" id="5nWn_qyVfjb" role="37wK5m">
+                                                  <ref role="3cqZAo" node="5nWn_qyVfiW" resolve="root" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
                                         </node>
                                       </node>
                                     </node>
                                   </node>
-                                  <node concept="3clFbS" id="5nWn_qyVfj5" role="3clFbx">
-                                    <node concept="3clFbF" id="5nWn_qyVfj6" role="3cqZAp">
-                                      <node concept="2OqwBi" id="5nWn_qyVfj7" role="3clFbG">
-                                        <node concept="37vLTw" id="5nWn_qyVfj8" role="2Oq$k0">
-                                          <ref role="3cqZAo" node="5nWn_qyVfiF" resolve="results" />
-                                        </node>
-                                        <node concept="liA8E" id="5nWn_qyVfj9" role="2OqNvi">
-                                          <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
-                                          <node concept="2YIFZM" id="6CwkNK26JGP" role="37wK5m">
-                                            <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
-                                            <node concept="37vLTw" id="5nWn_qyVfjb" role="37wK5m">
-                                              <ref role="3cqZAo" node="5nWn_qyVfiW" resolve="root" />
-                                            </node>
-                                          </node>
-                                        </node>
+                                  <node concept="2OqwBi" id="1nDQJ8o8VFf" role="3clFbw">
+                                    <node concept="37vLTw" id="1nDQJ8o8Nbm" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="5nWn_qyVfiW" resolve="root" />
+                                    </node>
+                                    <node concept="1mIQ4w" id="1nDQJ8o94eM" role="2OqNvi">
+                                      <node concept="chp4Y" id="1nDQJ8o9cH9" role="cj9EA">
+                                        <ref role="cht4Q" to="tpck:h0TrEE$" resolve="INamedConcept" />
                                       </node>
                                     </node>
                                   </node>
@@ -77011,7 +77025,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCR" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyVVtb" role="37wK5m">
                       <property role="Xl_RC" value="source 'console' is not supported by this port (the MPS Console integration was intentionally dropped); only 'editor' is available." />
                     </node>
@@ -77048,7 +77062,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCS" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qyVVti" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qyVVtj" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qyVVtk" role="3uHU7B">
@@ -77188,7 +77202,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JDI" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyVVtN" role="37wK5m">
                       <property role="Xl_RC" value="No MPS editor is currently open" />
                     </node>
@@ -77223,7 +77237,7 @@
                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                   <node concept="2YIFZM" id="6CwkNK26JDJ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="5nWn_qyVVub" role="37wK5m">
                       <property role="Xl_RC" value="Could not detect the current root node" />
                     </node>
@@ -77350,7 +77364,7 @@
                                   <ref role="37wK5l" to="sfyv:niTYWefE36" resolve="ResultValues.ToolErr" />
                                   <node concept="2YIFZM" id="6CwkNK26JDK" role="37wK5m">
                                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                     <node concept="Xl_RD" id="5nWn_qyW4LM" role="37wK5m">
                                       <property role="Xl_RC" value="Could not detect the current root node" />
                                     </node>
@@ -77485,7 +77499,7 @@
                             </node>
                             <node concept="2YIFZM" id="6CwkNK26JGQ" role="33vP2m">
                               <ref role="37wK5l" to="sfyv:5nWn_qyL88s" resolve="nodeInfoJsonObject" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="37vLTw" id="5nWn_qyW4MB" role="37wK5m">
                                 <ref role="3cqZAo" node="5nWn_qyW4Lp" resolve="node" />
                               </node>
@@ -78697,9 +78711,9 @@
             <node concept="3uibUv" id="5nWn_qyDFgJ" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JEQ" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7e" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCMpl" resolve="resolveNodeReference" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="5nWn_qyDFFd" role="37wK5m">
                 <ref role="3cqZAo" node="5nWn_qyDFgy" resolve="mpsProject" />
               </node>
@@ -78749,9 +78763,9 @@
                 <node concept="3uibUv" id="5nWn_qyDFh5" role="1tU5fm">
                   <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JEN" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nWp77" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyCDxB" resolve="resolveNodeReference" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="5nWn_qyDFFn" role="37wK5m">
                     <ref role="3cqZAo" node="5nWn_qyDFgD" resolve="repo" />
                   </node>
@@ -78791,7 +78805,7 @@
                       <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                       <node concept="2YIFZM" id="6CwkNK26JE$" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8T2" resolve="crossProjectErr" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyDHwW" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyDHwX" role="3uHU7B">
                             <node concept="Xl_RD" id="5nWn_qyDHwY" role="3uHU7B">
@@ -78817,7 +78831,7 @@
                   <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCT" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qyDHx4" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qyDHx5" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qyDHx6" role="3uHU7B">
@@ -78860,7 +78874,7 @@
                   <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                   <node concept="2YIFZM" id="6CwkNK26JCU" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="5nWn_qyDHxr" role="37wK5m">
                       <node concept="3cpWs3" id="5nWn_qyDHxs" role="3uHU7B">
                         <node concept="Xl_RD" id="5nWn_qyDHxt" role="3uHU7B">
@@ -78895,7 +78909,7 @@
                     <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                     <node concept="2YIFZM" id="6CwkNK26JCV" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="5nWn_qyDHxA" role="37wK5m">
                         <node concept="Xl_RD" id="5nWn_qyDHxB" role="3uHU7B">
                           <property role="Xl_RC" value="Failed to populate run configuration: " />
@@ -78958,7 +78972,7 @@
                       <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                       <node concept="2YIFZM" id="6CwkNK26JCW" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyDHxJ" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyDHxK" role="3uHU7B">
                             <node concept="Xl_RD" id="5nWn_qyDHxL" role="3uHU7B">
@@ -79140,7 +79154,7 @@
                       <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                       <node concept="2YIFZM" id="6CwkNK26JCX" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyDHzN" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyDHzO" role="3uHU7B">
                             <node concept="3cpWs3" id="5nWn_qyDHzP" role="3uHU7B">
@@ -79229,7 +79243,7 @@
                       <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                       <node concept="2YIFZM" id="6CwkNK26JCY" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyDH$2" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyDH$3" role="3uHU7B">
                             <node concept="Xl_RD" id="5nWn_qyDH$4" role="3uHU7B">
@@ -79283,7 +79297,7 @@
                       <ref role="37wK5l" node="5nWn_qyDFbq" resolve="JetBrainsMPSRunConfigurationMcpToolset.RunConfigErr" />
                       <node concept="2YIFZM" id="6CwkNK26JCZ" role="37wK5m">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="3cpWs3" id="5nWn_qyDH$d" role="37wK5m">
                           <node concept="3cpWs3" id="5nWn_qyDH$e" role="3uHU7B">
                             <node concept="Xl_RD" id="5nWn_qyDH$f" role="3uHU7B">
@@ -84150,7 +84164,7 @@
               <node concept="3cpWs6" id="2fbYT1yJ3u" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JD0" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="2fbYT1yKoT" role="37wK5m">
                     <node concept="3cpWs3" id="2fbYT1yKoU" role="3uHU7B">
                       <node concept="3cpWs3" id="2fbYT1yKoV" role="3uHU7B">
@@ -84357,7 +84371,7 @@
     <property role="TrG5h" value="JetBrainsMPSIntentionsMcpToolset" />
     <node concept="3Tm1VV" id="3Kc_v6PIyq1" role="1B3o_S" />
     <node concept="3uibUv" id="3Kc_v6PIyrj" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="3Kc_v6PIySa" role="lGtFl">
       <node concept="TZ5HA" id="3Kc_v6PIySE" role="TZ5H$">
@@ -86006,9 +86020,9 @@
                 </node>
               </node>
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JI8" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nZ0wt" role="33vP2m">
               <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
               <node concept="37vLTw" id="2fbYT2SG8n" role="37wK5m">
                 <ref role="3cqZAo" node="3Kc_v6PIyxX" resolve="mpsProject" />
               </node>
@@ -86494,9 +86508,9 @@
                           <node concept="3uibUv" id="3Kc_v6PICy4" role="1tU5fm">
                             <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                           </node>
-                          <node concept="2YIFZM" id="6CwkNK26JF0" role="33vP2m">
+                          <node concept="2YIFZM" id="1nDQJ8nWp7q" role="33vP2m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="3Kc_v6PICy6" role="37wK5m">
                               <ref role="3cqZAo" node="3Kc_v6PIy$n" resolve="mpsProject" />
                             </node>
@@ -86517,7 +86531,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PICyd" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JEp" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8Sy" resolve="invalidReference" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="3cpWs3" id="3Kc_v6PICyf" role="37wK5m">
                                 <node concept="3cpWs3" id="3Kc_v6PICyg" role="3uHU7B">
                                   <node concept="Xl_RD" id="3Kc_v6PICyh" role="3uHU7B">
@@ -86566,7 +86580,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PICyx" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JD1" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="3cpWs3" id="3Kc_v6PICyz" role="37wK5m">
                                 <node concept="3cpWs3" id="3Kc_v6PICy$" role="3uHU7B">
                                   <node concept="Xl_RD" id="3Kc_v6PICy_" role="3uHU7B">
@@ -86705,7 +86719,7 @@
                             <node concept="3cpWs6" id="3Kc_v6PICzl" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JD2" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="3Kc_v6PICzn" role="37wK5m">
                                   <node concept="Xl_RD" id="3Kc_v6PICzo" role="3uHU7B">
                                     <property role="Xl_RC" value="Failed to serialize intentions: " />
@@ -86763,7 +86777,7 @@
                       <node concept="3cpWs6" id="3Kc_v6PICzF" role="3cqZAp">
                         <node concept="2YIFZM" id="6CwkNK26JHa" role="3cqZAk">
                           <ref role="37wK5l" to="sfyv:5nWn_qyMmZM" resolve="saveToTempFileResult" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="3Kc_v6PICzH" role="37wK5m">
                             <ref role="3cqZAo" node="3Kc_v6PICzg" resolve="json" />
                           </node>
@@ -88282,9 +88296,9 @@
                           <node concept="3uibUv" id="3Kc_v6PICZM" role="1tU5fm">
                             <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
                           </node>
-                          <node concept="2YIFZM" id="6CwkNK26JGA" role="33vP2m">
+                          <node concept="2YIFZM" id="1nDQJ8nXHF$" role="33vP2m">
                             <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                             <node concept="37vLTw" id="3Kc_v6PICZO" role="37wK5m">
                               <ref role="3cqZAo" node="3Kc_v6PIyHO" resolve="mpsProject" />
                             </node>
@@ -88416,9 +88430,9 @@
                               </node>
                             </node>
                           </node>
-                          <node concept="2YIFZM" id="6CwkNK26JI9" role="33vP2m">
+                          <node concept="2YIFZM" id="1nDQJ8nZ0wu" role="33vP2m">
                             <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                             <node concept="37vLTw" id="2fbYT2SvtK" role="37wK5m">
                               <ref role="3cqZAo" node="3Kc_v6PIyHO" resolve="mpsProject" />
                             </node>
@@ -88640,7 +88654,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PID1S" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JD3" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="3cpWs3" id="3Kc_v6PID1U" role="37wK5m">
                                 <node concept="3cpWs3" id="3Kc_v6PID1V" role="3uHU7B">
                                   <node concept="3cpWs3" id="3Kc_v6PID1W" role="3uHU7B">
@@ -88696,7 +88710,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PID2e" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JD4" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="2OqwBi" id="3Kc_v6PID2g" role="37wK5m">
                                 <node concept="37vLTw" id="3Kc_v6PID2h" role="2Oq$k0">
                                   <ref role="3cqZAo" node="3Kc_v6PID0J" resolve="outcome" />
@@ -88737,7 +88751,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PID2u" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JD5" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="3cpWs3" id="3Kc_v6PID2w" role="37wK5m">
                                 <node concept="3cpWs3" id="3Kc_v6PID2x" role="3uHU7B">
                                   <node concept="Xl_RD" id="3Kc_v6PID2y" role="3uHU7B">
@@ -88762,9 +88776,9 @@
                         </node>
                       </node>
                       <node concept="3clFbF" id="3Kc_v6PID2C" role="3cqZAp">
-                        <node concept="2YIFZM" id="6CwkNK26JFK" role="3clFbG">
+                        <node concept="2YIFZM" id="1nDQJ8nWp8o" role="3clFbG">
                           <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                           <node concept="37vLTw" id="3Kc_v6PID2E" role="37wK5m">
                             <ref role="3cqZAo" node="3Kc_v6PID0f" resolve="model" />
                           </node>
@@ -89093,9 +89107,9 @@
                                   <node concept="2YIFZM" id="3Kc_v6PIDYG" role="37wK5m">
                                     <ref role="1Pybhc" node="3Kc_v6PEt$M" resolve="IntentionSupport" />
                                     <ref role="37wK5l" node="3Kc_v6PEtEn" resolve="countSeverities" />
-                                    <node concept="2YIFZM" id="6CwkNK26JIa" role="37wK5m">
+                                    <node concept="2YIFZM" id="1nDQJ8nZ0wv" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                                       <node concept="37vLTw" id="2fbYT2SiZ$" role="37wK5m">
                                         <ref role="3cqZAo" node="3Kc_v6PIyHO" resolve="mpsProject" />
                                       </node>
@@ -89164,7 +89178,7 @@
                             <node concept="3cpWs6" id="3Kc_v6PID53" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JD6" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="3Kc_v6PID55" role="37wK5m">
                                   <node concept="Xl_RD" id="3Kc_v6PID56" role="3uHU7B">
                                     <property role="Xl_RC" value="Failed to serialize apply result: " />
@@ -89200,7 +89214,7 @@
                           <node concept="3cpWs6" id="3Kc_v6PID5h" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JGX" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="2OqwBi" id="3Kc_v6PID5j" role="37wK5m">
                                 <node concept="2ShNRf" id="3Kc_v6PID5k" role="2Oq$k0">
                                   <node concept="1pGfFk" id="1ooV1Ot9B3A" role="2ShVmc">
@@ -89471,7 +89485,7 @@
                                     <ref role="37wK5l" node="3Kc_v6PIyRD" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEF" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="3Kc_v6PIC6j" role="37wK5m">
                                         <property role="Xl_RC" value="Listing MPS node intentions" />
                                       </node>
@@ -89882,7 +89896,7 @@
                                     <ref role="37wK5l" node="3Kc_v6PIyRD" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEG" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="3Kc_v6PICmT" role="37wK5m">
                                         <property role="Xl_RC" value="Applying MPS intention/quick fix" />
                                       </node>
@@ -97635,7 +97649,7 @@
               <node concept="3cpWs6" id="2fbYT1EvYr" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JEg" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="2fbYT1Ewgq" role="37wK5m">
                     <node concept="37vLTw" id="2fbYT1Ew37" role="2Oq$k0">
                       <ref role="3cqZAo" node="2fbYT1EvYj" resolve="e" />
@@ -97673,7 +97687,7 @@
               <node concept="3cpWs6" id="2fbYT1EvYz" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JD7" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="2fbYT1EwgE" role="37wK5m">
                     <node concept="37vLTw" id="2fbYT1Ew3i" role="2Oq$k0">
                       <ref role="3cqZAo" node="2fbYT1EvYm" resolve="e" />
@@ -97804,7 +97818,7 @@
             <node concept="3cpWs6" id="2fbYT1EvYN" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JGY" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1Ew2f" role="37wK5m">
                   <property role="Xl_RC" value="{}" />
                 </node>
@@ -97991,7 +98005,7 @@
         <node concept="3cpWs6" id="2fbYT1EvZK" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JGZ" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <node concept="2OqwBi" id="2fbYT1Ewhc" role="37wK5m">
               <node concept="2ShNRf" id="2fbYT1Ewg7" role="2Oq$k0">
                 <node concept="1pGfFk" id="2fbYT1Ewgb" role="2ShVmc">
@@ -98526,7 +98540,7 @@
             <node concept="3cpWs6" id="2fbYT1C7$k" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JDL" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="2fbYT1C7SK" role="37wK5m">
                   <node concept="Xl_RD" id="2fbYT1C7SL" role="3uHU7B">
                     <property role="Xl_RC" value="Validation errors:\n" />
@@ -98772,7 +98786,7 @@
               <node concept="3cpWs6" id="2fbYT1C7DH" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JD8" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="2fbYT1C7T3" role="37wK5m">
                     <node concept="3cpWs3" id="2fbYT1C7T4" role="3uHU7B">
                       <node concept="3cpWs3" id="2fbYT1C7T5" role="3uHU7B">
@@ -100083,7 +100097,7 @@
                 <node concept="3cpWs6" id="2fbYT1C7Df" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDM" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="2fbYT1C7Xe" role="37wK5m">
                       <node concept="Xl_RD" id="2fbYT1C7Xf" role="3uHU7B">
                         <property role="Xl_RC" value="Errors during concept creation:\n" />
@@ -101109,7 +101123,7 @@
                             <node concept="3cpWs6" id="2fbYT1EZvq" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JDN" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="2fbYT1EZy3" role="37wK5m">
                                   <node concept="Xl_RD" id="2fbYT1EZy4" role="3uHU7B">
                                     <property role="Xl_RC" value="Validation errors:\n" />
@@ -101186,7 +101200,7 @@
                               <node concept="3cpWs6" id="2fbYT1EZvQ" role="3cqZAp">
                                 <node concept="2YIFZM" id="6CwkNK26JD9" role="3cqZAk">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="2fbYT1EZys" role="37wK5m">
                                     <node concept="3cpWs3" id="2fbYT1EZyt" role="3uHU7B">
                                       <node concept="3cpWs3" id="2fbYT1EZyu" role="3uHU7B">
@@ -101476,7 +101490,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JH0" role="3K4GZi">
                 <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1EZxd" role="37wK5m">
                   <property role="Xl_RC" value="true" />
                 </node>
@@ -101503,7 +101517,7 @@
     <property role="TrG5h" value="EditorMarkerScaffolder" />
     <node concept="3Tm1VV" id="68XnLXHc0ia" role="1B3o_S" />
     <node concept="3uibUv" id="68XnLXHc0ib" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="68XnLXHc0t_" role="lGtFl">
       <node concept="TZ5HA" id="68XnLXHc0tS" role="TZ5H$">
@@ -102421,7 +102435,7 @@
                           </node>
                           <node concept="2YIFZM" id="6CwkNK26JHI" role="3uHU7w">
                             <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="68XnLXHc0$z" role="37wK5m">
                               <ref role="3cqZAo" node="68XnLXHc0ip" resolve="sConcept" />
                             </node>
@@ -102801,7 +102815,7 @@
                     <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
                     <node concept="2YIFZM" id="6CwkNK26JHJ" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="37vLTw" id="68XnLXHc1vE" role="37wK5m">
                         <ref role="3cqZAo" node="68XnLXHc0n2" resolve="directSuper" />
                       </node>
@@ -103073,7 +103087,7 @@
                         </node>
                         <node concept="2YIFZM" id="6CwkNK26JHK" role="3uHU7w">
                           <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="68XnLXHc0Ay" role="37wK5m">
                             <ref role="3cqZAo" node="68XnLXHc0n2" resolve="directSuper" />
                           </node>
@@ -103945,9 +103959,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="68XnLXHc0sO" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFL" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8p" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="68XnLXHc0CC" role="37wK5m">
               <ref role="3cqZAo" node="68XnLXHc0ij" resolve="model" />
             </node>
@@ -104363,7 +104377,7 @@
             <node concept="3cpWs6" id="2fbYT1IXXK" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JDa" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="2fbYT1IY7u" role="37wK5m">
                   <node concept="3cpWs3" id="2fbYT1IY7v" role="3uHU7B">
                     <node concept="3cpWs3" id="2fbYT1IY7w" role="3uHU7B">
@@ -104432,7 +104446,7 @@
               <node concept="3cpWs6" id="2fbYT1IXYh" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JEh" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="2fbYT1IY7M" role="37wK5m">
                     <node concept="Xl_RD" id="2fbYT1IY7N" role="3uHU7B">
                       <property role="Xl_RC" value="Invalid JSON parameters: " />
@@ -104518,7 +104532,7 @@
             <node concept="3cpWs6" id="2fbYT1IXY_" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JEi" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1IY8c" role="37wK5m">
                   <property role="Xl_RC" value="Invalid JSON parameters: a JSON object is required" />
                 </node>
@@ -104595,7 +104609,7 @@
                 <node concept="3cpWs6" id="2fbYT1IXZ4" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDO" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IY8y" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'structureModelRef' is missing" />
                     </node>
@@ -104726,7 +104740,7 @@
                 <node concept="3cpWs6" id="2fbYT1IXZP" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDP" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IY8Z" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'conceptsJson', 'interfaceConceptsJson' or 'conceptNames' is missing" />
                     </node>
@@ -104777,7 +104791,7 @@
                     <node concept="3cpWs6" id="2fbYT1IY0u" role="3cqZAp">
                       <node concept="2YIFZM" id="6CwkNK26JDQ" role="3cqZAk">
                         <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                         <node concept="Xl_RD" id="2fbYT1IY9i" role="37wK5m">
                           <property role="Xl_RC" value="Parameter 'conceptNames' must be a string or an array of strings" />
                         </node>
@@ -104814,7 +104828,7 @@
                           <node concept="3cpWs6" id="2fbYT1IY0i" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JDR" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="Xl_RD" id="2fbYT1IY9q" role="37wK5m">
                                 <property role="Xl_RC" value="Parameter 'conceptNames' must contain only strings" />
                               </node>
@@ -104873,7 +104887,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY0_" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JH1" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IY9C" role="37wK5m">
                       <property role="Xl_RC" value="{}" />
                     </node>
@@ -104939,7 +104953,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY0Z" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDS" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYa1" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'structureModelRef' is missing" />
                     </node>
@@ -104975,7 +104989,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY1e" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDT" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYa5" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'enumName' is missing" />
                     </node>
@@ -105011,7 +105025,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY1t" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDU" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYa9" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'valuesJson' is missing" />
                     </node>
@@ -105079,7 +105093,7 @@
             <node concept="3cpWs6" id="2fbYT1IY1Q" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JDV" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1IYas" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'conceptRef' is missing" />
                 </node>
@@ -105128,7 +105142,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY2b" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDW" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYaJ" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'propertyName' is missing" />
                     </node>
@@ -105216,7 +105230,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY2G" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDX" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYbu" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'role' is missing" />
                     </node>
@@ -105406,7 +105420,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY3x" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDY" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYcx" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'oldName' is missing" />
                     </node>
@@ -105425,7 +105439,7 @@
                 <node concept="3cpWs6" id="2fbYT1IY3E" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JDZ" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="2fbYT1IYc_" role="37wK5m">
                       <property role="Xl_RC" value="Parameter 'newName' is missing" />
                     </node>
@@ -105498,7 +105512,7 @@
             <node concept="3cpWs6" id="2fbYT1IY45" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JE0" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1IYcK" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'oldRole' is missing" />
                 </node>
@@ -105517,7 +105531,7 @@
             <node concept="3cpWs6" id="2fbYT1IY4e" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JE1" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1IYcO" role="37wK5m">
                   <property role="Xl_RC" value="Parameter 'newRole' is missing" />
                 </node>
@@ -106089,7 +106103,7 @@
                                     <ref role="37wK5l" node="2fbYT1K88k" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEH" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="2fbYT1JkiL" role="37wK5m">
                                         <property role="Xl_RC" value="Altering MPS language structure" />
                                       </node>
@@ -110517,7 +110531,7 @@
             <node concept="3cpWs6" id="2fbYT1GZ4p" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JH2" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1GZkm" role="37wK5m">
                   <property role="Xl_RC" value="true" />
                 </node>
@@ -110546,7 +110560,7 @@
               </node>
               <node concept="2YIFZM" id="6CwkNK26JE2" role="3K4GZi">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="37vLTw" id="2fbYT1GZkv" role="37wK5m">
                   <ref role="3cqZAo" node="2fbYT1GZ4g" resolve="error" />
                 </node>
@@ -110627,7 +110641,7 @@
               <node concept="3cpWs6" id="2fbYT1InBg" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JEj" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="2fbYT1InRJ" role="37wK5m">
                     <node concept="37vLTw" id="2fbYT1InNx" role="2Oq$k0">
                       <ref role="3cqZAo" node="2fbYT1InB8" resolve="e" />
@@ -110665,7 +110679,7 @@
               <node concept="3cpWs6" id="2fbYT1InBo" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JDb" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="2fbYT1InRZ" role="37wK5m">
                     <node concept="37vLTw" id="2fbYT1InNG" role="2Oq$k0">
                       <ref role="3cqZAo" node="2fbYT1InBb" resolve="e" />
@@ -110746,7 +110760,7 @@
             <node concept="3cpWs6" id="2fbYT1InBC" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JH3" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="Xl_RD" id="2fbYT1InJ4" role="37wK5m">
                   <property role="Xl_RC" value="{}" />
                 </node>
@@ -110921,7 +110935,7 @@
                             <node concept="3cpWs6" id="2fbYT1InK2" role="3cqZAp">
                               <node concept="2YIFZM" id="6CwkNK26JE3" role="3cqZAk">
                                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="3cpWs3" id="2fbYT1InO_" role="37wK5m">
                                   <node concept="Xl_RD" id="2fbYT1InOA" role="3uHU7B">
                                     <property role="Xl_RC" value="Validation errors:\n" />
@@ -110998,7 +111012,7 @@
                               <node concept="3cpWs6" id="2fbYT1InKu" role="3cqZAp">
                                 <node concept="2YIFZM" id="6CwkNK26JDc" role="3cqZAk">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="3cpWs3" id="2fbYT1InOY" role="37wK5m">
                                     <node concept="3cpWs3" id="2fbYT1InOZ" role="3uHU7B">
                                       <node concept="3cpWs3" id="2fbYT1InP0" role="3uHU7B">
@@ -113420,7 +113434,7 @@
       </node>
       <node concept="TZ5HA" id="3Kc_v6PEtG5" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PEtG6" role="1dT_Ay">
-          <property role="1dT_AB" value=" Port notes: these live here rather than in AbstractOps because io.f1re.ai.mps.mcp.ports cannot be" />
+          <property role="1dT_AB" value=" Port notes: these live here rather than in McpUtilOps because io.f1re.ai.mps.mcp.ports cannot be" />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PEtG7" role="TZ5H$">
@@ -114694,12 +114708,12 @@
       </node>
       <node concept="TZ5HA" id="2fbYT1$Qau" role="TZ5H$">
         <node concept="1dT_AC" id="2fbYT1$Qav" role="1dT_Ay">
-          <property role="1dT_AB" value=" AbstractOps.MakeResult and AbstractOps.MakeMessage are private nested classes of the ported" />
+          <property role="1dT_AB" value=" McpDiagnosticOps.MakeResult and McpDiagnosticOps.MakeMessage are nested classes of the ported" />
         </node>
       </node>
       <node concept="TZ5HA" id="2fbYT1$Qaw" role="TZ5H$">
         <node concept="1dT_AC" id="2fbYT1$Qax" role="1dT_Ay">
-          <property role="1dT_AB" value=" AbstractOps, so only AbstractOps and its subclasses can name them. OpsBridge.performMakeOf" />
+          <property role="1dT_AB" value=" McpDiagnosticOps in io.f1re.ai.mps.mcp.utils. OpsBridge.performMakeOf" />
         </node>
       </node>
       <node concept="TZ5HA" id="2fbYT1$Qay" role="TZ5H$">
@@ -114844,7 +114858,7 @@
     <property role="TrG5h" value="PortSupport" />
     <node concept="3Tm1VV" id="3Kc_v6PKz7n" role="1B3o_S" />
     <node concept="3uibUv" id="3Kc_v6PKz7o" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="3Kc_v6PKzfM" role="lGtFl">
       <node concept="TZ5HA" id="3Kc_v6PKzg8" role="TZ5H$">
@@ -114864,7 +114878,7 @@
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKzge" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKzgf" role="1dT_Ay">
-          <property role="1dT_AB" value=" Port notes: these live here rather than in AbstractOps because io.f1re.ai.mps.mcp.ports cannot be" />
+          <property role="1dT_AB" value=" Port notes: these live here rather than in McpUtilOps because io.f1re.ai.mps.mcp.ports cannot be" />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKzgg" role="TZ5H$">
@@ -116120,7 +116134,7 @@
                   <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
                   <node concept="2YIFZM" id="6CwkNK26JHL" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="3Kc_v6PK_9t" role="37wK5m">
                       <ref role="3cqZAo" node="3Kc_v6PKzcX" resolve="ownerConcept" />
                     </node>
@@ -122108,7 +122122,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDd" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="3Kc_v6PLHZ9" role="37wK5m">
                     <node concept="3cpWs3" id="3Kc_v6PLHZa" role="3uHU7B">
                       <node concept="3cpWs3" id="3Kc_v6PLHZb" role="3uHU7B">
@@ -122241,7 +122255,7 @@
                     <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                     <node concept="2YIFZM" id="6CwkNK26JDe" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="37vLTw" id="3Kc_v6PLHZp" role="37wK5m">
                         <ref role="3cqZAo" node="3Kc_v6PLGCD" resolve="error" />
                       </node>
@@ -122332,7 +122346,7 @@
                     <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                     <node concept="2YIFZM" id="6CwkNK26JDf" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="3Kc_v6PLHZJ" role="37wK5m">
                         <node concept="3cpWs3" id="3Kc_v6PLHZK" role="3uHU7B">
                           <node concept="3cpWs3" id="3Kc_v6PLHZL" role="3uHU7B">
@@ -122463,7 +122477,7 @@
                     <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                     <node concept="2YIFZM" id="6CwkNK26JDg" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="3Kc_v6PLI0i" role="37wK5m">
                         <node concept="3cpWs3" id="3Kc_v6PLI0j" role="3uHU7B">
                           <node concept="3cpWs3" id="3Kc_v6PLI0k" role="3uHU7B">
@@ -122660,7 +122674,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDh" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="3Kc_v6PLI0W" role="37wK5m">
                     <node concept="1eOMI4" id="3Kc_v6PLI0X" role="2Oq$k0">
                       <node concept="10QFUN" id="3Kc_v6PLI0Y" role="1eOMHV">
@@ -123196,7 +123210,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDi" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="3Kc_v6PLI2S" role="37wK5m">
                     <node concept="3cpWs3" id="3Kc_v6PLI2T" role="3uHU7B">
                       <node concept="Xl_RD" id="3Kc_v6PLI2U" role="3uHU7B">
@@ -123274,7 +123288,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDj" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="3Kc_v6PLI3c" role="37wK5m">
                     <node concept="3cpWs3" id="3Kc_v6PLI3d" role="3uHU7B">
                       <node concept="Xl_RD" id="3Kc_v6PLI3e" role="3uHU7B">
@@ -123338,7 +123352,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDk" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="3Kc_v6PLI3r" role="37wK5m">
                     <node concept="3cpWs3" id="3Kc_v6PLI3s" role="3uHU7B">
                       <node concept="Xl_RD" id="3Kc_v6PLI3t" role="3uHU7B">
@@ -123406,7 +123420,7 @@
                 <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                 <node concept="2YIFZM" id="6CwkNK26JDl" role="37wK5m">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="37vLTw" id="3Kc_v6PLI3A" role="37wK5m">
                     <ref role="3cqZAo" node="3Kc_v6PLGIH" resolve="error" />
                   </node>
@@ -124053,7 +124067,7 @@
                   <ref role="37wK5l" to="33ny:~List.add(java.lang.Object)" resolve="add" />
                   <node concept="2YIFZM" id="6CwkNK26JGW" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qyL8bY" resolve="nodeInfoJsonObjectWithIndex" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="37vLTw" id="3Kc_v6PLKy2" role="37wK5m">
                       <ref role="3cqZAo" node="3Kc_v6PLGLY" resolve="node" />
                     </node>
@@ -124296,7 +124310,7 @@
               <node concept="3cpWs6" id="3Kc_v6PLGNe" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JDm" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="3cpWs3" id="3Kc_v6PLI6n" role="37wK5m">
                     <node concept="Xl_RD" id="3Kc_v6PLI6o" role="3uHU7B">
                       <property role="Xl_RC" value="Failed to serialize insert result: " />
@@ -124332,7 +124346,7 @@
             <node concept="3cpWs6" id="3Kc_v6PLGN4" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JH4" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="2OqwBi" id="3Kc_v6PLKyD" role="37wK5m">
                   <node concept="2ShNRf" id="3Kc_v6PLK3C" role="2Oq$k0">
                     <node concept="1pGfFk" id="3Kc_v6PLK3G" role="2ShVmc">
@@ -124398,7 +124412,7 @@
                   <node concept="3cpWs6" id="3Kc_v6PLGNN" role="3cqZAp">
                     <node concept="2YIFZM" id="6CwkNK26JEk" role="3cqZAk">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Si" resolve="invalidJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="2OqwBi" id="3Kc_v6PLKyS" role="37wK5m">
                         <node concept="37vLTw" id="3Kc_v6PLK3J" role="2Oq$k0">
                           <ref role="3cqZAo" node="3Kc_v6PLGNE" resolve="e" />
@@ -124415,7 +124429,7 @@
               <node concept="3cpWs6" id="3Kc_v6PLGNR" role="3cqZAp">
                 <node concept="2YIFZM" id="6CwkNK26JDn" role="3cqZAk">
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                   <node concept="2OqwBi" id="3Kc_v6PLKz6" role="37wK5m">
                     <node concept="37vLTw" id="3Kc_v6PLK3N" role="2Oq$k0">
                       <ref role="3cqZAo" node="3Kc_v6PLGNE" resolve="e" />
@@ -124492,7 +124506,7 @@
             <node concept="3cpWs6" id="3Kc_v6PLGOb" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JE4" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="2OqwBi" id="3Kc_v6PLK3V" role="37wK5m">
                   <node concept="37vLTw" id="3Kc_v6PLK3U" role="2Oq$k0">
                     <ref role="3cqZAo" node="3Kc_v6PLGNZ" resolve="preparation" />
@@ -124622,7 +124636,7 @@
                                       <ref role="37wK5l" node="3Kc_v6PLGxr" resolve="insertErr" />
                                       <node concept="2YIFZM" id="6CwkNK26JDo" role="37wK5m">
                                         <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                        <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                         <node concept="3cpWs3" id="3Kc_v6PLLc9" role="37wK5m">
                                           <node concept="3cpWs3" id="3Kc_v6PLLca" role="3uHU7B">
                                             <node concept="Xl_RD" id="3Kc_v6PLLcb" role="3uHU7B">
@@ -125038,7 +125052,7 @@
                                     <ref role="37wK5l" node="3Kc_v6PLGRh" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEI" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="3Kc_v6PLKEw" role="37wK5m">
                                         <property role="Xl_RC" value="Parsing Java and inserting nodes" />
                                       </node>
@@ -125255,12 +125269,12 @@
     <property role="TrG5h" value="OpsBridge" />
     <node concept="3Tm1VV" id="3Kc_v6PKLgg" role="1B3o_S" />
     <node concept="3uibUv" id="3Kc_v6PKLgh" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="3Kc_v6PKLhh" role="lGtFl">
       <node concept="TZ5HA" id="3Kc_v6PKLhr" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKLhs" role="1dT_Ay">
-          <property role="1dT_AB" value=" Exposes the protected static helpers of AbstractOps to ported classes that cannot extend it." />
+          <property role="1dT_AB" value=" Exposes static helpers of McpUtilOps, McpResolutionOps and McpDiagnosticOps to ported classes that cannot extend McpUtilOps." />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLht" role="TZ5H$">
@@ -125275,7 +125289,7 @@
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLhx" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKLhy" role="1dT_Ay">
-          <property role="1dT_AB" value=" these are simply inherited. In this port AbstractNodeOps does not extend AbstractOps, and Java has" />
+          <property role="1dT_AB" value=" these are simply inherited. In this port AbstractNodeOps does not extend McpUtilOps, and Java has" />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLhz" role="TZ5H$">
@@ -125285,17 +125299,17 @@
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLh_" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKLhA" role="1dT_Ay">
-          <property role="1dT_AB" value=" resolveInsertIndex from AbstractNodeOps and model resolution from AbstractOps - extends" />
+          <property role="1dT_AB" value=" resolveInsertIndex from AbstractNodeOps and model resolution from McpResolutionOps - extends" />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLhB" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKLhC" role="1dT_Ay">
-          <property role="1dT_AB" value=" AbstractNodeOps and reaches the rest through here. The protected members are accessible because" />
+          <property role="1dT_AB" value=" AbstractNodeOps and reaches the rest through here. This class extends McpUtilOps; the helpers it" />
         </node>
       </node>
       <node concept="TZ5HA" id="3Kc_v6PKLhD" role="TZ5H$">
         <node concept="1dT_AC" id="3Kc_v6PKLhE" role="1dT_Ay">
-          <property role="1dT_AB" value=" this class is a subclass of AbstractOps." />
+          <property role="1dT_AB" value=" forwards to are public." />
         </node>
       </node>
     </node>
@@ -125316,9 +125330,9 @@
       </node>
       <node concept="3clFbS" id="3Kc_v6PKLgn" role="3clF47">
         <node concept="3cpWs6" id="3Kc_v6PKLgo" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JGq" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nXHFo" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="3Kc_v6PKLhI" role="37wK5m">
               <ref role="3cqZAo" node="3Kc_v6PKLgj" resolve="mpsProject" />
             </node>
@@ -125350,9 +125364,9 @@
       </node>
       <node concept="3clFbS" id="3Kc_v6PKLgz" role="3clF47">
         <node concept="3cpWs6" id="3Kc_v6PKLg$" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JGB" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nXHF_" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="3Kc_v6PKLhN" role="37wK5m">
               <ref role="3cqZAo" node="3Kc_v6PKLgv" resolve="mpsProject" />
             </node>
@@ -125390,9 +125404,9 @@
       </node>
       <node concept="3clFbS" id="3Kc_v6PKLgL" role="3clF47">
         <node concept="3cpWs6" id="3Kc_v6PKLgM" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JIb" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nZ0ww" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
             <node concept="37vLTw" id="2fbYT36IbS" role="37wK5m">
               <ref role="3cqZAo" node="3Kc_v6PKLgF" resolve="mpsProject" />
             </node>
@@ -125433,9 +125447,9 @@
       </node>
       <node concept="3clFbS" id="3Kc_v6PKLh1" role="3clF47">
         <node concept="3cpWs6" id="3Kc_v6PKLh2" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JF1" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nWp7r" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="3Kc_v6PKLhY" role="37wK5m">
               <ref role="3cqZAo" node="3Kc_v6PKLgX" resolve="mpsProject" />
             </node>
@@ -125461,9 +125475,9 @@
       </node>
       <node concept="3clFbS" id="3Kc_v6PKLhb" role="3clF47">
         <node concept="3clFbF" id="3Kc_v6PKLhc" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFM" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8q" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="3Kc_v6PKLi3" role="37wK5m">
               <ref role="3cqZAo" node="3Kc_v6PKLh9" resolve="model" />
             </node>
@@ -125490,9 +125504,9 @@
       </node>
       <node concept="3clFbS" id="2fbYT1xRty" role="3clF47">
         <node concept="3cpWs6" id="2fbYT1xRtz" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFP" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nWp8v" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyGr2Q" resolve="resolveModel" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="2fbYT1xRuk" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1xRtu" resolve="repository" />
             </node>
@@ -125509,12 +125523,12 @@
       <node concept="P$JXv" id="2fbYT1xRtD" role="lGtFl">
         <node concept="TZ5HA" id="2fbYT1xRtR" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1xRtS" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes AbstractOps.resolveModel(SRepository, String) to the structure toolset, which is not" />
+            <property role="1dT_AB" value="Exposes McpResolutionOps.resolveModel(SRepository, String) to the structure toolset, which is not" />
           </node>
         </node>
         <node concept="TZ5HA" id="2fbYT1xRtT" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1xRtU" role="1dT_Ay">
-            <property role="1dT_AB" value="an AbstractOps subclass. Same bridging rationale as saveModelAndModuleOf above." />
+            <property role="1dT_AB" value="a McpUtilOps subclass. Same bridging rationale as saveModelAndModuleOf above." />
           </node>
         </node>
       </node>
@@ -125536,9 +125550,9 @@
       </node>
       <node concept="3clFbS" id="2fbYT1xRtJ" role="3clF47">
         <node concept="3cpWs6" id="2fbYT1xRtK" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JF5" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nWp7B" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="2fbYT1xRun" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1xRtF" resolve="mpsProject" />
             </node>
@@ -125555,7 +125569,7 @@
       <node concept="P$JXv" id="2fbYT1xRtQ" role="lGtFl">
         <node concept="TZ5HA" id="2fbYT1xRtV" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1xRtW" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes AbstractOps.resolveConceptNodePreferringProject to the structure toolset: a target" />
+            <property role="1dT_AB" value="Exposes McpResolutionOps.resolveConceptNodePreferringProject to the structure toolset: a target" />
           </node>
         </node>
         <node concept="TZ5HA" id="2fbYT1xRtX" role="TZ5H$">
@@ -125581,9 +125595,9 @@
       </node>
       <node concept="3clFbS" id="2fbYT1yTpD" role="3clF47">
         <node concept="3clFbF" id="2fbYT1yTpE" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JF4" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp7u" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyEkSF" resolve="refreshRegistries" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="2fbYT1yTqz" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1yTpB" resolve="repository" />
             </node>
@@ -125595,7 +125609,7 @@
       <node concept="P$JXv" id="2fbYT1yTpJ" role="lGtFl">
         <node concept="TZ5HA" id="2fbYT1yTqb" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1yTqc" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes AbstractOps.refreshRegistries, needed before reading back runtime concept descriptors. " />
+            <property role="1dT_AB" value="Exposes McpResolutionOps.refreshRegistries, needed before reading back runtime concept descriptors. " />
           </node>
         </node>
       </node>
@@ -125638,9 +125652,9 @@
             <node concept="3uibUv" id="2fbYT1$QDV" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:4ZsewflRogs" resolve="AbstractOps.MakeResult" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JI5" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nZ0wm" role="33vP2m">
               <ref role="37wK5l" to="sfyv:4ZsewflYto_" resolve="performMake" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
               <node concept="37vLTw" id="2fbYT1$QET" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1$QDI" resolve="mpsProject" />
               </node>
@@ -125829,12 +125843,12 @@
       <node concept="P$JXv" id="2fbYT1$QEH" role="lGtFl">
         <node concept="TZ5HA" id="2fbYT1$QEI" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1$QEJ" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes AbstractOps.performMake so the structure toolset can run CREATE_CONCEPTS with make:true," />
+            <property role="1dT_AB" value="Exposes McpDiagnosticOps.performMake so the structure toolset can run CREATE_CONCEPTS with make:true," />
           </node>
         </node>
         <node concept="TZ5HA" id="2fbYT1$QEK" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1$QEL" role="1dT_Ay">
-            <property role="1dT_AB" value="converting the private MakeResult into the module-crossing MakeOutcome carrier." />
+            <property role="1dT_AB" value="converting McpDiagnosticOps.MakeResult into the module-crossing MakeOutcome carrier." />
           </node>
         </node>
       </node>
@@ -125856,9 +125870,9 @@
       </node>
       <node concept="3clFbS" id="2fbYT1$0UZ" role="3clF47">
         <node concept="3cpWs6" id="2fbYT1$0V0" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFS" role="3cqZAk">
+          <node concept="2YIFZM" id="1nDQJ8nWp8B" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyGFki" resolve="resolveModel" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="2fbYT1$0Vo" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1$0UV" resolve="mpsProject" />
             </node>
@@ -125897,7 +125911,7 @@
         <node concept="3cpWs6" id="2fbYT1C3XA" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JHg" role="3cqZAk">
             <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
             <node concept="37vLTw" id="2fbYT1C3XQ" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1C3Xx" resolve="jsonOrPath" />
             </node>
@@ -125914,7 +125928,7 @@
       <node concept="P$JXv" id="2fbYT1C3XG" role="lGtFl">
         <node concept="TZ5HA" id="2fbYT1C3XH" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1C3XI" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes AbstractOps.readJsonOrFile: a structure request passes its concept blueprints either" />
+            <property role="1dT_AB" value="Exposes McpUtilOps.readJsonOrFile: a structure request passes its concept blueprints either" />
           </node>
         </node>
         <node concept="TZ5HA" id="2fbYT1C3XJ" role="TZ5H$">
@@ -125971,7 +125985,7 @@
                   <ref role="37wK5l" to="sfyv:5nWn_qyIBF7" resolve="AbstractOps.EditableNodeResolution.Err" />
                   <node concept="2YIFZM" id="6CwkNK26JDp" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="2fbYT1G6K$" role="37wK5m">
                       <node concept="3cpWs3" id="2fbYT1G6K_" role="3uHU7B">
                         <node concept="Xl_RD" id="2fbYT1G6KA" role="3uHU7B">
@@ -126052,7 +126066,7 @@
                   <ref role="37wK5l" to="sfyv:5nWn_qyIBF7" resolve="AbstractOps.EditableNodeResolution.Err" />
                   <node concept="2YIFZM" id="6CwkNK26JDq" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="2fbYT1G6R7" role="37wK5m">
                       <node concept="3cpWs3" id="2fbYT1G6R8" role="3uHU7B">
                         <node concept="Xl_RD" id="2fbYT1G6R9" role="3uHU7B">
@@ -126118,7 +126132,7 @@
                   <ref role="37wK5l" to="sfyv:5nWn_qyIBF7" resolve="AbstractOps.EditableNodeResolution.Err" />
                   <node concept="2YIFZM" id="6CwkNK26JE_" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8T2" resolve="crossProjectErr" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="2fbYT1G6XH" role="37wK5m">
                       <node concept="3cpWs3" id="2fbYT1G6XI" role="3uHU7B">
                         <node concept="Xl_RD" id="2fbYT1G6XJ" role="3uHU7B">
@@ -126179,7 +126193,7 @@
         </node>
         <node concept="TZ5HA" id="2fbYT1G6Ae" role="TZ5H$">
           <node concept="1dT_AC" id="2fbYT1G6Af" role="1dT_Ay">
-            <property role="1dT_AB" value=" here because the resolvers it builds on are private to AbstractOps. Port note: upstream branches" />
+            <property role="1dT_AB" value=" here because the resolvers it builds on are private to McpResolutionOps. Port note: upstream branches" />
           </node>
         </node>
         <node concept="TZ5HA" id="2fbYT1G6Ag" role="TZ5H$">
@@ -126312,7 +126326,7 @@
     <property role="TrG5h" value="EditorScaffoldSupport" />
     <node concept="3Tm1VV" id="68XnLXHbPM0" role="1B3o_S" />
     <node concept="3uibUv" id="68XnLXHbPNF" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="68XnLXHbQ0Y" role="lGtFl">
       <node concept="TZ5HA" id="68XnLXHbQ1v" role="TZ5H$">
@@ -126785,9 +126799,9 @@
             <node concept="3uibUv" id="68XnLXHbPOq" role="1tU5fm">
               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JFb" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7I" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHbQ34" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHbPOj" resolve="repo" />
               </node>
@@ -127826,9 +127840,9 @@
             <node concept="3uibUv" id="68XnLXHbPU6" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JF2" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7s" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHbQ5M" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHbPTX" resolve="mpsProject" />
               </node>
@@ -127923,9 +127937,9 @@
             <node concept="3uibUv" id="68XnLXHbPUI" role="1tU5fm">
               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JFc" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7J" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHbQ60" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHbPU0" resolve="repo" />
               </node>
@@ -128002,9 +128016,9 @@
             <node concept="3uibUv" id="68XnLXHbPVg" role="1tU5fm">
               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JFd" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp7K" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHbQ65" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHbPU0" resolve="repo" />
               </node>
@@ -128515,9 +128529,9 @@
                                 <node concept="37vLTw" id="68XnLXHbQol" role="37vLTJ">
                                   <ref role="3cqZAo" node="68XnLXHbQo5" resolve="concept" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JFu" role="37vLTx">
+                                <node concept="2YIFZM" id="1nDQJ8nWp84" role="37vLTx">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="68XnLXHbQon" role="37wK5m">
                                     <ref role="3cqZAo" node="68XnLXHbPXB" resolve="mpsProject" />
                                   </node>
@@ -128566,9 +128580,9 @@
                                 <node concept="3uibUv" id="68XnLXHbQoE" role="1tU5fm">
                                   <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
                                 </node>
-                                <node concept="2YIFZM" id="6CwkNK26JF6" role="33vP2m">
+                                <node concept="2YIFZM" id="1nDQJ8nWp7C" role="33vP2m">
                                   <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                                   <node concept="37vLTw" id="68XnLXHbQoG" role="37wK5m">
                                     <ref role="3cqZAo" node="68XnLXHbPXB" resolve="mpsProject" />
                                   </node>
@@ -129113,7 +129127,7 @@
     <property role="TrG5h" value="EditorScaffolder" />
     <node concept="3Tm1VV" id="68XnLXHcgGC" role="1B3o_S" />
     <node concept="3uibUv" id="68XnLXHcgGD" role="1zkMxy">
-      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+      <ref role="3uigEE" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
     </node>
     <node concept="3UR2Jj" id="68XnLXHch8g" role="lGtFl">
       <node concept="TZ5HA" id="68XnLXHch8J" role="TZ5H$">
@@ -129260,9 +129274,9 @@
             <node concept="3uibUv" id="68XnLXHcgHe" role="1tU5fm">
               <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JFv" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nWp85" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyFFaZ" resolve="resolveConceptPreferringProject" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHchdn" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHcgGF" resolve="mpsProject" />
               </node>
@@ -129465,7 +129479,7 @@
                           </node>
                           <node concept="2YIFZM" id="6CwkNK26JHM" role="3uHU7w">
                             <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                             <node concept="37vLTw" id="68XnLXHchdK" role="37wK5m">
                               <ref role="3cqZAo" node="68XnLXHcgHc" resolve="sConcept" />
                             </node>
@@ -129508,9 +129522,9 @@
             <node concept="3uibUv" id="68XnLXHcgHZ" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
             </node>
-            <node concept="2YIFZM" id="6CwkNK26JGr" role="33vP2m">
+            <node concept="2YIFZM" id="1nDQJ8nXHFp" role="33vP2m">
               <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
               <node concept="37vLTw" id="68XnLXHchdY" role="37wK5m">
                 <ref role="3cqZAo" node="68XnLXHcgGF" resolve="mpsProject" />
               </node>
@@ -129805,9 +129819,9 @@
                 <node concept="3uibUv" id="68XnLXHcgJE" role="1tU5fm">
                   <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JF7" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nWp7D" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                   <node concept="37vLTw" id="68XnLXHchfs" role="37wK5m">
                     <ref role="3cqZAo" node="68XnLXHcgGF" resolve="mpsProject" />
                   </node>
@@ -130671,7 +130685,7 @@
                         </node>
                         <node concept="2YIFZM" id="6CwkNK26JHN" role="3uHU7w">
                           <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="68XnLXHchi7" role="37wK5m">
                             <ref role="3cqZAo" node="68XnLXHcgHc" resolve="sConcept" />
                           </node>
@@ -130727,9 +130741,9 @@
               </node>
             </node>
             <node concept="3clFbF" id="68XnLXHcgOd" role="3cqZAp">
-              <node concept="2YIFZM" id="6CwkNK26JFN" role="3clFbG">
+              <node concept="2YIFZM" id="1nDQJ8nWp8r" role="3clFbG">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="68XnLXHchim" role="37wK5m">
                   <ref role="3cqZAo" node="68XnLXHcgIj" resolve="model" />
                 </node>
@@ -130909,9 +130923,9 @@
             <node concept="2YIFZM" id="68XnLXHchj9" role="33vP2m">
               <ref role="1Pybhc" node="68XnLXHbPLZ" resolve="EditorScaffoldSupport" />
               <ref role="37wK5l" node="68XnLXHbPZY" resolve="asConcept" />
-              <node concept="2YIFZM" id="6CwkNK26JFe" role="37wK5m">
+              <node concept="2YIFZM" id="1nDQJ8nWp7L" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="68XnLXHchMP" role="37wK5m">
                   <ref role="3cqZAo" node="68XnLXHcgH8" resolve="repo" />
                 </node>
@@ -130931,9 +130945,9 @@
             <node concept="2YIFZM" id="68XnLXHchjf" role="33vP2m">
               <ref role="1Pybhc" node="68XnLXHbPLZ" resolve="EditorScaffoldSupport" />
               <ref role="37wK5l" node="68XnLXHbPZY" resolve="asConcept" />
-              <node concept="2YIFZM" id="6CwkNK26JFf" role="37wK5m">
+              <node concept="2YIFZM" id="1nDQJ8nWp7M" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="68XnLXHchMU" role="37wK5m">
                   <ref role="3cqZAo" node="68XnLXHcgH8" resolve="repo" />
                 </node>
@@ -130953,9 +130967,9 @@
             <node concept="2YIFZM" id="68XnLXHchjl" role="33vP2m">
               <ref role="1Pybhc" node="68XnLXHbPLZ" resolve="EditorScaffoldSupport" />
               <ref role="37wK5l" node="68XnLXHbPZY" resolve="asConcept" />
-              <node concept="2YIFZM" id="6CwkNK26JFg" role="37wK5m">
+              <node concept="2YIFZM" id="1nDQJ8nWp7N" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="68XnLXHchMZ" role="37wK5m">
                   <ref role="3cqZAo" node="68XnLXHcgH8" resolve="repo" />
                 </node>
@@ -131242,9 +131256,9 @@
                     <node concept="3uibUv" id="68XnLXHcgQs" role="1tU5fm">
                       <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                     </node>
-                    <node concept="2YIFZM" id="6CwkNK26JF3" role="33vP2m">
+                    <node concept="2YIFZM" id="1nDQJ8nWp7t" role="33vP2m">
                       <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                       <node concept="37vLTw" id="68XnLXHchk9" role="37wK5m">
                         <ref role="3cqZAo" node="68XnLXHcgGF" resolve="mpsProject" />
                       </node>
@@ -131301,7 +131315,7 @@
                         <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
                         <node concept="2YIFZM" id="6CwkNK26JHO" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="2OqwBi" id="68XnLXHcjw0" role="37wK5m">
                             <node concept="37vLTw" id="68XnLXHcjqS" role="2Oq$k0">
                               <ref role="3cqZAo" node="68XnLXHcgQw" resolve="node" />
@@ -131631,7 +131645,7 @@
                               <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
                               <node concept="2YIFZM" id="6CwkNK26JHP" role="37wK5m">
                                 <ref role="37wK5l" to="sfyv:5nWn_qyXhu$" resolve="structureQualifiedName" />
-                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                 <node concept="2OqwBi" id="68XnLXHcjwb" role="37wK5m">
                                   <node concept="37vLTw" id="68XnLXHcjri" role="2Oq$k0">
                                     <ref role="3cqZAo" node="68XnLXHcgT6" resolve="root" />
@@ -132435,9 +132449,9 @@
             <node concept="2YIFZM" id="68XnLXHchoD" role="33vP2m">
               <ref role="1Pybhc" node="68XnLXHbPLZ" resolve="EditorScaffoldSupport" />
               <ref role="37wK5l" node="68XnLXHbPZY" resolve="asConcept" />
-              <node concept="2YIFZM" id="6CwkNK26JFh" role="37wK5m">
+              <node concept="2YIFZM" id="1nDQJ8nWp7O" role="37wK5m">
                 <ref role="37wK5l" to="sfyv:5nWn_qyFrj0" resolve="resolveConcept" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
                 <node concept="37vLTw" id="68XnLXHci$h" role="37wK5m">
                   <ref role="3cqZAo" node="68XnLXHcgH8" resolve="repo" />
                 </node>
@@ -133990,9 +134004,9 @@
           </node>
         </node>
         <node concept="3clFbF" id="68XnLXHch4p" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JFO" role="3clFbG">
+          <node concept="2YIFZM" id="1nDQJ8nWp8s" role="3clFbG">
             <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
             <node concept="37vLTw" id="68XnLXHchug" role="37wK5m">
               <ref role="3cqZAo" node="68XnLXHcgIj" resolve="model" />
             </node>
@@ -134293,7 +134307,7 @@
             <node concept="3cpWs6" id="68XnLXHch5T" role="3cqZAp">
               <node concept="2YIFZM" id="6CwkNK26JE5" role="3cqZAk">
                 <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                 <node concept="3cpWs3" id="68XnLXHchvO" role="37wK5m">
                   <node concept="3cpWs3" id="68XnLXHchvP" role="3uHU7B">
                     <node concept="Xl_RD" id="68XnLXHchvQ" role="3uHU7B">
@@ -134376,9 +134390,9 @@
                 <node concept="3uibUv" id="68XnLXHch6n" role="1tU5fm">
                   <ref role="3uigEE" to="sfyv:4ZsewflRogs" resolve="AbstractOps.MakeResult" />
                 </node>
-                <node concept="2YIFZM" id="6CwkNK26JI6" role="33vP2m">
+                <node concept="2YIFZM" id="1nDQJ8nZ0wn" role="33vP2m">
                   <ref role="37wK5l" to="sfyv:4ZsewflYto_" resolve="performMake" />
-                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
                   <node concept="37vLTw" id="68XnLXHchwd" role="37wK5m">
                     <ref role="3cqZAo" node="68XnLXHch5k" resolve="mpsProject" />
                   </node>
@@ -134417,7 +134431,7 @@
                 <node concept="3cpWs6" id="68XnLXHch6$" role="3cqZAp">
                   <node concept="2YIFZM" id="6CwkNK26JE6" role="3cqZAk">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="68XnLXHchwq" role="37wK5m">
                       <node concept="3cpWs3" id="68XnLXHchwr" role="3uHU7B">
                         <node concept="3cpWs3" id="68XnLXHchws" role="3uHU7B">
@@ -134893,7 +134907,7 @@
                                 </node>
                                 <node concept="2YIFZM" id="6CwkNK26JE7" role="3K4GZi">
                                   <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                  <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                   <node concept="2OqwBi" id="68XnLXHcjqi" role="37wK5m">
                                     <node concept="37vLTw" id="68XnLXHcjqh" role="2Oq$k0">
                                       <ref role="3cqZAo" node="68XnLXHch6H" resolve="ctx" />
@@ -134924,7 +134938,7 @@
                           <node concept="3cpWs6" id="68XnLXHchyQ" role="3cqZAp">
                             <node concept="2YIFZM" id="6CwkNK26JH5" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qyLzDg" resolve="okJsonRaw" />
-                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                              <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                               <node concept="2OqwBi" id="68XnLXHcjqq" role="37wK5m">
                                 <node concept="37vLTw" id="68XnLXHcjqp" role="2Oq$k0">
                                   <ref role="3cqZAo" node="68XnLXHch6H" resolve="ctx" />
@@ -134940,7 +134954,7 @@
                       <node concept="3cpWs6" id="68XnLXHchyT" role="3cqZAp">
                         <node concept="2YIFZM" id="6CwkNK26JE8" role="3cqZAk">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8S6" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="Xl_RD" id="68XnLXHcjdC" role="37wK5m">
                             <property role="Xl_RC" value="scaffolding produced no result" />
                           </node>
@@ -135415,7 +135429,7 @@
                                     <ref role="37wK5l" node="68XnLXHd5Ht" resolve="toCallToolResultFromJson" />
                                     <node concept="2YIFZM" id="6CwkNK26JEJ" role="37wK5m">
                                       <ref role="37wK5l" to="sfyv:5nWn_qy_8Tl" resolve="toolFailure" />
-                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="Xl_RD" id="68XnLXHd7et" role="37wK5m">
                                         <property role="Xl_RC" value="Scaffolding MPS editor" />
                                       </node>
@@ -139641,7 +139655,7 @@
                   <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                   <node concept="2YIFZM" id="6CwkNK26JDr" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="AdckQJ3GVB" role="37wK5m">
                       <property role="Xl_RC" value="Pass configurationName." />
                     </node>
@@ -139952,7 +139966,7 @@
                     <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                     <node concept="2YIFZM" id="6CwkNK26JDs" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="AdckQJ3GXH" role="37wK5m">
                         <node concept="3cpWs3" id="AdckQJ3GXI" role="3uHU7B">
                           <node concept="3cpWs3" id="AdckQJ3GXJ" role="3uHU7B">
@@ -140038,7 +140052,7 @@
                     <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                     <node concept="2YIFZM" id="6CwkNK26JDt" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="AdckQJ3GYs" role="37wK5m">
                         <node concept="Xl_RD" id="AdckQJ3GYt" role="3uHU7B">
                           <property role="Xl_RC" value="Execution failed: " />
@@ -140091,7 +140105,7 @@
                     <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                     <node concept="2YIFZM" id="6CwkNK26JDu" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="AdckQJ3GYO" role="37wK5m">
                         <node concept="3cpWs3" id="AdckQJ3GYP" role="3uHU7B">
                           <node concept="Xl_RD" id="AdckQJ3GYQ" role="3uHU7B">
@@ -140227,7 +140241,7 @@
                         <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                         <node concept="2YIFZM" id="6CwkNK26JDv" role="37wK5m">
                           <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="3cpWs3" id="AdckQJ3H8X" role="37wK5m">
                             <node concept="Xl_RD" id="AdckQJ3H8Y" role="3uHU7B">
                               <property role="Xl_RC" value="Execution failed: " />
@@ -140652,7 +140666,7 @@
                   <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                   <node concept="2YIFZM" id="6CwkNK26JDw" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="AdckQJ3Hvq" role="37wK5m">
                       <node concept="3cpWs3" id="AdckQJ3Hvr" role="3uHU7B">
                         <node concept="Xl_RD" id="AdckQJ3Hvs" role="3uHU7B">
@@ -140745,7 +140759,7 @@
                     <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                     <node concept="2YIFZM" id="6CwkNK26JDx" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="AdckQJ3HvX" role="37wK5m">
                         <node concept="3cpWs3" id="AdckQJ3HvY" role="3uHU7B">
                           <node concept="3cpWs3" id="AdckQJ3HvZ" role="3uHU7B">
@@ -141471,7 +141485,7 @@
                   <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                   <node concept="2YIFZM" id="6CwkNK26JDy" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="3cpWs3" id="AdckQJ3H$8" role="37wK5m">
                       <node concept="3cpWs3" id="AdckQJ3H$9" role="3uHU7B">
                         <node concept="3cpWs3" id="AdckQJ3H$a" role="3uHU7B">
@@ -141984,7 +141998,7 @@
                     <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                     <node concept="2YIFZM" id="6CwkNK26JDz" role="37wK5m">
                       <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                      <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                       <node concept="3cpWs3" id="AdckQJ3HL3" role="37wK5m">
                         <node concept="3cpWs3" id="AdckQJ3HL4" role="3uHU7B">
                           <node concept="3cpWs3" id="AdckQJ3HL5" role="3uHU7B">
@@ -142257,7 +142271,7 @@
                   <ref role="37wK5l" node="AdckQJ3CGp" resolve="JetBrainsMPSExecutionMcpToolset.ExecFailure" />
                   <node concept="2YIFZM" id="6CwkNK26JD$" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
-                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="AbstractOps" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
                     <node concept="Xl_RD" id="AdckQJ3HTc" role="37wK5m">
                       <property role="Xl_RC" value="'envs' must be an object mapping variable names to values." />
                     </node>
