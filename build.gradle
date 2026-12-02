@@ -32,15 +32,13 @@ plugins {
     id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
 }
 
-// Published as io.f1re.ai.mps:mcp-server:<version>@zip. The publish workflow
-// passes the release version (-Pversion=<mpsVersion>.<n>, from the tag);
-// local builds are snapshots of the MPS version this branch targets.
+// Published as io.f1re.ai.mps:mcp-server:<version>@zip. Releases pass
+// -Pversion=<mpsVersion>.<n> from the tag; local builds are snapshots.
 group = 'io.f1re.ai.mps'
 if (version == 'unspecified') {
     version = "${mpsVersion}-SNAPSHOT"
 } else if (!version.toString().startsWith("${mpsVersion}.")) {
-    // A tag pushed on another version branch's commit would otherwise publish
-    // that plugin under the wrong MPS version.
+    // A release tag on another version branch.
     throw new GradleException("Version ${version} does not match this branch's MPS ${mpsVersion}: tag releases as v${mpsVersion}.<n>")
 }
 
@@ -128,14 +126,11 @@ tasks.register('exportBuildScript', Copy) {
     rename { 'build.xml' }
 }
 
-// io.f1re.ai.mps.mcp.ports loads its bundled skills/ and templates/ from the
-// root of its class path. The 2022.2 build script compiles that module into
-// java/out with javac alone, which copies no resources, and jars the
-// resources folder only under a resources/ prefix. Copying them into java/out
-// before the Ant build puts them at the jar root, as the newer MPS builds do.
+// The ports module loads skills/ and templates/ from its jar root, but the
+// 2022.2 build script only jars them under resources/.
 tasks.register('copyPortsResources', Copy) {
     description = 'Copies the ports module resources into its compile output, so they land at the jar root'
-    // exportBuildScript declares all of code/ as its output.
+    // exportBuildScript's declared output is all of code/.
     dependsOn exportBuildScript
     from('code/solutions/io.f1re.ai.mps.mcp.ports/resources') {
         exclude '**/trace.info', '**/exports', '**/checkpoints', '**/*.mps'
@@ -150,7 +145,7 @@ tasks.register('packagePlugins', RunAntScript) {
     // The exported script's "generate" target (jetbrains.mps.build.ant's
     // <generate> task, with explicit <chunk>s ordering the project's own
     // languages before the solutions that use them) is what actually does
-    // the model-to-Java generation. Correctly handling that ordering in a
+    // the model-to-Java generation, correctly handling that ordering in a
     // way the lightweight de.itemis.mps.gradle "generate" task above
     // cannot. Its default "build" target only compiles+packages whatever
     // source_gen already contains, so both targets have to run, in order.
@@ -158,24 +153,14 @@ tasks.register('packagePlugins', RunAntScript) {
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
 }
 
-// A test MPS treats an unknown path variable as fatal, so module descriptors must
-// not use one: the plugin under test ships them (e.g. in
-// io.f1re.ai.mps.mcp.stubs-src.jar), and MPS 2022.2 reads them while loading
-// plugins, before it registers the mps.macro.* macros the build script passes.
-// The tests' TestInfo uses mcp-port.home (the project folder) only at run time.
 tasks.register('testMps', RunAntScript) {
     dependsOn packagePlugins
     description = 'Runs the MPS tests of io.f1re.ai.mps.mcp.tests in a headless MPS'
     script = file('code/build.xml')
-    // packagePlugins has already generated everything; "check" launches the tests.
-    // JUnit reports land in code/TEST-*.xml.
+    // Only runs the tests; reports go to code/TEST-*.xml.
     targets = ['check']
-    // <launchtests> forks MPS with this classpath, so it takes jdom from MPS's
-    // own util jar: the older jdomForAnt jar shadows it and MPS fails to
-    // start (NoSuchMethodError on org.jdom.Element).
-    // org.jdom is in util-8.jar in MPS 2024.1 and later, and in util.jar in
-    // 2022.2; pick whichever carries it, and fail clearly if neither does,
-    // rather than in the forked MPS.
+    // The forked test MPS needs MPS's own jdom (util-8.jar, or util.jar in
+    // 2022.2): with the older jdomForAnt jar it fails to start.
     def mpsJdomCandidates = ['util-8.jar', 'util.jar'].collect { file("$mpsHomeDir/lib/$it") }
     def mpsJdomJar = {
         mpsJdomCandidates.find { jar ->
@@ -194,15 +179,14 @@ tasks.named('check') {
     dependsOn testMps
 }
 
-// The build script's layout keeps the plugin as a folder (the headless test MPS
-// loads it from there), so the distributable zip is made here.
+// The build script lays the plugin out as a folder; this zips it.
 def pluginLayoutDir = file('code/build/artifacts/mpsMcpBackportPlugin')
 
 tasks.register('zipPlugin', Zip) {
     dependsOn packagePlugins
     description = 'Zips the MpsMcpBackport plugin folder into mpsMcpBackport.zip'
     from(pluginLayoutDir) { include 'MpsMcpBackport/**' }
-    // The stdio relay that MCP clients on Windows use to reach the server.
+    // The relay Windows MCP clients connect through.
     from('scripts') {
         include 'mcp-bridge.js'
         into 'MpsMcpBackport/scripts'
@@ -211,9 +195,8 @@ tasks.register('zipPlugin', Zip) {
     destinationDirectory = pluginLayoutDir
 }
 
-// The plugin zip, as a Maven artifact on GitHub Packages. Publishing needs a
-// token with write:packages: GITHUB_ACTOR/GITHUB_TOKEN in the publish workflow,
-// or gpr.user/gpr.key in ~/.gradle/gradle.properties for a manual publish.
+// Publishing needs a token with write:packages: GITHUB_TOKEN in CI, or
+// gpr.user/gpr.key in ~/.gradle/gradle.properties.
 publishing {
     publications {
         mcpServer(MavenPublication) {
@@ -258,10 +241,8 @@ tasks.register('copyPlugin', Copy) {
 }
 
 tasks.named('copyPlugin') {
-    // Copy the plugin out only once the tests have passed.
+    // Only after the tests.
     mustRunAfter check
 }
 
-// Plain ./gradlew does everything: downloads MPS and the MCP SDK, generates,
-// packages, runs the MPS tests and copies the plugin to build/artifacts.
 defaultTasks 'check', 'copyPlugin'
