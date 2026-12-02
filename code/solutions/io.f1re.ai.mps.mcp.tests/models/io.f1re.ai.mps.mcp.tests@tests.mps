@@ -11401,7 +11401,7 @@
     </node>
   </node>
   <node concept="2XOHcx" id="6c795u_GcC8">
-    <property role="2XOHcw" value="${projectHome}" />
+    <property role="2XOHcw" value="${mcp-port.home}" />
   </node>
 </model>
 

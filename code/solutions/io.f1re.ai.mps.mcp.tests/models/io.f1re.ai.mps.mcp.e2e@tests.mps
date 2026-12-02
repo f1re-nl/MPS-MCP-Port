@@ -4041,7 +4041,7 @@
       <node concept="P$JXv" id="7V1xErq2NXs" role="lGtFl">
         <node concept="TZ5HA" id="7V1xErq2NYN" role="TZ5H$">
           <node concept="1dT_AC" id="7V1xErq2NYO" role="1dT_Ay">
-            <property role="1dT_AB" value="The agent builds the class from JSON; 5 of 5 runs must produce a correct class. " />
+            <property role="1dT_AB" value="The agent builds the class from JSON; of 5 runs must produce a correct class. " />
           </node>
         </node>
       </node>
@@ -6808,7 +6808,7 @@
     </node>
   </node>
   <node concept="2XOHcx" id="1JXut2XC1QT">
-    <property role="2XOHcw" value="${projectHome}" />
+    <property role="2XOHcw" value="${mcp-port.home}" />
   </node>
 </model>
 
