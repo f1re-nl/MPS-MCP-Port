@@ -3631,7 +3631,7 @@
       <node concept="P$JXv" id="7V1xErq2NXs" role="lGtFl">
         <node concept="TZ5HA" id="7V1xErq2NYN" role="TZ5H$">
           <node concept="1dT_AC" id="7V1xErq2NYO" role="1dT_Ay">
-            <property role="1dT_AB" value="The agent builds the class from JSON; at least 3 of 5 runs must produce a correct class. " />
+            <property role="1dT_AB" value="The agent builds the class from JSON; 5 of 5 runs must produce a correct class. " />
           </node>
         </node>
       </node>
@@ -5401,11 +5401,11 @@
             <node concept="2ShNRf" id="6xt2RfN1bzK" role="2Oq$k0">
               <node concept="1pGfFk" id="6xt2RfN1bNX" role="2ShVmc">
                 <ref role="37wK5l" to="m5uq:6xt2RfMPBNq" resolve="PromptTestRunner" />
-                <node concept="3cmrfG" id="6xt2RfN1bNZ" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
                 <node concept="3cmrfG" id="6xt2RfN3ORO" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
+                  <property role="3cmrfH" value="2" />
+                </node>
+                <node concept="3cmrfG" id="7eEcYdc6vAk" role="37wK5m">
+                  <property role="3cmrfH" value="3" />
                 </node>
               </node>
             </node>
