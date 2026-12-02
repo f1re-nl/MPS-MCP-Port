@@ -109,6 +109,7 @@
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
+      <concept id="1070534513062" name="jetbrains.mps.baseLanguage.structure.DoubleType" flags="in" index="10P55v" />
       <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1070534760951" name="jetbrains.mps.baseLanguage.structure.ArrayType" flags="in" index="10Q1$e">
         <child id="1070534760952" name="componentType" index="10Q1$1" />
@@ -125,6 +126,7 @@
       <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
+      <concept id="1092119917967" name="jetbrains.mps.baseLanguage.structure.MulExpression" flags="nn" index="17qRlL" />
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
@@ -393,6 +395,13 @@
                         </node>
                       </node>
                     </node>
+                    <node concept="2YIFZM" id="7eEcYdc8kp5" role="37wK5m">
+                      <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                      <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+                      <node concept="3b6qkQ" id="7eEcYdc8kp6" role="37wK5m">
+                        <property role="$nhwW" value="0.5" />
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
@@ -461,6 +470,13 @@
                         </node>
                       </node>
                     </node>
+                    <node concept="2YIFZM" id="7eEcYdc8lHt" role="37wK5m">
+                      <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                      <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+                      <node concept="3b6qkQ" id="7eEcYdc8lHu" role="37wK5m">
+                        <property role="$nhwW" value="0.5" />
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
@@ -527,6 +543,13 @@
                           <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
                           <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                         </node>
+                      </node>
+                    </node>
+                    <node concept="2YIFZM" id="7eEcYdc8lIf" role="37wK5m">
+                      <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                      <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+                      <node concept="3b6qkQ" id="7eEcYdc8lIg" role="37wK5m">
+                        <property role="$nhwW" value="0.5" />
                       </node>
                     </node>
                   </node>
@@ -617,6 +640,13 @@
                     </node>
                   </node>
                 </node>
+                <node concept="2YIFZM" id="7eEcYdc8pc8" role="37wK5m">
+                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                  <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+                  <node concept="3b6qkQ" id="7eEcYdc8pc9" role="37wK5m">
+                    <property role="$nhwW" value="0.5" />
+                  </node>
+                </node>
               </node>
             </node>
             <node concept="3clFbF" id="4rq4fGh1_Vg" role="3cqZAp">
@@ -668,6 +698,13 @@
                       <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
                       <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                     </node>
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="7eEcYdc8pcU" role="37wK5m">
+                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                  <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+                  <node concept="3b6qkQ" id="7eEcYdc8pcV" role="37wK5m">
+                    <property role="$nhwW" value="0.5" />
                   </node>
                 </node>
               </node>
@@ -1855,6 +1892,20 @@
       </node>
       <node concept="3Tm6S6" id="4rq4fGh03Fa" role="1B3o_S" />
     </node>
+    <node concept="Wx3nA" id="7eEcYdc7RVu" role="jymVt">
+      <property role="TrG5h" value="budget" />
+      <node concept="3uibUv" id="7eEcYdc7RVv" role="1tU5fm">
+        <ref role="3uigEE" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+      </node>
+      <node concept="3Tm6S6" id="7eEcYdc7RVw" role="1B3o_S" />
+      <node concept="z59LJ" id="7eEcYdc7RVx" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc7RVy" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc7RVz" role="1dT_Ay">
+            <property role="1dT_AB" value="Budget per request in the agent's billing unit; set by setUp(). " />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="Wx3nA" id="20ANz_wgzzj" role="jymVt">
       <property role="TrG5h" value="TEST_MODULE" />
       <property role="3TUv4t" value="true" />
@@ -1969,6 +2020,16 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="7eEcYdc84SK" role="3cqZAp">
+          <node concept="37vLTI" id="7eEcYdc84SM" role="3clFbG">
+            <node concept="37vLTw" id="7eEcYdc84SP" role="37vLTJ">
+              <ref role="3cqZAo" node="7eEcYdc7RVu" resolve="budget" />
+            </node>
+            <node concept="37vLTw" id="7eEcYdc84SQ" role="37vLTx">
+              <ref role="3cqZAo" node="7eEcYdc7Xwd" resolve="agentBudget" />
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="4rq4fGh1d5V" role="3cqZAp">
           <node concept="2YIFZM" id="4rq4fGh1f1f" role="3clFbG">
             <ref role="1Pybhc" to="rjhg:~Assume" />
@@ -2072,6 +2133,12 @@
           <ref role="3uigEE" to="m5uq:4rq4fGgYkVN" resolve="AbstractCodingAgent" />
         </node>
       </node>
+      <node concept="37vLTG" id="7eEcYdc7Xwd" role="3clF46">
+        <property role="TrG5h" value="agentBudget" />
+        <node concept="3uibUv" id="7eEcYdc7Xwf" role="1tU5fm">
+          <ref role="3uigEE" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+        </node>
+      </node>
     </node>
     <node concept="2tJIrI" id="6XJVZSzkd92" role="jymVt" />
     <node concept="2YIFZL" id="6XJVZSzkcXT" role="jymVt">
@@ -2148,12 +2215,8 @@
                 </node>
                 <node concept="liA8E" id="7V1xErq178n" role="2OqNvi">
                   <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudgetUsd" />
-                  <node concept="2YIFZM" id="6XJVZSzk7eM" role="37wK5m">
-                    <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                    <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
-                    <node concept="3b6qkQ" id="6XJVZSzk7eN" role="37wK5m">
-                      <property role="$nhwW" value="0.5" />
-                    </node>
+                  <node concept="37vLTw" id="7eEcYdc7Zev" role="37wK5m">
+                    <ref role="3cqZAo" node="7eEcYdc7RVu" resolve="budget" />
                   </node>
                 </node>
               </node>
@@ -2186,6 +2249,55 @@
       </node>
     </node>
     <node concept="2tJIrI" id="6xt2RfN04nS" role="jymVt" />
+    <node concept="2YIFZL" id="7eEcYdc84Uq" role="jymVt">
+      <property role="TrG5h" value="scaledBudget" />
+      <node concept="37vLTG" id="7eEcYdc84Ur" role="3clF46">
+        <property role="TrG5h" value="factor" />
+        <node concept="10P55v" id="7eEcYdc84Us" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="7eEcYdc84Ut" role="3clF47">
+        <node concept="3cpWs6" id="7eEcYdc84Uu" role="3cqZAp">
+          <node concept="2ShNRf" id="7eEcYdc88EM" role="3cqZAk">
+            <node concept="1pGfFk" id="7eEcYdc88F4" role="2ShVmc">
+              <ref role="37wK5l" to="m5uq:6XJVZSz4kn3" resolve="Cost" />
+              <node concept="17qRlL" id="7eEcYdc88F5" role="37wK5m">
+                <node concept="2OqwBi" id="7eEcYdc88FE" role="3uHU7B">
+                  <node concept="37vLTw" id="7eEcYdc88Fe" role="2Oq$k0">
+                    <ref role="3cqZAo" node="7eEcYdc7RVu" resolve="budget" />
+                  </node>
+                  <node concept="liA8E" id="7eEcYdc88FF" role="2OqNvi">
+                    <ref role="37wK5l" to="m5uq:6XJVZSz4knF" resolve="getValue" />
+                  </node>
+                </node>
+                <node concept="37vLTw" id="7eEcYdc88F7" role="3uHU7w">
+                  <ref role="3cqZAo" node="7eEcYdc84Ur" resolve="factor" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="7eEcYdc88FZ" role="37wK5m">
+                <node concept="37vLTw" id="7eEcYdc88Fl" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7eEcYdc7RVu" resolve="budget" />
+                </node>
+                <node concept="liA8E" id="7eEcYdc88G0" role="2OqNvi">
+                  <ref role="37wK5l" to="m5uq:6XJVZSz4knL" resolve="getUnit" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7eEcYdc84U$" role="1B3o_S" />
+      <node concept="3uibUv" id="7eEcYdc84U_" role="3clF45">
+        <ref role="3uigEE" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+      </node>
+      <node concept="P$JXv" id="7eEcYdc84UA" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc84UB" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc84UC" role="1dT_Ay">
+            <property role="1dT_AB" value="The agent's budget times factor, for requests that need more than the base budget. " />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="7eEcYdc8euL" role="jymVt" />
     <node concept="2YIFZL" id="4rq4fGh03Ih" role="jymVt">
       <property role="TrG5h" value="windowsBridgeScript" />
       <node concept="3clFbS" id="4rq4fGh03Ii" role="3clF47">
@@ -3803,11 +3915,11 @@
                               </node>
                               <node concept="liA8E" id="4kvdkqGHCAy" role="2OqNvi">
                                 <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudgetUsd" />
-                                <node concept="2YIFZM" id="6XJVZSzkGfm" role="37wK5m">
-                                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                                  <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
-                                  <node concept="3b6qkQ" id="6XJVZSzkGfn" role="37wK5m">
-                                    <property role="$nhwW" value="1.0" />
+                                <node concept="2YIFZM" id="7eEcYdc8quf" role="37wK5m">
+                                  <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                                  <ref role="37wK5l" node="7eEcYdc84Uq" resolve="scaledBudget" />
+                                  <node concept="3b6qkQ" id="7eEcYdc8qug" role="37wK5m">
+                                    <property role="$nhwW" value="2.0" />
                                   </node>
                                 </node>
                               </node>
@@ -6329,6 +6441,13 @@
                     </node>
                   </node>
                 </node>
+                <node concept="2YIFZM" id="7eEcYdc8pdG" role="37wK5m">
+                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                  <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
+                  <node concept="3cmrfG" id="7eEcYdc8pdH" role="37wK5m">
+                    <property role="3cmrfH" value="30" />
+                  </node>
+                </node>
               </node>
             </node>
             <node concept="3clFbF" id="1JXut2XBNwC" role="3cqZAp">
@@ -6381,6 +6500,13 @@
                       <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
                       <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                     </node>
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="7eEcYdc8qtt" role="37wK5m">
+                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+                  <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
+                  <node concept="3cmrfG" id="7eEcYdc8qtu" role="37wK5m">
+                    <property role="3cmrfH" value="30" />
                   </node>
                 </node>
               </node>
