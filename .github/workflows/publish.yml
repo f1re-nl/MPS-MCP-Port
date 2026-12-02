@@ -42,5 +42,7 @@ jobs:
         uses: actions/upload-artifact@v5
         with:
           name: mps-test-reports
-          path: code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
+          path: |
+            code/TEST-*.xml
+            code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
           if-no-files-found: ignore

@@ -39,12 +39,15 @@ jobs:
       - name: Build the project and run the MPS tests
         run: cd $GITHUB_WORKSPACE && xvfb-run -a ./gradlew
 
-      # The test runner writes its JUnit reports here even when tests fail
-      # (they are copied to code/TEST-*.xml only after a passing run).
+      # Ant's <junit> names the failing tests only in these XML reports. The
+      # 2022.2 build script writes them to code/ (its <junit> runs there); the
+      # build/tmp path is where this step looked before.
       - name: Upload the MPS test reports
         if: always()
         uses: actions/upload-artifact@v5
         with:
           name: mps-test-reports
-          path: code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
+          path: |
+            code/TEST-*.xml
+            code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
           if-no-files-found: ignore
