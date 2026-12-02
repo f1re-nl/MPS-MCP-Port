@@ -301,6 +301,7 @@
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
@@ -4053,6 +4054,7 @@
   <node concept="312cEu" id="4rq4fGgYkVN">
     <property role="TrG5h" value="AbstractCodingAgent" />
     <property role="1sVAO0" value="true" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="4rq4fGgYkVO" role="1B3o_S" />
     <node concept="3UR2Jj" id="4rq4fGgYl23" role="lGtFl">
       <node concept="TZ5HA" id="4rq4fGgYl2h" role="TZ5H$">
@@ -5624,6 +5626,7 @@
   </node>
   <node concept="312cEu" id="4rq4fGgZkBu">
     <property role="TrG5h" value="ClaudeCodeAgent" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="4rq4fGgZkBv" role="1B3o_S" />
     <node concept="3uibUv" id="4rq4fGgZkD2" role="1zkMxy">
       <ref role="3uigEE" node="4rq4fGgYkVN" resolve="AbstractCodingAgent" />
@@ -7599,6 +7602,7 @@
   </node>
   <node concept="3HP615" id="4rq4fGh4VkN">
     <property role="TrG5h" value="AgentOutputParser" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="4rq4fGh4VkO" role="1B3o_S" />
     <node concept="3UR2Jj" id="4rq4fGh4VkY" role="lGtFl">
       <node concept="TZ5HA" id="4rq4fGh4Vl1" role="TZ5H$">
@@ -7638,6 +7642,7 @@
   </node>
   <node concept="312cEu" id="4rq4fGh4ZWS">
     <property role="TrG5h" value="ClaudeStreamJsonParser" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="4rq4fGh4ZWT" role="1B3o_S" />
     <node concept="3uibUv" id="4rq4fGh4ZWU" role="EKbjA">
       <ref role="3uigEE" node="4rq4fGh4VkN" resolve="AgentOutputParser" />
@@ -10416,6 +10421,7 @@
   <node concept="312cEu" id="1JXut2XA0La">
     <property role="TrG5h" value="CopilotJsonParser" />
     <property role="2bfB8j" value="true" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="1JXut2XA0Lb" role="1B3o_S" />
     <node concept="3uibUv" id="1JXut2XA0M3" role="EKbjA">
       <ref role="3uigEE" node="4rq4fGh4VkN" resolve="AgentOutputParser" />
@@ -11449,6 +11455,7 @@
   <node concept="312cEu" id="1JXut2XAxJx">
     <property role="TrG5h" value="CopilotCliAgent" />
     <property role="2bfB8j" value="true" />
+    <property role="3GE5qa" value="agent" />
     <node concept="3Tm1VV" id="1JXut2XAxJy" role="1B3o_S" />
     <node concept="3uibUv" id="1JXut2XAxJz" role="1zkMxy">
       <ref role="3uigEE" node="4rq4fGgYkVN" resolve="AbstractCodingAgent" />
