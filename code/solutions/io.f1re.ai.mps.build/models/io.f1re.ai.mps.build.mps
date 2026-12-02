@@ -56,7 +56,7 @@
       <concept id="8654221991637384182" name="jetbrains.mps.build.structure.BuildFileIncludesSelector" flags="ng" index="3qWCbU">
         <property id="8654221991637384184" name="pattern" index="3qWCbO" />
       </concept>
-      <concept id="4701820937132344003" name="jetbrains.mps.build.structure.BuildLayout_Container" flags="ngI" index="1y1bJS">
+      <concept id="4701820937132344003" name="jetbrains.mps.build.structure.BuildLayout_Container" flags="ng" index="1y1bJS">
         <child id="7389400916848037006" name="children" index="39821P" />
       </concept>
       <concept id="841011766566059607" name="jetbrains.mps.build.structure.BuildStringNotEmpty" flags="ng" index="3_J27D" />
@@ -69,7 +69,7 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -386,6 +386,11 @@
             <ref role="3bR37D" node="1ooV1OtUs2D" resolve="io.f1re.ai.mps.mcp.stubs" />
           </node>
         </node>
+        <node concept="1SiIV0" id="6hO9KP6wJQ6" role="3bR37C">
+          <node concept="3bR9La" id="6hO9KP6wJQ7" role="1SiIV1">
+            <ref role="3bR37D" node="6hO9KP6wJJm" resolve="io.f1re.ai.mps.mcp.utils" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="49KTWi2Ikqs" role="2G$12L">
         <property role="TrG5h" value="io.f1re.ai.mps.mcp.ports" />
@@ -478,6 +483,21 @@
             <ref role="3bR37D" node="5RzOk$jslq7" resolve="io.f1re.ai.mps.mcp" />
           </node>
         </node>
+        <node concept="1SiIV0" id="Y0qizJGfgJ" role="3bR37C">
+          <node concept="3bR9La" id="Y0qizJGfgK" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="Y0qizJGfgL" role="3bR37C">
+          <node concept="3bR9La" id="Y0qizJGfgM" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L2N" resolve="jetbrains.mps.baseLanguage.tuples.runtime" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="43YFjoOoZ7w" role="3bR37C">
+          <node concept="3bR9La" id="43YFjoOoZ7x" role="1SiIV1">
+            <ref role="3bR37D" node="6hO9KP6wJJm" resolve="io.f1re.ai.mps.mcp.utils" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="1ooV1OtUs2D" role="2G$12L">
         <property role="BnDLt" value="true" />
@@ -497,19 +517,6 @@
         <node concept="1SiIV0" id="1ooV1OtUs8h" role="3bR37C">
           <node concept="3bR9La" id="1ooV1OtUs8i" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1ooV1OtUs8m" role="3bR37C">
-          <node concept="1BurEX" id="1ooV1OtUs8n" role="1SiIV1">
-            <node concept="398BVA" id="1ooV1OtUs8j" role="1BurEY">
-              <ref role="398BVh" node="5RzOk$jslpp" resolve="mpsHome" />
-              <node concept="2Ry0Ak" id="1ooV1OtUs8k" role="iGT6I">
-                <property role="2Ry0Am" value="lib" />
-                <node concept="2Ry0Ak" id="1ooV1OtUs8l" role="2Ry0An">
-                  <property role="2Ry0Am" value="mps-tuples.jar" />
-                </node>
-              </node>
-            </node>
           </node>
         </node>
         <node concept="1SiIV0" id="1ooV1OtUs8u" role="3bR37C">
@@ -629,6 +636,63 @@
               </node>
             </node>
             <node concept="3qWCbU" id="1ooV1OtUs9m" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="6hO9KP6wJJm" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="io.f1re.ai.mps.mcp.utils" />
+        <property role="3LESm3" value="5718ad6f-3bb0-4973-88f5-4e58aa09caee" />
+        <node concept="55IIr" id="6hO9KP6wJJp" role="3LF7KH">
+          <node concept="2Ry0Ak" id="6hO9KP6wJLW" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="6hO9KP6wJN4" role="2Ry0An">
+              <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.utils" />
+              <node concept="2Ry0Ak" id="6hO9KP6wJNP" role="2Ry0An">
+                <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.utils.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6hO9KP6wJP9" role="3bR37C">
+          <node concept="3bR9La" id="6hO9KP6wJPa" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6hO9KP6wJPb" role="3bR37C">
+          <node concept="3bR9La" id="6hO9KP6wJPc" role="1SiIV1">
+            <ref role="3bR37D" node="1ooV1OtUs2D" resolve="io.f1re.ai.mps.mcp.stubs" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6hO9KP6wJPd" role="3bR37C">
+          <node concept="3bR9La" id="6hO9KP6wJPe" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbJb" resolve="MPS.Platform" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="6hO9KP6wJPf" role="3bR37C">
+          <node concept="3bR9La" id="6hO9KP6wJPg" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="6hO9KP6wJPl" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="6hO9KP6wJPm" role="1HemKq">
+            <node concept="55IIr" id="6hO9KP6wJPh" role="3LXTmr">
+              <node concept="2Ry0Ak" id="6hO9KP6wJPi" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="6hO9KP6wJPj" role="2Ry0An">
+                  <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.utils" />
+                  <node concept="2Ry0Ak" id="6hO9KP6wJPk" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="6hO9KP6wJPn" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
