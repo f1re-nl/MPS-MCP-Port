@@ -295,6 +295,10 @@ test('survives repeated server restarts', () => withSetup(async (server, client)
   for (let i = 0; i < 5; i++) {
     await server.stop();
     await server.start();
+    // Wait for the bridge to notice the restart and replay the handshake; a request sent
+    // before it sees the old socket close would go to the dead server and get -32001.
+    await waitUntil(() => client.messages.filter((m) => m.method === 'notifications/tools/list_changed').length === i + 1,
+      `reconnect ${i + 1}`);
     const response = await client.request(50 + i, 'tools/list');
     assert.equal(response.result.echo, 'tools/list');
   }
