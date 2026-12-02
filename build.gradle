@@ -128,8 +128,23 @@ tasks.register('exportBuildScript', Copy) {
     rename { 'build.xml' }
 }
 
-tasks.register('packagePlugins', RunAntScript) {
+// io.f1re.ai.mps.mcp.ports loads its bundled skills/ and templates/ from the
+// root of its class path. The 2022.2 build script compiles that module into
+// java/out with javac alone, which copies no resources, and jars the
+// resources folder only under a resources/ prefix. Copying them into java/out
+// before the Ant build puts them at the jar root, as the newer MPS builds do.
+tasks.register('copyPortsResources', Copy) {
+    description = 'Copies the ports module resources into its compile output, so they land at the jar root'
+    // exportBuildScript declares all of code/ as its output.
     dependsOn exportBuildScript
+    from('code/solutions/io.f1re.ai.mps.mcp.ports/resources') {
+        exclude '**/trace.info', '**/exports', '**/checkpoints', '**/*.mps'
+    }
+    into 'code/build/tmp/mpsMcpBackportPlugin/java/out/io.f1re.ai.mps.mcp.ports'
+}
+
+tasks.register('packagePlugins', RunAntScript) {
+    dependsOn exportBuildScript, copyPortsResources
     description = 'Runs the exported Ant script to generate, compile and package the MPS languages/solutions into mps.zip'
     script = file('code/build.xml')
     // The exported script's "generate" target (jetbrains.mps.build.ant's
