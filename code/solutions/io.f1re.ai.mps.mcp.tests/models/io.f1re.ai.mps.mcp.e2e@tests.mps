@@ -35,6 +35,9 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="3v5a" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.execution(MPS.IDEA/)" />
     <import index="rjhg" ref="49808fad-9d41-4b96-83fa-9231640f6b2b/java:org.junit(JUnit/)" />
+    <import index="zbzf" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.server(io.f1re.ai.mps.mcp.stubs/)" />
+    <import index="ohr7" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.spec(io.f1re.ai.mps.mcp.stubs/)" />
+    <import index="bmr5" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.structure(MPS.Core/)" />
   </imports>
   <registry>
     <language id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test">
@@ -188,7 +191,9 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
-      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk" />
+      <concept id="1212685548494" name="jetbrains.mps.baseLanguage.structure.ClassCreator" flags="nn" index="1pGfFk">
+        <child id="1212687122400" name="typeParameter" index="1pMfVU" />
+      </concept>
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
@@ -235,8 +240,15 @@
       <concept id="8064396509828172209" name="jetbrains.mps.baseLanguage.structure.UnaryMinus" flags="nn" index="1ZRNhn" />
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
+      <concept id="1199542442495" name="jetbrains.mps.baseLanguage.closures.structure.FunctionType" flags="in" index="1ajhzC">
+        <child id="1199542457201" name="resultType" index="1ajl9A" />
+        <child id="1199542501692" name="parameterType" index="1ajw0F" />
+      </concept>
       <concept id="1199569711397" name="jetbrains.mps.baseLanguage.closures.structure.ClosureLiteral" flags="nn" index="1bVj0M">
         <child id="1199569916463" name="body" index="1bW5cS" />
+      </concept>
+      <concept id="1225797177491" name="jetbrains.mps.baseLanguage.closures.structure.InvokeFunctionOperation" flags="nn" index="1Bd96e">
+        <child id="1225797361612" name="parameter" index="1BdPVh" />
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
@@ -2156,22 +2168,36 @@
               <node concept="3uibUv" id="7V1xErq0R4M" role="HW$YZ">
                 <ref role="3uigEE" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
               </node>
-              <node concept="2YIFZM" id="4rq4fGh04hG" role="HW$Y0">
-                <ref role="1Pybhc" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
-                <ref role="37wK5l" to="m5uq:4rq4fGgY3HO" resolve="mpsBridge" />
-                <node concept="37vLTw" id="4rq4fGh04hH" role="37wK5m">
-                  <ref role="3cqZAo" node="4rq4fGh03ET" resolve="SERVER" />
+              <node concept="2OqwBi" id="7eEcYdcaKfY" role="HW$Y0">
+                <node concept="liA8E" id="7eEcYdcaKg1" role="2OqNvi">
+                  <ref role="37wK5l" to="m5uq:7eEcYdc8PDm" resolve="withToolNames" />
+                  <node concept="1bVj0M" id="7eEcYdcaKg2" role="37wK5m">
+                    <node concept="3clFbS" id="7eEcYdcaKg4" role="1bW5cS">
+                      <node concept="3clFbF" id="7eEcYdcaKg5" role="3cqZAp">
+                        <node concept="1rXfSq" id="7eEcYdcaKg7" role="3clFbG">
+                          <ref role="37wK5l" node="7eEcYdcaiRC" resolve="mpsToolNames" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                 </node>
-                <node concept="10M0yZ" id="4rq4fGh05y6" role="37wK5m">
-                  <ref role="1PxDUh" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
-                  <ref role="3cqZAo" to="m5uq:4rq4fGgY3Gv" resolve="DEFAULT_PORT" />
-                </node>
-                <node concept="10M0yZ" id="4rq4fGh05y9" role="37wK5m">
-                  <ref role="1PxDUh" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
-                  <ref role="3cqZAo" to="m5uq:4rq4fGgY3Gz" resolve="DEFAULT_TOOL_TIMEOUT_MS" />
-                </node>
-                <node concept="1rXfSq" id="4rq4fGh04hM" role="37wK5m">
-                  <ref role="37wK5l" node="4rq4fGh03Ih" resolve="windowsBridgeScript" />
+                <node concept="2YIFZM" id="4rq4fGh04hG" role="2Oq$k0">
+                  <ref role="1Pybhc" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
+                  <ref role="37wK5l" to="m5uq:4rq4fGgY3HO" resolve="mpsBridge" />
+                  <node concept="37vLTw" id="4rq4fGh04hH" role="37wK5m">
+                    <ref role="3cqZAo" node="4rq4fGh03ET" resolve="SERVER" />
+                  </node>
+                  <node concept="10M0yZ" id="4rq4fGh05y6" role="37wK5m">
+                    <ref role="1PxDUh" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
+                    <ref role="3cqZAo" to="m5uq:4rq4fGgY3Gv" resolve="DEFAULT_PORT" />
+                  </node>
+                  <node concept="10M0yZ" id="4rq4fGh05y9" role="37wK5m">
+                    <ref role="1PxDUh" to="m5uq:4rq4fGgY3Gp" resolve="McpServerConfig" />
+                    <ref role="3cqZAo" to="m5uq:4rq4fGgY3Gz" resolve="DEFAULT_TOOL_TIMEOUT_MS" />
+                  </node>
+                  <node concept="1rXfSq" id="4rq4fGh04hM" role="37wK5m">
+                    <ref role="37wK5l" node="4rq4fGh03Ih" resolve="windowsBridgeScript" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -2187,6 +2213,113 @@
       </node>
     </node>
     <node concept="2tJIrI" id="6xt2RfN04nR" role="jymVt" />
+    <node concept="2YIFZL" id="7eEcYdcaiRC" role="jymVt">
+      <property role="TrG5h" value="mpsToolNames" />
+      <node concept="3clFbS" id="7eEcYdcaiRD" role="3clF47">
+        <node concept="3cpWs8" id="7eEcYdcaiRF" role="3cqZAp">
+          <node concept="3cpWsn" id="7eEcYdcaiRE" role="3cpWs9">
+            <property role="TrG5h" value="names" />
+            <node concept="_YKpA" id="7eEcYdcaseZ" role="1tU5fm">
+              <node concept="17QB3L" id="7eEcYdcasf1" role="_ZDj9" />
+            </node>
+            <node concept="2ShNRf" id="7eEcYdcasfJ" role="33vP2m">
+              <node concept="Tc6Ow" id="7eEcYdcasfL" role="2ShVmc">
+                <node concept="17QB3L" id="7eEcYdcasfM" role="HW$YZ" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdcaCPO" role="3cqZAp" />
+        <node concept="2Gpval" id="7eEcYdcatIF" role="3cqZAp">
+          <node concept="2GrKxI" id="7eEcYdcatIJ" role="2Gsz3X">
+            <property role="TrG5h" value="toolFactories" />
+          </node>
+          <node concept="2OqwBi" id="7eEcYdcatIK" role="2GsD0m">
+            <node concept="2ShNRf" id="7eEcYdcbti1" role="2Oq$k0">
+              <node concept="1pGfFk" id="7eEcYdcbti3" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="bmr5:~ExtensionPoint.&lt;init&gt;(java.lang.String)" resolve="ExtensionPoint" />
+                <node concept="_YKpA" id="7eEcYdcbti4" role="1pMfVU">
+                  <node concept="1ajhzC" id="7eEcYdcbti6" role="_ZDj9">
+                    <node concept="3uibUv" id="7eEcYdcbti8" role="1ajw0F">
+                      <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+                    </node>
+                    <node concept="3uibUv" id="7eEcYdcbti9" role="1ajl9A">
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="7eEcYdcbtia" role="37wK5m">
+                  <property role="Xl_RC" value="io.f1re.ai.mps.mcp.F1reMPSToolsExtensionPoint" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="7eEcYdcbwE3" role="2OqNvi">
+              <ref role="37wK5l" to="bmr5:~ExtensionPoint.getObjects()" resolve="getObjects" />
+            </node>
+          </node>
+          <node concept="3clFbS" id="7eEcYdcatIP" role="2LFqv$">
+            <node concept="2Gpval" id="7eEcYdcayUq" role="3cqZAp">
+              <node concept="2GrKxI" id="7eEcYdcayUu" role="2Gsz3X">
+                <property role="TrG5h" value="factory" />
+              </node>
+              <node concept="2GrUjf" id="7eEcYdcayUv" role="2GsD0m">
+                <ref role="2Gs0qQ" node="7eEcYdcatIJ" resolve="toolFactories" />
+              </node>
+              <node concept="3clFbS" id="7eEcYdcayUw" role="2LFqv$">
+                <node concept="3clFbF" id="7eEcYdcaBdQ" role="3cqZAp">
+                  <node concept="2OqwBi" id="7eEcYdcaBdS" role="3clFbG">
+                    <node concept="37vLTw" id="7eEcYdcaBdV" role="2Oq$k0">
+                      <ref role="3cqZAo" node="7eEcYdcaiRE" resolve="names" />
+                    </node>
+                    <node concept="TSZUe" id="7eEcYdcaBdW" role="2OqNvi">
+                      <node concept="2OqwBi" id="7eEcYdcaBdY" role="25WWJ7">
+                        <node concept="2OqwBi" id="7eEcYdcaBe1" role="2Oq$k0">
+                          <node concept="2OqwBi" id="7eEcYdcaBe4" role="2Oq$k0">
+                            <node concept="2GrUjf" id="7eEcYdcaBe7" role="2Oq$k0">
+                              <ref role="2Gs0qQ" node="7eEcYdcayUu" resolve="factory" />
+                            </node>
+                            <node concept="1Bd96e" id="7eEcYdcaBe8" role="2OqNvi">
+                              <node concept="37vLTw" id="7eEcYdcaBe9" role="1BdPVh">
+                                <ref role="3cqZAo" node="4rq4fGh03F8" resolve="project" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="liA8E" id="7eEcYdcaBea" role="2OqNvi">
+                            <ref role="37wK5l" to="zbzf:~McpServerFeatures$SyncToolSpecification.tool()" resolve="tool" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="7eEcYdcaBeb" role="2OqNvi">
+                          <ref role="37wK5l" to="ohr7:~McpSchema$Tool.name()" resolve="name" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdcaCR1" role="3cqZAp" />
+        <node concept="3cpWs6" id="7eEcYdcaiRJ" role="3cqZAp">
+          <node concept="37vLTw" id="7eEcYdcaiRK" role="3cqZAk">
+            <ref role="3cqZAo" node="7eEcYdcaiRE" resolve="names" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="7eEcYdcaiRL" role="1B3o_S" />
+      <node concept="_YKpA" id="7eEcYdcaoL5" role="3clF45">
+        <node concept="17QB3L" id="7eEcYdcaoL7" role="_ZDj9" />
+      </node>
+      <node concept="P$JXv" id="7eEcYdcaiRO" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdcaiRP" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdcaiRQ" role="1dT_Ay">
+            <property role="1dT_AB" value="Names of the tools the MPS MCP server registers through F1reMPSToolsExtensionPoint. Needs the project from setUp(). " />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="7eEcYdcaFsf" role="jymVt" />
     <node concept="2YIFZL" id="4rq4fGh03HN" role="jymVt">
       <property role="TrG5h" value="baseRequest" />
       <node concept="37vLTG" id="4rq4fGh03HO" role="3clF46">

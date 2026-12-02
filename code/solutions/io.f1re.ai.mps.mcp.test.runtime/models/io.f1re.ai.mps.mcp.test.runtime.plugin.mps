@@ -445,6 +445,22 @@
       <node concept="3cpWsb" id="4rq4fGgY3GW" role="1tU5fm" />
       <node concept="3Tm6S6" id="4rq4fGgY3GX" role="1B3o_S" />
     </node>
+    <node concept="312cEg" id="7eEcYdc8NR0" role="jymVt">
+      <property role="TrG5h" value="toolNames" />
+      <node concept="1ajhzC" id="7eEcYdc8UDE" role="1tU5fm">
+        <node concept="_YKpA" id="7eEcYdc8UDG" role="1ajl9A">
+          <node concept="17QB3L" id="7eEcYdc8UDI" role="_ZDj9" />
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="7eEcYdc8NR3" role="1B3o_S" />
+      <node concept="z59LJ" id="7eEcYdc8NR4" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc8NR5" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc8NR6" role="1dT_Ay">
+            <property role="1dT_AB" value="Lists the server's tool names on demand; null if unknown. " />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2tJIrI" id="4rq4fGh77_H" role="jymVt" />
     <node concept="3clFbW" id="4rq4fGgY3GY" role="jymVt">
       <node concept="3cqZAl" id="4rq4fGgY3GZ" role="3clF45" />
@@ -827,6 +843,120 @@
       </node>
       <node concept="3Tm1VV" id="4rq4fGgY3J7" role="1B3o_S" />
       <node concept="3cpWsb" id="4rq4fGgY3J8" role="3clF45" />
+    </node>
+    <node concept="2tJIrI" id="7eEcYdc974Y" role="jymVt" />
+    <node concept="3clFb_" id="7eEcYdc8PDm" role="jymVt">
+      <property role="TrG5h" value="withToolNames" />
+      <node concept="37vLTG" id="7eEcYdc8PDn" role="3clF46">
+        <property role="TrG5h" value="toolNames" />
+        <node concept="1ajhzC" id="7eEcYdc8UE3" role="1tU5fm">
+          <node concept="_YKpA" id="7eEcYdc8UE5" role="1ajl9A">
+            <node concept="17QB3L" id="7eEcYdc8UE7" role="_ZDj9" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbS" id="7eEcYdc8PDp" role="3clF47">
+        <node concept="3cpWs8" id="7eEcYdc8PDr" role="3cqZAp">
+          <node concept="3cpWsn" id="7eEcYdc8PDq" role="3cpWs9">
+            <property role="TrG5h" value="copy" />
+            <node concept="3uibUv" id="7eEcYdc8PDs" role="1tU5fm">
+              <ref role="3uigEE" node="4rq4fGgY3Gp" resolve="McpServerConfig" />
+            </node>
+            <node concept="2ShNRf" id="7eEcYdc8PEq" role="33vP2m">
+              <node concept="1pGfFk" id="7eEcYdc8PEA" role="2ShVmc">
+                <ref role="37wK5l" node="4rq4fGgY3GY" resolve="McpServerConfig" />
+                <node concept="37vLTw" id="7eEcYdc8PEB" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGgY3GB" resolve="name" />
+                </node>
+                <node concept="37vLTw" id="7eEcYdc8PEC" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGgY3GF" resolve="command" />
+                </node>
+                <node concept="37vLTw" id="7eEcYdc8PED" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGgY3GJ" resolve="args" />
+                </node>
+                <node concept="37vLTw" id="7eEcYdc8PEE" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGgY3GO" resolve="env" />
+                </node>
+                <node concept="37vLTw" id="7eEcYdc8PEF" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGgY3GU" resolve="toolTimeoutMs" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdc8ZYJ" role="3cqZAp" />
+        <node concept="3clFbF" id="7eEcYdc8PDz" role="3cqZAp">
+          <node concept="37vLTI" id="7eEcYdc8PD$" role="3clFbG">
+            <node concept="2OqwBi" id="7eEcYdc8PEK" role="37vLTJ">
+              <node concept="37vLTw" id="7eEcYdc8PEJ" role="2Oq$k0">
+                <ref role="3cqZAo" node="7eEcYdc8PDq" resolve="copy" />
+              </node>
+              <node concept="2OwXpG" id="7eEcYdc8PEL" role="2OqNvi">
+                <ref role="2Oxat5" node="7eEcYdc8NR0" resolve="toolNames" />
+              </node>
+            </node>
+            <node concept="37vLTw" id="7eEcYdc8PDA" role="37vLTx">
+              <ref role="3cqZAo" node="7eEcYdc8PDn" resolve="toolNames" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdc91np" role="3cqZAp" />
+        <node concept="3cpWs6" id="7eEcYdc8PDB" role="3cqZAp">
+          <node concept="37vLTw" id="7eEcYdc8PDC" role="3cqZAk">
+            <ref role="3cqZAo" node="7eEcYdc8PDq" resolve="copy" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7eEcYdc8PDD" role="1B3o_S" />
+      <node concept="3uibUv" id="7eEcYdc8PDE" role="3clF45">
+        <ref role="3uigEE" node="4rq4fGgY3Gp" resolve="McpServerConfig" />
+      </node>
+      <node concept="P$JXv" id="7eEcYdc8PDF" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc8PDG" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc8PDH" role="1dT_Ay">
+            <property role="1dT_AB" value="Copy of this configuration that can list the server's tool names, e.g. to expand wildcard tool references. " />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="7eEcYdc9a_Q" role="jymVt" />
+    <node concept="3clFb_" id="7eEcYdc8SkF" role="jymVt">
+      <property role="TrG5h" value="listToolNames" />
+      <node concept="3clFbS" id="7eEcYdc8SkG" role="3clF47">
+        <node concept="3clFbJ" id="7eEcYdc8SkH" role="3cqZAp">
+          <node concept="3clFbC" id="7eEcYdc8SkI" role="3clFbw">
+            <node concept="37vLTw" id="7eEcYdc8SkJ" role="3uHU7B">
+              <ref role="3cqZAo" node="7eEcYdc8NR0" resolve="toolNames" />
+            </node>
+            <node concept="10Nm6u" id="7eEcYdc8SkK" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="7eEcYdc8SkM" role="3clFbx">
+            <node concept="3cpWs6" id="7eEcYdc8SkN" role="3cqZAp">
+              <node concept="10Nm6u" id="7eEcYdc8SkO" role="3cqZAk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdc91nZ" role="3cqZAp" />
+        <node concept="3cpWs6" id="7eEcYdc8SkP" role="3cqZAp">
+          <node concept="2OqwBi" id="7eEcYdc8Ws7" role="3cqZAk">
+            <node concept="37vLTw" id="7eEcYdc8Wsa" role="2Oq$k0">
+              <ref role="3cqZAo" node="7eEcYdc8NR0" resolve="toolNames" />
+            </node>
+            <node concept="1Bd96e" id="7eEcYdc8Wsb" role="2OqNvi" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7eEcYdc8SkR" role="1B3o_S" />
+      <node concept="_YKpA" id="7eEcYdc8UEs" role="3clF45">
+        <node concept="17QB3L" id="7eEcYdc8UEu" role="_ZDj9" />
+      </node>
+      <node concept="P$JXv" id="7eEcYdc8SkU" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc8SkV" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc8SkW" role="1dT_Ay">
+            <property role="1dT_AB" value="The server's tool names; null if this configuration cannot list them. " />
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="4rq4fGgY3Jj">
@@ -12645,32 +12775,93 @@
                 </node>
               </node>
               <node concept="3clFbS" id="1JXut2XB4Eh" role="2LFqv$">
-                <node concept="3clFbF" id="1JXut2XB4Ei" role="3cqZAp">
-                  <node concept="2OqwBi" id="1JXut2XB4Ek" role="3clFbG">
-                    <node concept="37vLTw" id="1JXut2XB4En" role="2Oq$k0">
-                      <ref role="3cqZAo" node="1JXut2XB4yY" />
+                <node concept="3clFbJ" id="7eEcYdc9Oqx" role="3cqZAp">
+                  <node concept="3fqX7Q" id="7eEcYdc9Oq$" role="3clFbw">
+                    <node concept="2OqwBi" id="7eEcYdc9OqA" role="3fr31v">
+                      <node concept="37vLTw" id="7eEcYdc9OqD" role="2Oq$k0">
+                        <ref role="3cqZAo" node="1JXut2XB4Ee" resolve="ref" />
+                      </node>
+                      <node concept="liA8E" id="7eEcYdc9OqE" role="2OqNvi">
+                        <ref role="37wK5l" node="4rq4fGgY3Ka" resolve="isWildcard" />
+                      </node>
                     </node>
-                    <node concept="TSZUe" id="1JXut2XB4Eo" role="2OqNvi">
-                      <node concept="3cpWs3" id="1JXut2XB4Eq" role="25WWJ7">
-                        <node concept="3cpWs3" id="1JXut2XB4Et" role="3uHU7B">
-                          <node concept="2OqwBi" id="1JXut2XB4Ew" role="3uHU7B">
-                            <node concept="37vLTw" id="1JXut2XB4Ez" role="2Oq$k0">
-                              <ref role="3cqZAo" node="1JXut2XB4Ee" />
+                  </node>
+                  <node concept="3clFbS" id="7eEcYdc9OqF" role="3clFbx">
+                    <node concept="3clFbF" id="1JXut2XB4Ei" role="3cqZAp">
+                      <node concept="2OqwBi" id="1JXut2XB4Ek" role="3clFbG">
+                        <node concept="37vLTw" id="1JXut2XB4En" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1JXut2XB4yY" resolve="cmd" />
+                        </node>
+                        <node concept="TSZUe" id="1JXut2XB4Eo" role="2OqNvi">
+                          <node concept="3cpWs3" id="1JXut2XB4Eq" role="25WWJ7">
+                            <node concept="3cpWs3" id="1JXut2XB4Et" role="3uHU7B">
+                              <node concept="2OqwBi" id="1JXut2XB4Ew" role="3uHU7B">
+                                <node concept="37vLTw" id="1JXut2XB4Ez" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1JXut2XB4Ee" resolve="ref" />
+                                </node>
+                                <node concept="liA8E" id="1JXut2XB4E$" role="2OqNvi">
+                                  <ref role="37wK5l" node="4rq4fGgY3JY" resolve="getServer" />
+                                </node>
+                              </node>
+                              <node concept="Xl_RD" id="1JXut2XB4E_" role="3uHU7w">
+                                <property role="Xl_RC" value="-" />
+                              </node>
                             </node>
-                            <node concept="liA8E" id="1JXut2XB4E$" role="2OqNvi">
-                              <ref role="37wK5l" node="4rq4fGgY3JY" resolve="getServer" />
+                            <node concept="2OqwBi" id="1JXut2XB4EA" role="3uHU7w">
+                              <node concept="37vLTw" id="1JXut2XB4ED" role="2Oq$k0">
+                                <ref role="3cqZAo" node="1JXut2XB4Ee" resolve="ref" />
+                              </node>
+                              <node concept="liA8E" id="1JXut2XB4EE" role="2OqNvi">
+                                <ref role="37wK5l" node="4rq4fGgY3K4" resolve="getTool" />
+                              </node>
                             </node>
-                          </node>
-                          <node concept="Xl_RD" id="1JXut2XB4E_" role="3uHU7w">
-                            <property role="Xl_RC" value="-" />
                           </node>
                         </node>
-                        <node concept="2OqwBi" id="1JXut2XB4EA" role="3uHU7w">
-                          <node concept="37vLTw" id="1JXut2XB4ED" role="2Oq$k0">
-                            <ref role="3cqZAo" node="1JXut2XB4Ee" />
-                          </node>
-                          <node concept="liA8E" id="1JXut2XB4EE" role="2OqNvi">
-                            <ref role="37wK5l" node="4rq4fGgY3K4" resolve="getTool" />
+                      </node>
+                    </node>
+                    <node concept="3N13vt" id="7eEcYdc9OqG" role="3cqZAp" />
+                  </node>
+                </node>
+                <node concept="3clFbH" id="7eEcYdca1x8" role="3cqZAp" />
+                <node concept="2Gpval" id="7eEcYdc9RUU" role="3cqZAp">
+                  <node concept="2GrKxI" id="7eEcYdc9RUY" role="2Gsz3X">
+                    <property role="TrG5h" value="name" />
+                  </node>
+                  <node concept="1rXfSq" id="7eEcYdc9RUZ" role="2GsD0m">
+                    <ref role="37wK5l" node="7eEcYdc9gvp" resolve="wildcardToolNames" />
+                    <node concept="2OqwBi" id="7eEcYdc9RV0" role="37wK5m">
+                      <node concept="37vLTw" id="7eEcYdc9RV3" role="2Oq$k0">
+                        <ref role="3cqZAo" node="1JXut2XB4Ee" resolve="ref" />
+                      </node>
+                      <node concept="liA8E" id="7eEcYdc9RV4" role="2OqNvi">
+                        <ref role="37wK5l" node="4rq4fGgY3JY" resolve="getServer" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbS" id="7eEcYdc9RV5" role="2LFqv$">
+                    <node concept="3clFbF" id="7eEcYdc9VLr" role="3cqZAp">
+                      <node concept="2OqwBi" id="7eEcYdc9VLt" role="3clFbG">
+                        <node concept="37vLTw" id="7eEcYdc9VLw" role="2Oq$k0">
+                          <ref role="3cqZAo" node="1JXut2XB4yY" resolve="cmd" />
+                        </node>
+                        <node concept="TSZUe" id="7eEcYdc9VLx" role="2OqNvi">
+                          <node concept="3cpWs3" id="7eEcYdc9VLz" role="25WWJ7">
+                            <node concept="3cpWs3" id="7eEcYdc9VLA" role="3uHU7B">
+                              <node concept="2OqwBi" id="7eEcYdc9VLD" role="3uHU7B">
+                                <node concept="37vLTw" id="7eEcYdc9VLG" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="1JXut2XB4Ee" resolve="ref" />
+                                </node>
+                                <node concept="liA8E" id="7eEcYdc9VLH" role="2OqNvi">
+                                  <ref role="37wK5l" node="4rq4fGgY3JY" resolve="getServer" />
+                                </node>
+                              </node>
+                              <node concept="Xl_RD" id="7eEcYdc9VLI" role="3uHU7w">
+                                <property role="Xl_RC" value="-" />
+                              </node>
+                            </node>
+                            <node concept="2GrUjf" id="7eEcYdc9VLJ" role="3uHU7w">
+                              <ref role="2Gs0qQ" node="7eEcYdc9RUY" resolve="name" />
+                            </node>
                           </node>
                         </node>
                       </node>
@@ -12733,6 +12924,125 @@
       <node concept="3Tmbuc" id="1JXut2XB4Fg" role="1B3o_S" />
     </node>
     <node concept="2tJIrI" id="1JXut2XB8zR" role="jymVt" />
+    <node concept="3clFb_" id="7eEcYdc9gvp" role="jymVt">
+      <property role="TrG5h" value="wildcardToolNames" />
+      <node concept="37vLTG" id="7eEcYdc9gvq" role="3clF46">
+        <property role="TrG5h" value="serverName" />
+        <node concept="17QB3L" id="7eEcYdc9uIY" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="7eEcYdc9gvs" role="3clF47">
+        <node concept="2Gpval" id="7eEcYdc9wm1" role="3cqZAp">
+          <node concept="2GrKxI" id="7eEcYdc9wm5" role="2Gsz3X">
+            <property role="TrG5h" value="server" />
+          </node>
+          <node concept="1rXfSq" id="7eEcYdc9gvX" role="2GsD0m">
+            <ref role="37wK5l" node="4rq4fGgY5uw" resolve="getMcpServers" />
+          </node>
+          <node concept="3clFbS" id="7eEcYdc9gvv" role="2LFqv$">
+            <node concept="3clFbJ" id="7eEcYdc9gvw" role="3cqZAp">
+              <node concept="3fqX7Q" id="7eEcYdc9gvx" role="3clFbw">
+                <node concept="2OqwBi" id="7eEcYdc9gNy" role="3fr31v">
+                  <node concept="2OqwBi" id="7eEcYdc9gN0" role="2Oq$k0">
+                    <node concept="2GrUjf" id="7eEcYdc9H2N" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="7eEcYdc9wm5" resolve="server" />
+                    </node>
+                    <node concept="liA8E" id="7eEcYdc9gN1" role="2OqNvi">
+                      <ref role="37wK5l" node="4rq4fGgY3IC" resolve="getName" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="7eEcYdc9gNz" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.equals(java.lang.Object)" resolve="equals" />
+                    <node concept="37vLTw" id="7eEcYdc9gN$" role="37wK5m">
+                      <ref role="3cqZAo" node="7eEcYdc9gvq" resolve="serverName" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="7eEcYdc9gvA" role="3clFbx">
+                <node concept="3N13vt" id="7eEcYdc9gvB" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbH" id="7eEcYdc9H5d" role="3cqZAp" />
+            <node concept="3cpWs8" id="7eEcYdc9gvD" role="3cqZAp">
+              <node concept="3cpWsn" id="7eEcYdc9gvC" role="3cpWs9">
+                <property role="TrG5h" value="names" />
+                <node concept="_YKpA" id="7eEcYdc9tmE" role="1tU5fm">
+                  <node concept="17QB3L" id="7eEcYdc9tmG" role="_ZDj9" />
+                </node>
+                <node concept="2OqwBi" id="7eEcYdc9gNc" role="33vP2m">
+                  <node concept="2GrUjf" id="7eEcYdc9H36" role="2Oq$k0">
+                    <ref role="2Gs0qQ" node="7eEcYdc9wm5" resolve="server" />
+                  </node>
+                  <node concept="liA8E" id="7eEcYdc9gNd" role="2OqNvi">
+                    <ref role="37wK5l" node="7eEcYdc8SkF" resolve="listToolNames" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="7eEcYdc9H5Y" role="3cqZAp" />
+            <node concept="3clFbJ" id="7eEcYdc9gvH" role="3cqZAp">
+              <node concept="3clFbC" id="7eEcYdc9gvI" role="3clFbw">
+                <node concept="37vLTw" id="7eEcYdc9gvJ" role="3uHU7B">
+                  <ref role="3cqZAo" node="7eEcYdc9gvC" resolve="names" />
+                </node>
+                <node concept="10Nm6u" id="7eEcYdc9gvK" role="3uHU7w" />
+              </node>
+              <node concept="3clFbS" id="7eEcYdc9gvM" role="3clFbx">
+                <node concept="YS8fn" id="7eEcYdc9gvR" role="3cqZAp">
+                  <node concept="2ShNRf" id="7eEcYdc9gwx" role="YScLw">
+                    <node concept="1pGfFk" id="7eEcYdc9gGt" role="2ShVmc">
+                      <ref role="37wK5l" to="wyt6:~IllegalArgumentException.&lt;init&gt;(java.lang.String)" resolve="IllegalArgumentException" />
+                      <node concept="3cpWs3" id="7eEcYdc9gGu" role="37wK5m">
+                        <node concept="Xl_RD" id="7eEcYdc9gGv" role="3uHU7B">
+                          <property role="Xl_RC" value="wildcard tool reference needs tool names for MCP server " />
+                        </node>
+                        <node concept="37vLTw" id="7eEcYdc9gGw" role="3uHU7w">
+                          <ref role="3cqZAo" node="7eEcYdc9gvq" resolve="serverName" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="7eEcYdc9K_h" role="3cqZAp" />
+            <node concept="3cpWs6" id="7eEcYdc9gvS" role="3cqZAp">
+              <node concept="37vLTw" id="7eEcYdc9gvT" role="3cqZAk">
+                <ref role="3cqZAo" node="7eEcYdc9gvC" resolve="names" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdc9H4i" role="3cqZAp" />
+        <node concept="YS8fn" id="7eEcYdc9gw2" role="3cqZAp">
+          <node concept="2ShNRf" id="7eEcYdc9gGx" role="YScLw">
+            <node concept="1pGfFk" id="7eEcYdc9gME" role="2ShVmc">
+              <ref role="37wK5l" to="wyt6:~IllegalArgumentException.&lt;init&gt;(java.lang.String)" resolve="IllegalArgumentException" />
+              <node concept="3cpWs3" id="7eEcYdc9gMF" role="37wK5m">
+                <node concept="Xl_RD" id="7eEcYdc9gMG" role="3uHU7B">
+                  <property role="Xl_RC" value="unknown MCP server " />
+                </node>
+                <node concept="37vLTw" id="7eEcYdc9gMH" role="3uHU7w">
+                  <ref role="3cqZAo" node="7eEcYdc9gvq" resolve="serverName" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm6S6" id="7eEcYdc9gw3" role="1B3o_S" />
+      <node concept="_YKpA" id="7eEcYdc9tmk" role="3clF45">
+        <node concept="17QB3L" id="7eEcYdc9tmm" role="_ZDj9" />
+      </node>
+      <node concept="P$JXv" id="7eEcYdc9gw6" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc9gw7" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc9gw8" role="1dT_Ay">
+            <property role="1dT_AB" value="Tool names of an MCP server, for a wildcard tool reference. " />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="7eEcYdca1y1" role="jymVt" />
     <node concept="3clFb_" id="1JXut2XB4PK" role="jymVt">
       <property role="TrG5h" value="getNecessaryEnvVars" />
       <node concept="3rvAFt" id="1JXut2XB4PO" role="3clF45">
