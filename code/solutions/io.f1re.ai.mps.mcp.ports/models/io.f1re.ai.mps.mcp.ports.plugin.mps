@@ -41511,7 +41511,7 @@
                             </node>
                             <node concept="2ShNRf" id="vMNxm7$Qu6" role="33vP2m">
                               <node concept="1pGfFk" id="vMNxm7$Qu7" role="2ShVmc">
-                                <ref role="37wK5l" to="smoa:~Renamer.&lt;init&gt;(jetbrains.mps.project.MPSProject,jetbrains.mps.project.AbstractModule,java.util.function.Consumer)" resolve="Renamer" />
+                                <ref role="37wK5l" to="smoa:~Renamer.&lt;init&gt;(jetbrains.mps.project.Project,jetbrains.mps.project.AbstractModule,java.util.function.Consumer)" resolve="Renamer" />
                                 <node concept="37vLTw" id="vMNxm7$Qu8" role="37wK5m">
                                   <ref role="3cqZAo" node="vMNxm7$Pbg" resolve="mpsProject" />
                                 </node>
