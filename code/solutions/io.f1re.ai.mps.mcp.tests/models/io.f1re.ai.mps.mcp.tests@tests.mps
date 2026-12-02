@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model ref="r:95ebe828-27a4-4f91-8c21-83d790b8f50b(io.f1re.ai.mps.mcp.tests@tests)">
   <persistence version="9" />
+  <attribute name="doNotGenerate" value="false" />
   <languages>
     <use id="8585453e-6bfb-4d80-98de-b16074f1d86c" name="jetbrains.mps.lang.test" version="6" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="c7d5b9dd-a05f-4be2-bc73-f2e16994cc67" name="jetbrains.mps.baseLanguage.lightweightdsl" version="1" />
-    <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
+    <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="1" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
@@ -142,7 +143,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1109279763828" name="jetbrains.mps.baseLanguage.structure.TypeVariableDeclaration" flags="ng" index="16euLQ" />
@@ -204,7 +205,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -241,7 +242,7 @@
       <concept id="1184952934362" name="jetbrains.mps.baseLanguage.structure.DimensionExpression" flags="nn" index="3$GHV9">
         <child id="1184953288404" name="expression" index="3$I4v7" />
       </concept>
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1144226303539" name="jetbrains.mps.baseLanguage.structure.ForeachStatement" flags="nn" index="1DcWWT">
@@ -304,7 +305,7 @@
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -11600,6 +11601,1738 @@
       </node>
     </node>
   </node>
+  <node concept="1lH9Xt" id="1UKsNUU08bZ">
+    <property role="3DII0k" value="2hh8MJdVwqT/none" />
+    <property role="TrG5h" value="SerializedTransportProvider" />
+    <property role="3GE5qa" value="server" />
+    <node concept="1LZb2c" id="1UKsNUU08c0" role="1SL9yI">
+      <property role="TrG5h" value="retriesEnqueueFailuresUntilTheSendSucceeds" />
+      <node concept="3cqZAl" id="1UKsNUU08c3" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08c4" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU08cJ" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU08cI" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU08cK" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0cEz" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0cEA" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU08cN" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU08cM" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU08cO" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0cEB" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0cEE" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU08cQ" role="3cqZAp">
+          <node concept="37vLTI" id="1UKsNUU08cR" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0cEG" role="37vLTJ">
+              <node concept="37vLTw" id="1UKsNUU0cEF" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0cEH" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="1UKsNUU08cT" role="37vLTx">
+              <property role="3cmrfH" value="3" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU08cV" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU08cU" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU08cW" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0cEI" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="2ShNRf" id="1UKsNUU0cF3" role="37wK5m">
+                <node concept="1pGfFk" id="1UKsNUU0cG0" role="2ShVmc">
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <node concept="37vLTw" id="1UKsNUU0cG1" role="37wK5m">
+                    <ref role="3cqZAo" node="1UKsNUU08cI" resolve="inner" />
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0cEL" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU08cI" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0cEM" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrBDl" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU08d2" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0cYh" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0cGk" role="2Oq$k0">
+              <node concept="37vLTw" id="1UKsNUU0cEV" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU08cU" resolve="session" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0cGl" role="2OqNvi">
+                <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
+                <node concept="2YIFZM" id="1UKsNUU0dak" role="37wK5m">
+                  <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                  <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="1UKsNUU0cYi" role="2OqNvi">
+              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+              <node concept="2YIFZM" id="1UKsNUU0cYj" role="37wK5m">
+                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                <node concept="3cmrfG" id="1UKsNUU0cYk" role="37wK5m">
+                  <property role="3cmrfH" value="10" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrzAO" role="3cqZAp" />
+        <node concept="3SKdUt" id="1UKsNUU08dc" role="3cqZAp">
+          <node concept="1PaTwC" id="1UKsNUU08dd" role="1aUNEU">
+            <node concept="3oM_SD" id="1UKsNUU08df" role="1PaTwD">
+              <property role="3oM_SC" value="three" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dg" role="1PaTwD">
+              <property role="3oM_SC" value="rejected" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dh" role="1PaTwD">
+              <property role="3oM_SC" value="emissions" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08di" role="1PaTwD">
+              <property role="3oM_SC" value="plus" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dj" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dk" role="1PaTwD">
+              <property role="3oM_SC" value="one" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dl" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dm" role="1PaTwD">
+              <property role="3oM_SC" value="gets" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dn" role="1PaTwD">
+              <property role="3oM_SC" value="through;" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08do" role="1PaTwD">
+              <property role="3oM_SC" value="each" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dp" role="1PaTwD">
+              <property role="3oM_SC" value="retry" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dq" role="1PaTwD">
+              <property role="3oM_SC" value="must" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dr" role="1PaTwD">
+              <property role="3oM_SC" value="call" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08ds" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08dt" role="1PaTwD">
+              <property role="3oM_SC" value="transport" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU08du" role="1PaTwD">
+              <property role="3oM_SC" value="again" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU08d8" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0cF0" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0cF1" role="37wK5m">
+              <property role="3cmrfH" value="4" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0cGo" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0cGn" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0cGp" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08c5" role="1SL9yI">
+      <property role="TrG5h" value="doesNotRetryOtherFailures" />
+      <node concept="3cqZAl" id="1UKsNUU08c8" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08c9" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0fdC" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0fdB" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0fdD" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0fep" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0fes" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0fdG" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0fdF" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0fdH" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0fet" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0few" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0fdJ" role="3cqZAp">
+          <node concept="37vLTI" id="1UKsNUU0fdK" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0fey" role="37vLTJ">
+              <node concept="37vLTw" id="1UKsNUU0fex" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0fez" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="1UKsNUU0fdM" role="37vLTx">
+              <property role="3cmrfH" value="5" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0fdN" role="3cqZAp">
+          <node concept="37vLTI" id="1UKsNUU0fdO" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0fe_" role="37vLTJ">
+              <node concept="37vLTw" id="1UKsNUU0fe$" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0feA" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhL" resolve="failureMessage" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="1UKsNUU0fdQ" role="37vLTx">
+              <property role="Xl_RC" value="boom" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0fdS" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0fdR" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0fdT" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0feB" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="2ShNRf" id="1UKsNUU0ff1" role="37wK5m">
+                <node concept="1pGfFk" id="1UKsNUU0ffY" role="2ShVmc">
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <node concept="37vLTw" id="1UKsNUU0ffZ" role="37wK5m">
+                    <ref role="3cqZAo" node="1UKsNUU0fdB" resolve="inner" />
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0feE" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0fdB" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0feF" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrAZF" role="3cqZAp" />
+        <node concept="3J1_TO" id="1UKsNUU0fej" role="3cqZAp">
+          <node concept="3uVAMA" id="1UKsNUU0fek" role="1zxBo5">
+            <node concept="3clFbS" id="1UKsNUU0fee" role="1zc67A">
+              <node concept="3clFbF" id="1UKsNUU0fef" role="3cqZAp">
+                <node concept="2YIFZM" id="1UKsNUU0feG" role="3clFbG">
+                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                  <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
+                  <node concept="Xl_RD" id="1UKsNUU0feH" role="37wK5m">
+                    <property role="Xl_RC" value="boom" />
+                  </node>
+                  <node concept="2OqwBi" id="1UKsNUU0fgA" role="37wK5m">
+                    <node concept="37vLTw" id="1UKsNUU0fg0" role="2Oq$k0">
+                      <ref role="3cqZAo" node="1UKsNUU0fea" resolve="e" />
+                    </node>
+                    <node concept="liA8E" id="1UKsNUU0fgB" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="1UKsNUU0fea" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="1UKsNUU0fec" role="1tU5fm">
+                <node concept="3uibUv" id="1UKsNUU0feb" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~IllegalStateException" resolve="IllegalStateException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="1UKsNUU0fe0" role="1zxBo7">
+            <node concept="3clFbF" id="1UKsNUU0fe1" role="3cqZAp">
+              <node concept="2OqwBi" id="1UKsNUU0fyv" role="3clFbG">
+                <node concept="2OqwBi" id="1UKsNUU0fgk" role="2Oq$k0">
+                  <node concept="37vLTw" id="1UKsNUU0feR" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1UKsNUU0fdR" resolve="session" />
+                  </node>
+                  <node concept="liA8E" id="1UKsNUU0fgl" role="2OqNvi">
+                    <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
+                    <node concept="2YIFZM" id="1UKsNUU0fy$" role="37wK5m">
+                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                      <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="1UKsNUU0fyw" role="2OqNvi">
+                  <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+                  <node concept="2YIFZM" id="1UKsNUU0fyx" role="37wK5m">
+                    <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                    <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                    <node concept="3cmrfG" id="1UKsNUU0fyy" role="37wK5m">
+                      <property role="3cmrfH" value="10" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="1UKsNUVr$zO" role="3cqZAp" />
+            <node concept="3clFbF" id="1UKsNUU0fe7" role="3cqZAp">
+              <node concept="2YIFZM" id="1UKsNUU0feW" role="3clFbG">
+                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
+                <node concept="Xl_RD" id="1UKsNUU0feX" role="37wK5m">
+                  <property role="Xl_RC" value="a failure other than a rejected emission must reach the caller" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0fel" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0feY" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0feZ" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0fgo" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0fgn" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0fgp" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08ca" role="1SL9yI">
+      <property role="TrG5h" value="givesUpAfterThirtyRetries" />
+      <node concept="3cqZAl" id="1UKsNUU08cd" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08ce" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0iWC" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0iWB" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0iWD" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0iXx" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0iX$" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0iWG" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0iWF" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0iWH" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0iX_" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0iXC" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0iWJ" role="3cqZAp">
+          <node concept="37vLTI" id="1UKsNUU0iWK" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0iXE" role="37vLTJ">
+              <node concept="37vLTw" id="1UKsNUU0iXD" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0iXF" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
+              </node>
+            </node>
+            <node concept="3cmrfG" id="1UKsNUU0iWM" role="37vLTx">
+              <property role="3cmrfH" value="1000" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0iWO" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0iWN" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0iWP" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0iXG" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="2ShNRf" id="1UKsNUU0iY9" role="37wK5m">
+                <node concept="1pGfFk" id="1UKsNUU0iZ6" role="2ShVmc">
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <node concept="37vLTw" id="1UKsNUU0iZ7" role="37wK5m">
+                    <ref role="3cqZAo" node="1UKsNUU0iWB" resolve="inner" />
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0iXJ" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0iWB" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0iXK" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrA3v" role="3cqZAp" />
+        <node concept="3J1_TO" id="1UKsNUU0iXi" role="3cqZAp">
+          <node concept="3uVAMA" id="1UKsNUU0iXj" role="1zxBo5">
+            <node concept="3clFbS" id="1UKsNUU0iXa" role="1zc67A">
+              <node concept="3clFbF" id="1UKsNUU0iXb" role="3cqZAp">
+                <node concept="2YIFZM" id="1UKsNUU0iXL" role="3clFbG">
+                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                  <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
+                  <node concept="3cpWs3" id="1UKsNUU0iXM" role="37wK5m">
+                    <node concept="Xl_RD" id="1UKsNUU0iXN" role="3uHU7B">
+                      <property role="Xl_RC" value="expected exhausted retries, got " />
+                    </node>
+                    <node concept="37vLTw" id="1UKsNUU0iXO" role="3uHU7w">
+                      <ref role="3cqZAo" node="1UKsNUU0iX6" resolve="e" />
+                    </node>
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUU0iZ8" role="37wK5m">
+                    <ref role="1Pybhc" to="stbf:~Exceptions" resolve="Exceptions" />
+                    <ref role="37wK5l" to="stbf:~Exceptions.isRetryExhausted(java.lang.Throwable)" resolve="isRetryExhausted" />
+                    <node concept="37vLTw" id="1UKsNUU0iZ9" role="37wK5m">
+                      <ref role="3cqZAo" node="1UKsNUU0iX6" resolve="e" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="1UKsNUU0iX6" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="1UKsNUU0iX8" role="1tU5fm">
+                <node concept="3uibUv" id="1UKsNUU0iX7" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="1UKsNUU0iWW" role="1zxBo7">
+            <node concept="3clFbF" id="1UKsNUU0iWX" role="3cqZAp">
+              <node concept="2OqwBi" id="1UKsNUU0jhp" role="3clFbG">
+                <node concept="2OqwBi" id="1UKsNUU0iZs" role="2Oq$k0">
+                  <node concept="37vLTw" id="1UKsNUU0iXZ" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1UKsNUU0iWN" resolve="session" />
+                  </node>
+                  <node concept="liA8E" id="1UKsNUU0iZt" role="2OqNvi">
+                    <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
+                    <node concept="2YIFZM" id="1UKsNUU0jhu" role="37wK5m">
+                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                      <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="1UKsNUU0jhq" role="2OqNvi">
+                  <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+                  <node concept="2YIFZM" id="1UKsNUU0jhr" role="37wK5m">
+                    <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                    <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                    <node concept="3cmrfG" id="1UKsNUU0jhs" role="37wK5m">
+                      <property role="3cmrfH" value="30" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="1UKsNUVrBYd" role="3cqZAp" />
+            <node concept="3clFbF" id="1UKsNUU0iX3" role="3cqZAp">
+              <node concept="2YIFZM" id="1UKsNUU0iY4" role="3clFbG">
+                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
+                <node concept="Xl_RD" id="1UKsNUU0iY5" role="37wK5m">
+                  <property role="Xl_RC" value="a send that keeps being rejected must fail eventually" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="1UKsNUU0iXo" role="3cqZAp">
+          <node concept="1PaTwC" id="1UKsNUU0iXp" role="1aUNEU">
+            <node concept="3oM_SD" id="1UKsNUU0iXr" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0iXs" role="1PaTwD">
+              <property role="3oM_SC" value="first" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0iXt" role="1PaTwD">
+              <property role="3oM_SC" value="attempt" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0iXu" role="1PaTwD">
+              <property role="3oM_SC" value="plus" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0iXv" role="1PaTwD">
+              <property role="3oM_SC" value="30" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0iXw" role="1PaTwD">
+              <property role="3oM_SC" value="retries" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0iXk" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0iY6" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0iY7" role="37wK5m">
+              <property role="3cmrfH" value="31" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0iZw" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0iZv" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0iZx" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08cf" role="1SL9yI">
+      <property role="TrG5h" value="reportsTheFirstCloseOnce" />
+      <node concept="3cqZAl" id="1UKsNUU08ci" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08cj" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0nE0" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0nDZ" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="closed" />
+            <node concept="10Q1$e" id="1UKsNUU0nE2" role="1tU5fm">
+              <node concept="10Oyi0" id="1UKsNUU0nE1" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0nE7" role="33vP2m">
+              <node concept="3$_iS1" id="1UKsNUU0nE5" role="2ShVmc">
+                <node concept="3$GHV9" id="1UKsNUU0nE6" role="3$GQph">
+                  <node concept="3cmrfG" id="1UKsNUU0nE4" role="3$I4v7">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="10Oyi0" id="1UKsNUU0nE3" role="3$_nBY" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0nE9" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0nE8" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0nEa" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0nFh" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0nFk" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0nEd" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0nEc" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0nEe" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0nFl" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0nFo" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0nEh" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0nEg" role="3cpWs9">
+            <property role="TrG5h" value="provider" />
+            <node concept="3uibUv" id="1UKsNUU0nEi" role="1tU5fm">
+              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0nFp" role="33vP2m">
+              <node concept="1pGfFk" id="1UKsNUU0nHe" role="2ShVmc">
+                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
+                <node concept="37vLTw" id="1UKsNUU0nHf" role="37wK5m">
+                  <ref role="3cqZAo" node="1UKsNUU0nE8" resolve="inner" />
+                </node>
+                <node concept="2ShNRf" id="1UKsNUU0nHg" role="37wK5m">
+                  <node concept="YeOm9" id="1UKsNUU0nHh" role="2ShVmc">
+                    <node concept="1Y3b0j" id="1UKsNUU0nHi" role="YeSDq">
+                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                      <node concept="3clFb_" id="1UKsNUU0nHj" role="jymVt">
+                        <property role="TrG5h" value="run" />
+                        <node concept="3clFbS" id="1UKsNUU0nHk" role="3clF47">
+                          <node concept="3clFbF" id="1UKsNUU0nHl" role="3cqZAp">
+                            <node concept="3uNrnE" id="1UKsNUU0nHm" role="3clFbG">
+                              <node concept="AH0OO" id="1UKsNUU0nHn" role="2$L3a6">
+                                <node concept="37vLTw" id="1UKsNUU0nHo" role="AHHXb">
+                                  <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
+                                </node>
+                                <node concept="3cmrfG" id="1UKsNUU0nHp" role="AHEQo">
+                                  <property role="3cmrfH" value="0" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3Tm1VV" id="1UKsNUU0nHq" role="1B3o_S" />
+                        <node concept="3cqZAl" id="1UKsNUU0nHr" role="3clF45" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0nEy" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0nEx" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0nEz" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0nHs" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0nHt" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0nEg" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0nHu" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0nE8" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0nHv" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrCNO" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0nEC" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0nHw" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0nHx" role="37wK5m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0nHy" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0nHz" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0nH$" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrDe9" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0nEI" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0nIa" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0nH_" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0nIb" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0nEK" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0nIm" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0nHB" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0nIn" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0nEM" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0o0G" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0nIE" role="2Oq$k0">
+              <node concept="37vLTw" id="1UKsNUU0nHL" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0nIF" role="2OqNvi">
+                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1UKsNUU0o0H" role="2OqNvi">
+              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+              <node concept="2YIFZM" id="1UKsNUU0o0I" role="37wK5m">
+                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                <node concept="3cmrfG" id="1UKsNUU0o0J" role="37wK5m">
+                  <property role="3cmrfH" value="10" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrDBa" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0nER" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0nHP" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0nHQ" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0nHR" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0nHS" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0nHT" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="1UKsNUU0nF5" role="3cqZAp">
+          <node concept="1PaTwC" id="1UKsNUU0nF6" role="1aUNEU">
+            <node concept="3oM_SD" id="1UKsNUU0nF8" role="1PaTwD">
+              <property role="3oM_SC" value="every" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nF9" role="1PaTwD">
+              <property role="3oM_SC" value="close" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nFa" role="1PaTwD">
+              <property role="3oM_SC" value="still" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nFb" role="1PaTwD">
+              <property role="3oM_SC" value="reaches" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nFc" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nFd" role="1PaTwD">
+              <property role="3oM_SC" value="SDK" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUU0nFe" role="1PaTwD">
+              <property role="3oM_SC" value="transport" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0nEX" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0nHU" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0nHV" role="37wK5m">
+              <property role="3cmrfH" value="2" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0nIH" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0nIG" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0nII" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0nF1" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0nHX" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0nHY" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0nIK" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0nIJ" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0nIL" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08ck" role="1SL9yI">
+      <property role="TrG5h" value="reportsTheCloseEvenWhenTheTransportFailsToClose" />
+      <node concept="3cqZAl" id="1UKsNUU08cn" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08co" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0t$O" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0t$N" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="closed" />
+            <node concept="10Q1$e" id="1UKsNUU0t$Q" role="1tU5fm">
+              <node concept="10Oyi0" id="1UKsNUU0t$P" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0t$V" role="33vP2m">
+              <node concept="3$_iS1" id="1UKsNUU0t$T" role="2ShVmc">
+                <node concept="3$GHV9" id="1UKsNUU0t$U" role="3$GQph">
+                  <node concept="3cmrfG" id="1UKsNUU0t$S" role="3$I4v7">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="10Oyi0" id="1UKsNUU0t$R" role="3$_nBY" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0t$X" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0t$W" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0t$Y" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0t_U" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0t_X" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0t_1" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0t_0" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0t_2" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0t_Y" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0tA1" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0t_4" role="3cqZAp">
+          <node concept="37vLTI" id="1UKsNUU0t_5" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0tA3" role="37vLTJ">
+              <node concept="37vLTw" id="1UKsNUU0tA2" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0t_0" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0tA4" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhY" resolve="throwOnClose" />
+              </node>
+            </node>
+            <node concept="3clFbT" id="1UKsNUU0t_7" role="37vLTx">
+              <property role="3clFbU" value="true" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0t_9" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0t_8" role="3cpWs9">
+            <property role="TrG5h" value="provider" />
+            <node concept="3uibUv" id="1UKsNUU0t_a" role="1tU5fm">
+              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0tA5" role="33vP2m">
+              <node concept="1pGfFk" id="1UKsNUU0tBU" role="2ShVmc">
+                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
+                <node concept="37vLTw" id="1UKsNUU0tBV" role="37wK5m">
+                  <ref role="3cqZAo" node="1UKsNUU0t$W" resolve="inner" />
+                </node>
+                <node concept="2ShNRf" id="1UKsNUU0tBW" role="37wK5m">
+                  <node concept="YeOm9" id="1UKsNUU0tBX" role="2ShVmc">
+                    <node concept="1Y3b0j" id="1UKsNUU0tBY" role="YeSDq">
+                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                      <node concept="3clFb_" id="1UKsNUU0tBZ" role="jymVt">
+                        <property role="TrG5h" value="run" />
+                        <node concept="3clFbS" id="1UKsNUU0tC0" role="3clF47">
+                          <node concept="3clFbF" id="1UKsNUU0tC1" role="3cqZAp">
+                            <node concept="3uNrnE" id="1UKsNUU0tC2" role="3clFbG">
+                              <node concept="AH0OO" id="1UKsNUU0tC3" role="2$L3a6">
+                                <node concept="37vLTw" id="1UKsNUU0tC4" role="AHHXb">
+                                  <ref role="3cqZAo" node="1UKsNUU0t$N" resolve="closed" />
+                                </node>
+                                <node concept="3cmrfG" id="1UKsNUU0tC5" role="AHEQo">
+                                  <property role="3cmrfH" value="0" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3Tm1VV" id="1UKsNUU0tC6" role="1B3o_S" />
+                        <node concept="3cqZAl" id="1UKsNUU0tC7" role="3clF45" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0t_q" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0t_p" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0t_r" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0tC8" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0tC9" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0t_8" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0tCa" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0t$W" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0tCb" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0t_0" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrE39" role="3cqZAp" />
+        <node concept="3J1_TO" id="1UKsNUU0t_K" role="3cqZAp">
+          <node concept="3uVAMA" id="1UKsNUU0t_L" role="1zxBo5">
+            <node concept="3clFbS" id="1UKsNUU0t_F" role="1zc67A">
+              <node concept="3clFbF" id="1UKsNUU0t_G" role="3cqZAp">
+                <node concept="2YIFZM" id="1UKsNUU0tCc" role="3clFbG">
+                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                  <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
+                  <node concept="Xl_RD" id="1UKsNUU0tCd" role="37wK5m">
+                    <property role="Xl_RC" value="close failed" />
+                  </node>
+                  <node concept="2OqwBi" id="1UKsNUU0tCM" role="37wK5m">
+                    <node concept="37vLTw" id="1UKsNUU0tCo" role="2Oq$k0">
+                      <ref role="3cqZAo" node="1UKsNUU0t_B" resolve="e" />
+                    </node>
+                    <node concept="liA8E" id="1UKsNUU0tCN" role="2OqNvi">
+                      <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="XOnhg" id="1UKsNUU0t_B" role="1zc67B">
+              <property role="TrG5h" value="e" />
+              <node concept="nSUau" id="1UKsNUU0t_D" role="1tU5fm">
+                <node concept="3uibUv" id="1UKsNUU0t_C" role="nSUat">
+                  <ref role="3uigEE" to="wyt6:~IllegalStateException" resolve="IllegalStateException" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="1UKsNUU0t_x" role="1zxBo7">
+            <node concept="3clFbF" id="1UKsNUU0t_y" role="3cqZAp">
+              <node concept="2OqwBi" id="1UKsNUU0tC$" role="3clFbG">
+                <node concept="37vLTw" id="1UKsNUU0tCf" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1UKsNUU0t_p" resolve="session" />
+                </node>
+                <node concept="liA8E" id="1UKsNUU0tC_" role="2OqNvi">
+                  <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="1UKsNUVrEQi" role="3cqZAp" />
+            <node concept="3clFbF" id="1UKsNUU0t_$" role="3cqZAp">
+              <node concept="2YIFZM" id="1UKsNUU0tCh" role="3clFbG">
+                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
+                <node concept="Xl_RD" id="1UKsNUU0tCi" role="37wK5m">
+                  <property role="Xl_RC" value="the transport's close failure must reach the caller" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0t_M" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0tCj" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0tCk" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0tCl" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0tCm" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0t$N" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0tCn" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08cp" role="1SL9yI">
+      <property role="TrG5h" value="reportsAGracefulClose" />
+      <node concept="3cqZAl" id="1UKsNUU08cs" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08ct" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0zo9" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0zo8" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="closed" />
+            <node concept="10Q1$e" id="1UKsNUU0zob" role="1tU5fm">
+              <node concept="10Oyi0" id="1UKsNUU0zoa" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0zog" role="33vP2m">
+              <node concept="3$_iS1" id="1UKsNUU0zoe" role="2ShVmc">
+                <node concept="3$GHV9" id="1UKsNUU0zof" role="3$GQph">
+                  <node concept="3cmrfG" id="1UKsNUU0zod" role="3$I4v7">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="10Oyi0" id="1UKsNUU0zoc" role="3$_nBY" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0zoi" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0zoh" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0zoj" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0zp6" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0zp9" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0zom" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0zol" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0zon" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0zpa" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0zpd" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0zoq" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0zop" role="3cpWs9">
+            <property role="TrG5h" value="provider" />
+            <node concept="3uibUv" id="1UKsNUU0zor" role="1tU5fm">
+              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0zpe" role="33vP2m">
+              <node concept="1pGfFk" id="1UKsNUU0zr3" role="2ShVmc">
+                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
+                <node concept="37vLTw" id="1UKsNUU0zr4" role="37wK5m">
+                  <ref role="3cqZAo" node="1UKsNUU0zoh" resolve="inner" />
+                </node>
+                <node concept="2ShNRf" id="1UKsNUU0zr5" role="37wK5m">
+                  <node concept="YeOm9" id="1UKsNUU0zr6" role="2ShVmc">
+                    <node concept="1Y3b0j" id="1UKsNUU0zr7" role="YeSDq">
+                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                      <node concept="3clFb_" id="1UKsNUU0zr8" role="jymVt">
+                        <property role="TrG5h" value="run" />
+                        <node concept="3clFbS" id="1UKsNUU0zr9" role="3clF47">
+                          <node concept="3clFbF" id="1UKsNUU0zra" role="3cqZAp">
+                            <node concept="3uNrnE" id="1UKsNUU0zrb" role="3clFbG">
+                              <node concept="AH0OO" id="1UKsNUU0zrc" role="2$L3a6">
+                                <node concept="37vLTw" id="1UKsNUU0zrd" role="AHHXb">
+                                  <ref role="3cqZAo" node="1UKsNUU0zo8" resolve="closed" />
+                                </node>
+                                <node concept="3cmrfG" id="1UKsNUU0zre" role="AHEQo">
+                                  <property role="3cmrfH" value="0" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3Tm1VV" id="1UKsNUU0zrf" role="1B3o_S" />
+                        <node concept="3cqZAl" id="1UKsNUU0zrg" role="3clF45" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0zoF" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0zoE" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0zoG" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0zrh" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0zri" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0zop" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0zrj" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0zoh" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0zrk" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0zoL" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0zI0" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0zrY" role="2Oq$k0">
+              <node concept="37vLTw" id="1UKsNUU0zrt" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0zoE" resolve="session" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0zrZ" role="2OqNvi">
+                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1UKsNUU0zI1" role="2OqNvi">
+              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+              <node concept="2YIFZM" id="1UKsNUU0zI2" role="37wK5m">
+                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                <node concept="3cmrfG" id="1UKsNUU0zI3" role="37wK5m">
+                  <property role="3cmrfH" value="10" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrEW8" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0zoQ" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0zrx" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0zry" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0zrz" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0zr$" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0zo8" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0zr_" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0zoW" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0zrA" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0zrB" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0zs1" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0zs0" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0zs2" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0zp0" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0zrD" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0zrE" role="37wK5m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0zs4" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0zs3" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0zs5" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08cu" role="1SL9yI">
+      <property role="TrG5h" value="worksWithoutACloseCallback" />
+      <node concept="3cqZAl" id="1UKsNUU08cx" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08cy" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0Eiy" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0Eix" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0Eiz" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0Ej0" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0Ej3" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0EiA" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0Ei_" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0EiB" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0Ej4" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0Ej7" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0EiE" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0EiD" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0EiF" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0Ej8" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="2ShNRf" id="1UKsNUU0Ejx" role="37wK5m">
+                <node concept="1pGfFk" id="1UKsNUU0Eku" role="2ShVmc">
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <node concept="37vLTw" id="1UKsNUU0Ekv" role="37wK5m">
+                    <ref role="3cqZAo" node="1UKsNUU0Eix" resolve="inner" />
+                  </node>
+                </node>
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0Ejb" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0Eix" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0Ejc" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0EiL" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0EkE" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0Ejd" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0EiD" resolve="session" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0EkF" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0EiN" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0EAP" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0EkY" role="2Oq$k0">
+              <node concept="37vLTw" id="1UKsNUU0Ejn" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0EiD" resolve="session" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0EkZ" role="2OqNvi">
+                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1UKsNUU0EAQ" role="2OqNvi">
+              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+              <node concept="2YIFZM" id="1UKsNUU0EAR" role="37wK5m">
+                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                <node concept="3cmrfG" id="1UKsNUU0EAS" role="37wK5m">
+                  <property role="3cmrfH" value="10" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrFrb" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0EiS" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0Ejr" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0Ejs" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0El1" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0El0" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0El2" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0EiW" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0Eju" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0Ejv" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0El4" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0El3" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0El5" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08cz" role="1SL9yI">
+      <property role="TrG5h" value="reportsEachSessionSeparately" />
+      <node concept="3cqZAl" id="1UKsNUU08cA" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08cB" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0LOg" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0LOf" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="closed" />
+            <node concept="10Q1$e" id="1UKsNUU0LOi" role="1tU5fm">
+              <node concept="10Oyi0" id="1UKsNUU0LOh" role="10Q1$1" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0LOn" role="33vP2m">
+              <node concept="3$_iS1" id="1UKsNUU0LOl" role="2ShVmc">
+                <node concept="3$GHV9" id="1UKsNUU0LOm" role="3$GQph">
+                  <node concept="3cmrfG" id="1UKsNUU0LOk" role="3$I4v7">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                </node>
+                <node concept="10Oyi0" id="1UKsNUU0LOj" role="3$_nBY" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0LOp" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0LOo" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0LOq" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0LPl" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0LPo" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0LOt" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0LOs" role="3cpWs9">
+            <property role="TrG5h" value="provider" />
+            <node concept="3uibUv" id="1UKsNUU0LOu" role="1tU5fm">
+              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0LPp" role="33vP2m">
+              <node concept="1pGfFk" id="1UKsNUU0LRe" role="2ShVmc">
+                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
+                <node concept="37vLTw" id="1UKsNUU0LRf" role="37wK5m">
+                  <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
+                </node>
+                <node concept="2ShNRf" id="1UKsNUU0LRg" role="37wK5m">
+                  <node concept="YeOm9" id="1UKsNUU0LRh" role="2ShVmc">
+                    <node concept="1Y3b0j" id="1UKsNUU0LRi" role="YeSDq">
+                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
+                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+                      <node concept="3clFb_" id="1UKsNUU0LRj" role="jymVt">
+                        <property role="TrG5h" value="run" />
+                        <node concept="3clFbS" id="1UKsNUU0LRk" role="3clF47">
+                          <node concept="3clFbF" id="1UKsNUU0LRl" role="3cqZAp">
+                            <node concept="3uNrnE" id="1UKsNUU0LRm" role="3clFbG">
+                              <node concept="AH0OO" id="1UKsNUU0LRn" role="2$L3a6">
+                                <node concept="37vLTw" id="1UKsNUU0LRo" role="AHHXb">
+                                  <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
+                                </node>
+                                <node concept="3cmrfG" id="1UKsNUU0LRp" role="AHEQo">
+                                  <property role="3cmrfH" value="0" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="3Tm1VV" id="1UKsNUU0LRq" role="1B3o_S" />
+                        <node concept="3cqZAl" id="1UKsNUU0LRr" role="3clF45" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0LOI" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0LOH" role="3cpWs9">
+            <property role="TrG5h" value="first" />
+            <node concept="3uibUv" id="1UKsNUU0LOJ" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0LRs" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0LRt" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0LRu" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
+              </node>
+              <node concept="2ShNRf" id="1UKsNUU0LRT" role="37wK5m">
+                <node concept="HV5vD" id="1UKsNUU0LRW" role="2ShVmc">
+                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0LOP" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0LOO" role="3cpWs9">
+            <property role="TrG5h" value="second" />
+            <node concept="3uibUv" id="1UKsNUU0LOQ" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0LRw" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0LRx" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0LRy" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
+              </node>
+              <node concept="2ShNRf" id="1UKsNUU0LRX" role="37wK5m">
+                <node concept="HV5vD" id="1UKsNUU0LS0" role="2ShVmc">
+                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrFKW" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0LOV" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0LSb" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0LR$" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0LOH" resolve="first" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0LSc" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0LOX" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0LRA" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0LRB" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0LRC" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0LRD" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0LRE" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrGl4" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0LP3" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0LSn" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0LRF" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0LOO" resolve="second" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0LSo" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0LP5" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0LRH" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0LRI" role="37wK5m">
+              <property role="3cmrfH" value="2" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0LRJ" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0LRK" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0LRL" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrGsQ" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0LPb" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0LSz" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0LRM" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0LOH" resolve="first" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0LS$" role="2OqNvi">
+              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0LPd" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0LRO" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0LRP" role="37wK5m">
+              <property role="3cmrfH" value="2" />
+            </node>
+            <node concept="AH0OO" id="1UKsNUU0LRQ" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0LRR" role="AHHXb">
+                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
+              </node>
+              <node concept="3cmrfG" id="1UKsNUU0LRS" role="AHEQo">
+                <property role="3cmrfH" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU08cC" role="1SL9yI">
+      <property role="TrG5h" value="passesProviderCallsThrough" />
+      <node concept="3cqZAl" id="1UKsNUU08cF" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUU08cG" role="3clF47">
+        <node concept="3cpWs8" id="1UKsNUU0T71" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0T70" role="3cpWs9">
+            <property role="TrG5h" value="inner" />
+            <node concept="3uibUv" id="1UKsNUU0T72" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0T7S" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0T7V" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0T75" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0T74" role="3cpWs9">
+            <property role="TrG5h" value="transport" />
+            <node concept="3uibUv" id="1UKsNUU0T76" role="1tU5fm">
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0T7W" role="33vP2m">
+              <node concept="HV5vD" id="1UKsNUU0T7Z" role="2ShVmc">
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0T79" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0T78" role="3cpWs9">
+            <property role="TrG5h" value="provider" />
+            <node concept="3uibUv" id="1UKsNUU0T7a" role="1tU5fm">
+              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
+            </node>
+            <node concept="2ShNRf" id="1UKsNUU0T80" role="33vP2m">
+              <node concept="1pGfFk" id="1UKsNUU0T8X" role="2ShVmc">
+                <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                <node concept="37vLTw" id="1UKsNUU0T8Y" role="37wK5m">
+                  <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="1UKsNUU0T7e" role="3cqZAp">
+          <node concept="3cpWsn" id="1UKsNUU0T7d" role="3cpWs9">
+            <property role="TrG5h" value="session" />
+            <node concept="3uibUv" id="1UKsNUU0T7f" role="1tU5fm">
+              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
+            </node>
+            <node concept="2YIFZM" id="1UKsNUU0T8Z" role="33vP2m">
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
+              <node concept="37vLTw" id="1UKsNUU0T90" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0T91" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
+              </node>
+              <node concept="37vLTw" id="1UKsNUU0T92" role="37wK5m">
+                <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7k" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0TrU" role="3clFbG">
+            <node concept="2OqwBi" id="1UKsNUU0T9U" role="2Oq$k0">
+              <node concept="37vLTw" id="1UKsNUU0T9b" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0T9V" role="2OqNvi">
+                <ref role="37wK5l" to="tq99:26_mWGm_a2m" resolve="notifyClients" />
+                <node concept="Xl_RD" id="1UKsNUU0T9W" role="37wK5m">
+                  <property role="Xl_RC" value="notifications/test" />
+                </node>
+                <node concept="10Nm6u" id="1UKsNUU0T9X" role="37wK5m" />
+              </node>
+            </node>
+            <node concept="liA8E" id="1UKsNUU0TrV" role="2OqNvi">
+              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
+              <node concept="2YIFZM" id="1UKsNUU0TrW" role="37wK5m">
+                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
+                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
+                <node concept="3cmrfG" id="1UKsNUU0TrX" role="37wK5m">
+                  <property role="3cmrfH" value="10" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrG_e" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0T7r" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9h" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0T9i" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0T9Z" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0T9Y" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0Ta0" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVgw" resolve="notifyClientsCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7v" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9k" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
+            <node concept="2ShNRf" id="1UKsNUV8soH" role="37wK5m">
+              <node concept="Tc6Ow" id="1UKsNUV8soJ" role="2ShVmc">
+                <node concept="17QB3L" id="1UKsNUV8soK" role="HW$YZ" />
+                <node concept="Xl_RD" id="1UKsNUV8soL" role="HW$Y0">
+                  <property role="Xl_RC" value="test-version" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0Ts9" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0Ta3" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0Tsa" role="2OqNvi">
+                <ref role="37wK5l" to="tq99:26_mWGm_a34" resolve="protocolVersions" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7$" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9o" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
+            <node concept="2ShNRf" id="1UKsNUV8soM" role="37wK5m">
+              <node concept="Tc6Ow" id="1UKsNUV8soO" role="2ShVmc">
+                <node concept="17QB3L" id="1UKsNUV8soP" role="HW$YZ" />
+                <node concept="Xl_RD" id="1UKsNUV8soQ" role="HW$Y0">
+                  <property role="Xl_RC" value="test-version" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0Tsl" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0Ta7" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T7d" resolve="session" />
+              </node>
+              <node concept="liA8E" id="1UKsNUU0Tsm" role="2OqNvi">
+                <ref role="37wK5l" to="ohr7:~McpTransport.protocolVersions()" resolve="protocolVersions" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7D" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9s" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertNotSame(java.lang.String,java.lang.Object,java.lang.Object)" resolve="assertNotSame" />
+            <node concept="Xl_RD" id="1UKsNUU0T9t" role="37wK5m">
+              <property role="Xl_RC" value="the session must get the wrapping transport" />
+            </node>
+            <node concept="37vLTw" id="1UKsNUU0T9u" role="37wK5m">
+              <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
+            </node>
+            <node concept="37vLTw" id="1UKsNUU0T9v" role="37wK5m">
+              <ref role="3cqZAo" node="1UKsNUU0T7d" resolve="session" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="1UKsNUVrHyy" role="3cqZAp" />
+        <node concept="3clFbF" id="1UKsNUU0T7I" role="3cqZAp">
+          <node concept="2OqwBi" id="1UKsNUU0Taj" role="3clFbG">
+            <node concept="37vLTw" id="1UKsNUU0T9w" role="2Oq$k0">
+              <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
+            </node>
+            <node concept="liA8E" id="1UKsNUU0Tak" role="2OqNvi">
+              <ref role="37wK5l" to="tq99:26_mWGm_a2X" resolve="close" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7K" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9y" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0T9z" role="37wK5m">
+              <property role="3cmrfH" value="1" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0Tam" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0Tal" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0Tan" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVg$" resolve="closeCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUU0T7O" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUU0T9_" role="3clFbG">
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
+            <node concept="3cmrfG" id="1UKsNUU0T9A" role="37wK5m">
+              <property role="3cmrfH" value="0" />
+            </node>
+            <node concept="2OqwBi" id="1UKsNUU0Tap" role="37wK5m">
+              <node concept="37vLTw" id="1UKsNUU0Tao" role="2Oq$k0">
+                <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
+              </node>
+              <node concept="2OwXpG" id="1UKsNUU0Taq" role="2OqNvi">
+                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
   <node concept="2XOHcx" id="1UKsNUV05BH">
     <property role="2XOHcw" value="${mcp-port.home}" />
   </node>
@@ -14666,1969 +16399,6 @@
       </node>
     </node>
   </node>
-  <node concept="1lH9Xt" id="1UKsNUU1wLx">
-    <property role="3DII0k" value="2hh8MJdVwqU/read" />
-    <property role="TrG5h" value="McpServerReloadFilter" />
-    <property role="3GE5qa" value="server" />
-    <node concept="1LZb2c" id="1UKsNUU1wLy" role="1SL9yI">
-      <property role="TrG5h" value="aModuleThatDependsOnTheServerContributesTools" />
-      <node concept="3cqZAl" id="1UKsNUU1wL_" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUV7Sho" role="3clF47">
-        <node concept="3clFbF" id="1UKsNUV7Shp" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUV7Shr" role="3clFbG">
-            <ref role="37wK5l" to="rjhg:~Assert.assertTrue(boolean)" resolve="assertTrue" />
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <node concept="2YIFZM" id="1UKsNUV7Shs" role="37wK5m">
-              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <node concept="2ShNRf" id="1UKsNUV7Sht" role="37wK5m">
-                <node concept="2i4dXS" id="1UKsNUV7Shv" role="2ShVmc">
-                  <node concept="3uibUv" id="1UKsNUV7Shw" role="HW$YZ">
-                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUV7Shx" role="HW$Y0">
-                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
-                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
-                    <node concept="37shsh" id="1UKsNUV7Shy" role="37wK5m">
-                      <node concept="1dCxOk" id="1UKsNUV7Sh$" role="37shsm">
-                        <property role="1XweGW" value="d9c9f15b-8e97-4ffa-a275-2ad9c9093942" />
-                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.ports" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU1wLB" role="1SL9yI">
-      <property role="TrG5h" value="theServerModuleItselfNeverTriggersARestart" />
-      <node concept="3cqZAl" id="1UKsNUU1wLE" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUV81yr" role="3clF47">
-        <node concept="3SKdUt" id="1UKsNUV81ys" role="3cqZAp">
-          <node concept="1PaTwC" id="1UKsNUV81yw" role="1aUNEU">
-            <node concept="3oM_SD" id="1UKsNUV81yy" role="1PaTwD">
-              <property role="3oM_SC" value="its" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yz" role="1PaTwD">
-              <property role="3oM_SC" value="project" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81y$" role="1PaTwD">
-              <property role="3oM_SC" value="plugin" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81y_" role="1PaTwD">
-              <property role="3oM_SC" value="restarts" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yA" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yB" role="1PaTwD">
-              <property role="3oM_SC" value="server" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yC" role="1PaTwD">
-              <property role="3oM_SC" value="on" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yD" role="1PaTwD">
-              <property role="3oM_SC" value="reload;" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yE" role="1PaTwD">
-              <property role="3oM_SC" value="a" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yF" role="1PaTwD">
-              <property role="3oM_SC" value="second" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yG" role="1PaTwD">
-              <property role="3oM_SC" value="restart" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yH" role="1PaTwD">
-              <property role="3oM_SC" value="would" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yI" role="1PaTwD">
-              <property role="3oM_SC" value="race" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yJ" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yK" role="1PaTwD">
-              <property role="3oM_SC" value="new" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yL" role="1PaTwD">
-              <property role="3oM_SC" value="classes" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yM" role="1PaTwD">
-              <property role="3oM_SC" value="for" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yN" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUV81yO" role="1PaTwD">
-              <property role="3oM_SC" value="port" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUV81yP" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUV81yR" role="3clFbG">
-            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <node concept="2YIFZM" id="1UKsNUV81yS" role="37wK5m">
-              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <node concept="2ShNRf" id="1UKsNUV81yT" role="37wK5m">
-                <node concept="2i4dXS" id="1UKsNUV81yV" role="2ShVmc">
-                  <node concept="3uibUv" id="1UKsNUV81yW" role="HW$YZ">
-                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUV81yX" role="HW$Y0">
-                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
-                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
-                    <node concept="37shsh" id="1UKsNUV81yY" role="37wK5m">
-                      <node concept="1dCxOk" id="1UKsNUV81z0" role="37shsm">
-                        <property role="1XweGW" value="efa15875-34f2-441b-8b63-48ada5190388" />
-                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU1wLG" role="1SL9yI">
-      <property role="TrG5h" value="theServerModuleWinsWhenReloadedWithAContributor" />
-      <node concept="3cqZAl" id="1UKsNUU1wLJ" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUV81z9" role="3clF47">
-        <node concept="3clFbF" id="1UKsNUV81za" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUV81zc" role="3clFbG">
-            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <node concept="2YIFZM" id="1UKsNUV81zd" role="37wK5m">
-              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <node concept="2ShNRf" id="1UKsNUV81ze" role="37wK5m">
-                <node concept="2i4dXS" id="1UKsNUV81zg" role="2ShVmc">
-                  <node concept="3uibUv" id="1UKsNUV81zh" role="HW$YZ">
-                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUV81zi" role="HW$Y0">
-                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
-                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
-                    <node concept="37shsh" id="1UKsNUV81zj" role="37wK5m">
-                      <node concept="1dCxOk" id="1UKsNUV81zl" role="37shsm">
-                        <property role="1XweGW" value="d9c9f15b-8e97-4ffa-a275-2ad9c9093942" />
-                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.ports" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUV81zm" role="HW$Y0">
-                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
-                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
-                    <node concept="37shsh" id="1UKsNUV81zn" role="37wK5m">
-                      <node concept="1dCxOk" id="1UKsNUV81zp" role="37shsm">
-                        <property role="1XweGW" value="efa15875-34f2-441b-8b63-48ada5190388" />
-                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU1wLL" role="1SL9yI">
-      <property role="TrG5h" value="aModuleWithoutTheServerDependencyDoesNotContribute" />
-      <node concept="3cqZAl" id="1UKsNUU1wLO" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUV81z_" role="3clF47">
-        <node concept="3clFbF" id="1UKsNUV81zA" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUV81zC" role="3clFbG">
-            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <node concept="2YIFZM" id="1UKsNUV81zD" role="37wK5m">
-              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <node concept="2ShNRf" id="1UKsNUV81zE" role="37wK5m">
-                <node concept="2i4dXS" id="1UKsNUV81zG" role="2ShVmc">
-                  <node concept="3uibUv" id="1UKsNUV81zH" role="HW$YZ">
-                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUV81zI" role="HW$Y0">
-                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
-                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
-                    <node concept="37shsh" id="1UKsNUV81zJ" role="37wK5m">
-                      <node concept="1dCxOk" id="1UKsNUV81zL" role="37shsm">
-                        <property role="1XweGW" value="a5d1e804-46c6-46fa-a5db-44443a7573d2" />
-                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.tests.helper" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU1wLQ" role="1SL9yI">
-      <property role="TrG5h" value="anEmptyReloadDoesNotRestart" />
-      <node concept="3cqZAl" id="1UKsNUU1wLT" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUV81zU" role="3clF47">
-        <node concept="3clFbF" id="1UKsNUV81zV" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUV81zX" role="3clFbG">
-            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <node concept="2YIFZM" id="1UKsNUV81zY" role="37wK5m">
-              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <node concept="2ShNRf" id="1UKsNUV81zZ" role="37wK5m">
-                <node concept="2i4dXS" id="1UKsNUV81$1" role="2ShVmc">
-                  <node concept="3uibUv" id="1UKsNUV81$2" role="HW$YZ">
-                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="1lH9Xt" id="1UKsNUU08bZ">
-    <property role="3DII0k" value="2hh8MJdVwqT/none" />
-    <property role="TrG5h" value="SerializedTransportProvider" />
-    <property role="3GE5qa" value="server" />
-    <node concept="1LZb2c" id="1UKsNUU08c0" role="1SL9yI">
-      <property role="TrG5h" value="retriesEnqueueFailuresUntilTheSendSucceeds" />
-      <node concept="3cqZAl" id="1UKsNUU08c3" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08c4" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU08cJ" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU08cI" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU08cK" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0cEz" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0cEA" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU08cN" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU08cM" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU08cO" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0cEB" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0cEE" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU08cQ" role="3cqZAp">
-          <node concept="37vLTI" id="1UKsNUU08cR" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0cEG" role="37vLTJ">
-              <node concept="37vLTw" id="1UKsNUU0cEF" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0cEH" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
-              </node>
-            </node>
-            <node concept="3cmrfG" id="1UKsNUU08cT" role="37vLTx">
-              <property role="3cmrfH" value="3" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU08cV" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU08cU" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU08cW" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0cEI" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="2ShNRf" id="1UKsNUU0cF3" role="37wK5m">
-                <node concept="1pGfFk" id="1UKsNUU0cG0" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
-                  <node concept="37vLTw" id="1UKsNUU0cG1" role="37wK5m">
-                    <ref role="3cqZAo" node="1UKsNUU08cI" resolve="inner" />
-                  </node>
-                </node>
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0cEL" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU08cI" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0cEM" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrBDl" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU08d2" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0cYh" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0cGk" role="2Oq$k0">
-              <node concept="37vLTw" id="1UKsNUU0cEV" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU08cU" resolve="session" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0cGl" role="2OqNvi">
-                <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
-                <node concept="2YIFZM" id="1UKsNUU0dak" role="37wK5m">
-                  <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-                  <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
-                </node>
-              </node>
-            </node>
-            <node concept="liA8E" id="1UKsNUU0cYi" role="2OqNvi">
-              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-              <node concept="2YIFZM" id="1UKsNUU0cYj" role="37wK5m">
-                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                <node concept="3cmrfG" id="1UKsNUU0cYk" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrzAO" role="3cqZAp" />
-        <node concept="3SKdUt" id="1UKsNUU08dc" role="3cqZAp">
-          <node concept="1PaTwC" id="1UKsNUU08dd" role="1aUNEU">
-            <node concept="3oM_SD" id="1UKsNUU08df" role="1PaTwD">
-              <property role="3oM_SC" value="three" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dg" role="1PaTwD">
-              <property role="3oM_SC" value="rejected" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dh" role="1PaTwD">
-              <property role="3oM_SC" value="emissions" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08di" role="1PaTwD">
-              <property role="3oM_SC" value="plus" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dj" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dk" role="1PaTwD">
-              <property role="3oM_SC" value="one" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dl" role="1PaTwD">
-              <property role="3oM_SC" value="that" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dm" role="1PaTwD">
-              <property role="3oM_SC" value="gets" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dn" role="1PaTwD">
-              <property role="3oM_SC" value="through;" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08do" role="1PaTwD">
-              <property role="3oM_SC" value="each" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dp" role="1PaTwD">
-              <property role="3oM_SC" value="retry" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dq" role="1PaTwD">
-              <property role="3oM_SC" value="must" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dr" role="1PaTwD">
-              <property role="3oM_SC" value="call" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08ds" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08dt" role="1PaTwD">
-              <property role="3oM_SC" value="transport" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU08du" role="1PaTwD">
-              <property role="3oM_SC" value="again" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU08d8" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0cF0" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0cF1" role="37wK5m">
-              <property role="3cmrfH" value="4" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0cGo" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0cGn" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU08cM" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0cGp" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08c5" role="1SL9yI">
-      <property role="TrG5h" value="doesNotRetryOtherFailures" />
-      <node concept="3cqZAl" id="1UKsNUU08c8" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08c9" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0fdC" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0fdB" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0fdD" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0fep" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0fes" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0fdG" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0fdF" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0fdH" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0fet" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0few" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0fdJ" role="3cqZAp">
-          <node concept="37vLTI" id="1UKsNUU0fdK" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0fey" role="37vLTJ">
-              <node concept="37vLTw" id="1UKsNUU0fex" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0fez" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
-              </node>
-            </node>
-            <node concept="3cmrfG" id="1UKsNUU0fdM" role="37vLTx">
-              <property role="3cmrfH" value="5" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0fdN" role="3cqZAp">
-          <node concept="37vLTI" id="1UKsNUU0fdO" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0fe_" role="37vLTJ">
-              <node concept="37vLTw" id="1UKsNUU0fe$" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0feA" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhL" resolve="failureMessage" />
-              </node>
-            </node>
-            <node concept="Xl_RD" id="1UKsNUU0fdQ" role="37vLTx">
-              <property role="Xl_RC" value="boom" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0fdS" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0fdR" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0fdT" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0feB" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="2ShNRf" id="1UKsNUU0ff1" role="37wK5m">
-                <node concept="1pGfFk" id="1UKsNUU0ffY" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
-                  <node concept="37vLTw" id="1UKsNUU0ffZ" role="37wK5m">
-                    <ref role="3cqZAo" node="1UKsNUU0fdB" resolve="inner" />
-                  </node>
-                </node>
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0feE" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0fdB" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0feF" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrAZF" role="3cqZAp" />
-        <node concept="3J1_TO" id="1UKsNUU0fej" role="3cqZAp">
-          <node concept="3uVAMA" id="1UKsNUU0fek" role="1zxBo5">
-            <node concept="3clFbS" id="1UKsNUU0fee" role="1zc67A">
-              <node concept="3clFbF" id="1UKsNUU0fef" role="3cqZAp">
-                <node concept="2YIFZM" id="1UKsNUU0feG" role="3clFbG">
-                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                  <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
-                  <node concept="Xl_RD" id="1UKsNUU0feH" role="37wK5m">
-                    <property role="Xl_RC" value="boom" />
-                  </node>
-                  <node concept="2OqwBi" id="1UKsNUU0fgA" role="37wK5m">
-                    <node concept="37vLTw" id="1UKsNUU0fg0" role="2Oq$k0">
-                      <ref role="3cqZAo" node="1UKsNUU0fea" resolve="e" />
-                    </node>
-                    <node concept="liA8E" id="1UKsNUU0fgB" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="XOnhg" id="1UKsNUU0fea" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1UKsNUU0fec" role="1tU5fm">
-                <node concept="3uibUv" id="1UKsNUU0feb" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~IllegalStateException" resolve="IllegalStateException" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="1UKsNUU0fe0" role="1zxBo7">
-            <node concept="3clFbF" id="1UKsNUU0fe1" role="3cqZAp">
-              <node concept="2OqwBi" id="1UKsNUU0fyv" role="3clFbG">
-                <node concept="2OqwBi" id="1UKsNUU0fgk" role="2Oq$k0">
-                  <node concept="37vLTw" id="1UKsNUU0feR" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1UKsNUU0fdR" resolve="session" />
-                  </node>
-                  <node concept="liA8E" id="1UKsNUU0fgl" role="2OqNvi">
-                    <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
-                    <node concept="2YIFZM" id="1UKsNUU0fy$" role="37wK5m">
-                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-                      <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="1UKsNUU0fyw" role="2OqNvi">
-                  <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-                  <node concept="2YIFZM" id="1UKsNUU0fyx" role="37wK5m">
-                    <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                    <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                    <node concept="3cmrfG" id="1UKsNUU0fyy" role="37wK5m">
-                      <property role="3cmrfH" value="10" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbH" id="1UKsNUVr$zO" role="3cqZAp" />
-            <node concept="3clFbF" id="1UKsNUU0fe7" role="3cqZAp">
-              <node concept="2YIFZM" id="1UKsNUU0feW" role="3clFbG">
-                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
-                <node concept="Xl_RD" id="1UKsNUU0feX" role="37wK5m">
-                  <property role="Xl_RC" value="a failure other than a rejected emission must reach the caller" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0fel" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0feY" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0feZ" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0fgo" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0fgn" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0fdF" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0fgp" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08ca" role="1SL9yI">
-      <property role="TrG5h" value="givesUpAfterThirtyRetries" />
-      <node concept="3cqZAl" id="1UKsNUU08cd" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08ce" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0iWC" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0iWB" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0iWD" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0iXx" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0iX$" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0iWG" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0iWF" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0iWH" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0iX_" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0iXC" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0iWJ" role="3cqZAp">
-          <node concept="37vLTI" id="1UKsNUU0iWK" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0iXE" role="37vLTJ">
-              <node concept="37vLTw" id="1UKsNUU0iXD" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0iXF" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhH" resolve="failuresLeft" />
-              </node>
-            </node>
-            <node concept="3cmrfG" id="1UKsNUU0iWM" role="37vLTx">
-              <property role="3cmrfH" value="1000" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0iWO" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0iWN" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0iWP" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0iXG" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="2ShNRf" id="1UKsNUU0iY9" role="37wK5m">
-                <node concept="1pGfFk" id="1UKsNUU0iZ6" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
-                  <node concept="37vLTw" id="1UKsNUU0iZ7" role="37wK5m">
-                    <ref role="3cqZAo" node="1UKsNUU0iWB" resolve="inner" />
-                  </node>
-                </node>
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0iXJ" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0iWB" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0iXK" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrA3v" role="3cqZAp" />
-        <node concept="3J1_TO" id="1UKsNUU0iXi" role="3cqZAp">
-          <node concept="3uVAMA" id="1UKsNUU0iXj" role="1zxBo5">
-            <node concept="3clFbS" id="1UKsNUU0iXa" role="1zc67A">
-              <node concept="3clFbF" id="1UKsNUU0iXb" role="3cqZAp">
-                <node concept="2YIFZM" id="1UKsNUU0iXL" role="3clFbG">
-                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                  <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
-                  <node concept="3cpWs3" id="1UKsNUU0iXM" role="37wK5m">
-                    <node concept="Xl_RD" id="1UKsNUU0iXN" role="3uHU7B">
-                      <property role="Xl_RC" value="expected exhausted retries, got " />
-                    </node>
-                    <node concept="37vLTw" id="1UKsNUU0iXO" role="3uHU7w">
-                      <ref role="3cqZAo" node="1UKsNUU0iX6" resolve="e" />
-                    </node>
-                  </node>
-                  <node concept="2YIFZM" id="1UKsNUU0iZ8" role="37wK5m">
-                    <ref role="1Pybhc" to="stbf:~Exceptions" resolve="Exceptions" />
-                    <ref role="37wK5l" to="stbf:~Exceptions.isRetryExhausted(java.lang.Throwable)" resolve="isRetryExhausted" />
-                    <node concept="37vLTw" id="1UKsNUU0iZ9" role="37wK5m">
-                      <ref role="3cqZAo" node="1UKsNUU0iX6" resolve="e" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="XOnhg" id="1UKsNUU0iX6" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1UKsNUU0iX8" role="1tU5fm">
-                <node concept="3uibUv" id="1UKsNUU0iX7" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~RuntimeException" resolve="RuntimeException" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="1UKsNUU0iWW" role="1zxBo7">
-            <node concept="3clFbF" id="1UKsNUU0iWX" role="3cqZAp">
-              <node concept="2OqwBi" id="1UKsNUU0jhp" role="3clFbG">
-                <node concept="2OqwBi" id="1UKsNUU0iZs" role="2Oq$k0">
-                  <node concept="37vLTw" id="1UKsNUU0iXZ" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1UKsNUU0iWN" resolve="session" />
-                  </node>
-                  <node concept="liA8E" id="1UKsNUU0iZt" role="2OqNvi">
-                    <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
-                    <node concept="2YIFZM" id="1UKsNUU0jhu" role="37wK5m">
-                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-                      <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="liA8E" id="1UKsNUU0jhq" role="2OqNvi">
-                  <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-                  <node concept="2YIFZM" id="1UKsNUU0jhr" role="37wK5m">
-                    <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                    <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                    <node concept="3cmrfG" id="1UKsNUU0jhs" role="37wK5m">
-                      <property role="3cmrfH" value="30" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbH" id="1UKsNUVrBYd" role="3cqZAp" />
-            <node concept="3clFbF" id="1UKsNUU0iX3" role="3cqZAp">
-              <node concept="2YIFZM" id="1UKsNUU0iY4" role="3clFbG">
-                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
-                <node concept="Xl_RD" id="1UKsNUU0iY5" role="37wK5m">
-                  <property role="Xl_RC" value="a send that keeps being rejected must fail eventually" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="1UKsNUU0iXo" role="3cqZAp">
-          <node concept="1PaTwC" id="1UKsNUU0iXp" role="1aUNEU">
-            <node concept="3oM_SD" id="1UKsNUU0iXr" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0iXs" role="1PaTwD">
-              <property role="3oM_SC" value="first" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0iXt" role="1PaTwD">
-              <property role="3oM_SC" value="attempt" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0iXu" role="1PaTwD">
-              <property role="3oM_SC" value="plus" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0iXv" role="1PaTwD">
-              <property role="3oM_SC" value="30" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0iXw" role="1PaTwD">
-              <property role="3oM_SC" value="retries" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0iXk" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0iY6" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0iY7" role="37wK5m">
-              <property role="3cmrfH" value="31" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0iZw" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0iZv" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0iWF" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0iZx" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhD" resolve="sendCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08cf" role="1SL9yI">
-      <property role="TrG5h" value="reportsTheFirstCloseOnce" />
-      <node concept="3cqZAl" id="1UKsNUU08ci" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08cj" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0nE0" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0nDZ" role="3cpWs9">
-            <property role="3TUv4t" value="true" />
-            <property role="TrG5h" value="closed" />
-            <node concept="10Q1$e" id="1UKsNUU0nE2" role="1tU5fm">
-              <node concept="10Oyi0" id="1UKsNUU0nE1" role="10Q1$1" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0nE7" role="33vP2m">
-              <node concept="3$_iS1" id="1UKsNUU0nE5" role="2ShVmc">
-                <node concept="3$GHV9" id="1UKsNUU0nE6" role="3$GQph">
-                  <node concept="3cmrfG" id="1UKsNUU0nE4" role="3$I4v7">
-                    <property role="3cmrfH" value="1" />
-                  </node>
-                </node>
-                <node concept="10Oyi0" id="1UKsNUU0nE3" role="3$_nBY" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0nE9" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0nE8" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0nEa" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0nFh" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0nFk" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0nEd" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0nEc" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0nEe" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0nFl" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0nFo" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0nEh" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0nEg" role="3cpWs9">
-            <property role="TrG5h" value="provider" />
-            <node concept="3uibUv" id="1UKsNUU0nEi" role="1tU5fm">
-              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0nFp" role="33vP2m">
-              <node concept="1pGfFk" id="1UKsNUU0nHe" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
-                <node concept="37vLTw" id="1UKsNUU0nHf" role="37wK5m">
-                  <ref role="3cqZAo" node="1UKsNUU0nE8" resolve="inner" />
-                </node>
-                <node concept="2ShNRf" id="1UKsNUU0nHg" role="37wK5m">
-                  <node concept="YeOm9" id="1UKsNUU0nHh" role="2ShVmc">
-                    <node concept="1Y3b0j" id="1UKsNUU0nHi" role="YeSDq">
-                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
-                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
-                      <node concept="3clFb_" id="1UKsNUU0nHj" role="jymVt">
-                        <property role="TrG5h" value="run" />
-                        <node concept="3clFbS" id="1UKsNUU0nHk" role="3clF47">
-                          <node concept="3clFbF" id="1UKsNUU0nHl" role="3cqZAp">
-                            <node concept="3uNrnE" id="1UKsNUU0nHm" role="3clFbG">
-                              <node concept="AH0OO" id="1UKsNUU0nHn" role="2$L3a6">
-                                <node concept="37vLTw" id="1UKsNUU0nHo" role="AHHXb">
-                                  <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
-                                </node>
-                                <node concept="3cmrfG" id="1UKsNUU0nHp" role="AHEQo">
-                                  <property role="3cmrfH" value="0" />
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3Tm1VV" id="1UKsNUU0nHq" role="1B3o_S" />
-                        <node concept="3cqZAl" id="1UKsNUU0nHr" role="3clF45" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0nEy" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0nEx" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0nEz" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0nHs" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0nHt" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0nEg" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0nHu" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0nE8" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0nHv" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrCNO" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0nEC" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0nHw" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0nHx" role="37wK5m">
-              <property role="3cmrfH" value="0" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0nHy" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0nHz" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0nH$" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrDe9" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0nEI" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0nIa" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0nH_" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0nIb" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0nEK" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0nIm" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0nHB" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0nIn" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0nEM" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0o0G" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0nIE" role="2Oq$k0">
-              <node concept="37vLTw" id="1UKsNUU0nHL" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0nEx" resolve="session" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0nIF" role="2OqNvi">
-                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1UKsNUU0o0H" role="2OqNvi">
-              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-              <node concept="2YIFZM" id="1UKsNUU0o0I" role="37wK5m">
-                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                <node concept="3cmrfG" id="1UKsNUU0o0J" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrDBa" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0nER" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0nHP" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0nHQ" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0nHR" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0nHS" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0nDZ" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0nHT" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="1UKsNUU0nF5" role="3cqZAp">
-          <node concept="1PaTwC" id="1UKsNUU0nF6" role="1aUNEU">
-            <node concept="3oM_SD" id="1UKsNUU0nF8" role="1PaTwD">
-              <property role="3oM_SC" value="every" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nF9" role="1PaTwD">
-              <property role="3oM_SC" value="close" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nFa" role="1PaTwD">
-              <property role="3oM_SC" value="still" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nFb" role="1PaTwD">
-              <property role="3oM_SC" value="reaches" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nFc" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nFd" role="1PaTwD">
-              <property role="3oM_SC" value="SDK" />
-            </node>
-            <node concept="3oM_SD" id="1UKsNUU0nFe" role="1PaTwD">
-              <property role="3oM_SC" value="transport" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0nEX" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0nHU" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0nHV" role="37wK5m">
-              <property role="3cmrfH" value="2" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0nIH" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0nIG" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0nII" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0nF1" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0nHX" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0nHY" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0nIK" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0nIJ" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0nEc" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0nIL" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08ck" role="1SL9yI">
-      <property role="TrG5h" value="reportsTheCloseEvenWhenTheTransportFailsToClose" />
-      <node concept="3cqZAl" id="1UKsNUU08cn" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08co" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0t$O" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0t$N" role="3cpWs9">
-            <property role="3TUv4t" value="true" />
-            <property role="TrG5h" value="closed" />
-            <node concept="10Q1$e" id="1UKsNUU0t$Q" role="1tU5fm">
-              <node concept="10Oyi0" id="1UKsNUU0t$P" role="10Q1$1" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0t$V" role="33vP2m">
-              <node concept="3$_iS1" id="1UKsNUU0t$T" role="2ShVmc">
-                <node concept="3$GHV9" id="1UKsNUU0t$U" role="3$GQph">
-                  <node concept="3cmrfG" id="1UKsNUU0t$S" role="3$I4v7">
-                    <property role="3cmrfH" value="1" />
-                  </node>
-                </node>
-                <node concept="10Oyi0" id="1UKsNUU0t$R" role="3$_nBY" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0t$X" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0t$W" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0t$Y" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0t_U" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0t_X" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0t_1" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0t_0" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0t_2" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0t_Y" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0tA1" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0t_4" role="3cqZAp">
-          <node concept="37vLTI" id="1UKsNUU0t_5" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0tA3" role="37vLTJ">
-              <node concept="37vLTw" id="1UKsNUU0tA2" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0t_0" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0tA4" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhY" resolve="throwOnClose" />
-              </node>
-            </node>
-            <node concept="3clFbT" id="1UKsNUU0t_7" role="37vLTx">
-              <property role="3clFbU" value="true" />
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0t_9" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0t_8" role="3cpWs9">
-            <property role="TrG5h" value="provider" />
-            <node concept="3uibUv" id="1UKsNUU0t_a" role="1tU5fm">
-              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0tA5" role="33vP2m">
-              <node concept="1pGfFk" id="1UKsNUU0tBU" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
-                <node concept="37vLTw" id="1UKsNUU0tBV" role="37wK5m">
-                  <ref role="3cqZAo" node="1UKsNUU0t$W" resolve="inner" />
-                </node>
-                <node concept="2ShNRf" id="1UKsNUU0tBW" role="37wK5m">
-                  <node concept="YeOm9" id="1UKsNUU0tBX" role="2ShVmc">
-                    <node concept="1Y3b0j" id="1UKsNUU0tBY" role="YeSDq">
-                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
-                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
-                      <node concept="3clFb_" id="1UKsNUU0tBZ" role="jymVt">
-                        <property role="TrG5h" value="run" />
-                        <node concept="3clFbS" id="1UKsNUU0tC0" role="3clF47">
-                          <node concept="3clFbF" id="1UKsNUU0tC1" role="3cqZAp">
-                            <node concept="3uNrnE" id="1UKsNUU0tC2" role="3clFbG">
-                              <node concept="AH0OO" id="1UKsNUU0tC3" role="2$L3a6">
-                                <node concept="37vLTw" id="1UKsNUU0tC4" role="AHHXb">
-                                  <ref role="3cqZAo" node="1UKsNUU0t$N" resolve="closed" />
-                                </node>
-                                <node concept="3cmrfG" id="1UKsNUU0tC5" role="AHEQo">
-                                  <property role="3cmrfH" value="0" />
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3Tm1VV" id="1UKsNUU0tC6" role="1B3o_S" />
-                        <node concept="3cqZAl" id="1UKsNUU0tC7" role="3clF45" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0t_q" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0t_p" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0t_r" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0tC8" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0tC9" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0t_8" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0tCa" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0t$W" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0tCb" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0t_0" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrE39" role="3cqZAp" />
-        <node concept="3J1_TO" id="1UKsNUU0t_K" role="3cqZAp">
-          <node concept="3uVAMA" id="1UKsNUU0t_L" role="1zxBo5">
-            <node concept="3clFbS" id="1UKsNUU0t_F" role="1zc67A">
-              <node concept="3clFbF" id="1UKsNUU0t_G" role="3cqZAp">
-                <node concept="2YIFZM" id="1UKsNUU0tCc" role="3clFbG">
-                  <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                  <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
-                  <node concept="Xl_RD" id="1UKsNUU0tCd" role="37wK5m">
-                    <property role="Xl_RC" value="close failed" />
-                  </node>
-                  <node concept="2OqwBi" id="1UKsNUU0tCM" role="37wK5m">
-                    <node concept="37vLTw" id="1UKsNUU0tCo" role="2Oq$k0">
-                      <ref role="3cqZAo" node="1UKsNUU0t_B" resolve="e" />
-                    </node>
-                    <node concept="liA8E" id="1UKsNUU0tCN" role="2OqNvi">
-                      <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-            <node concept="XOnhg" id="1UKsNUU0t_B" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1UKsNUU0t_D" role="1tU5fm">
-                <node concept="3uibUv" id="1UKsNUU0t_C" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~IllegalStateException" resolve="IllegalStateException" />
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="3clFbS" id="1UKsNUU0t_x" role="1zxBo7">
-            <node concept="3clFbF" id="1UKsNUU0t_y" role="3cqZAp">
-              <node concept="2OqwBi" id="1UKsNUU0tC$" role="3clFbG">
-                <node concept="37vLTw" id="1UKsNUU0tCf" role="2Oq$k0">
-                  <ref role="3cqZAo" node="1UKsNUU0t_p" resolve="session" />
-                </node>
-                <node concept="liA8E" id="1UKsNUU0tC_" role="2OqNvi">
-                  <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-                </node>
-              </node>
-            </node>
-            <node concept="3clFbH" id="1UKsNUVrEQi" role="3cqZAp" />
-            <node concept="3clFbF" id="1UKsNUU0t_$" role="3cqZAp">
-              <node concept="2YIFZM" id="1UKsNUU0tCh" role="3clFbG">
-                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                <ref role="37wK5l" to="rjhg:~Assert.fail(java.lang.String)" resolve="fail" />
-                <node concept="Xl_RD" id="1UKsNUU0tCi" role="37wK5m">
-                  <property role="Xl_RC" value="the transport's close failure must reach the caller" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0t_M" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0tCj" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0tCk" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0tCl" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0tCm" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0t$N" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0tCn" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08cp" role="1SL9yI">
-      <property role="TrG5h" value="reportsAGracefulClose" />
-      <node concept="3cqZAl" id="1UKsNUU08cs" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08ct" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0zo9" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0zo8" role="3cpWs9">
-            <property role="3TUv4t" value="true" />
-            <property role="TrG5h" value="closed" />
-            <node concept="10Q1$e" id="1UKsNUU0zob" role="1tU5fm">
-              <node concept="10Oyi0" id="1UKsNUU0zoa" role="10Q1$1" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0zog" role="33vP2m">
-              <node concept="3$_iS1" id="1UKsNUU0zoe" role="2ShVmc">
-                <node concept="3$GHV9" id="1UKsNUU0zof" role="3$GQph">
-                  <node concept="3cmrfG" id="1UKsNUU0zod" role="3$I4v7">
-                    <property role="3cmrfH" value="1" />
-                  </node>
-                </node>
-                <node concept="10Oyi0" id="1UKsNUU0zoc" role="3$_nBY" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0zoi" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0zoh" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0zoj" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0zp6" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0zp9" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0zom" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0zol" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0zon" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0zpa" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0zpd" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0zoq" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0zop" role="3cpWs9">
-            <property role="TrG5h" value="provider" />
-            <node concept="3uibUv" id="1UKsNUU0zor" role="1tU5fm">
-              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0zpe" role="33vP2m">
-              <node concept="1pGfFk" id="1UKsNUU0zr3" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
-                <node concept="37vLTw" id="1UKsNUU0zr4" role="37wK5m">
-                  <ref role="3cqZAo" node="1UKsNUU0zoh" resolve="inner" />
-                </node>
-                <node concept="2ShNRf" id="1UKsNUU0zr5" role="37wK5m">
-                  <node concept="YeOm9" id="1UKsNUU0zr6" role="2ShVmc">
-                    <node concept="1Y3b0j" id="1UKsNUU0zr7" role="YeSDq">
-                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
-                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
-                      <node concept="3clFb_" id="1UKsNUU0zr8" role="jymVt">
-                        <property role="TrG5h" value="run" />
-                        <node concept="3clFbS" id="1UKsNUU0zr9" role="3clF47">
-                          <node concept="3clFbF" id="1UKsNUU0zra" role="3cqZAp">
-                            <node concept="3uNrnE" id="1UKsNUU0zrb" role="3clFbG">
-                              <node concept="AH0OO" id="1UKsNUU0zrc" role="2$L3a6">
-                                <node concept="37vLTw" id="1UKsNUU0zrd" role="AHHXb">
-                                  <ref role="3cqZAo" node="1UKsNUU0zo8" resolve="closed" />
-                                </node>
-                                <node concept="3cmrfG" id="1UKsNUU0zre" role="AHEQo">
-                                  <property role="3cmrfH" value="0" />
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3Tm1VV" id="1UKsNUU0zrf" role="1B3o_S" />
-                        <node concept="3cqZAl" id="1UKsNUU0zrg" role="3clF45" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0zoF" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0zoE" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0zoG" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0zrh" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0zri" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0zop" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0zrj" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0zoh" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0zrk" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0zoL" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0zI0" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0zrY" role="2Oq$k0">
-              <node concept="37vLTw" id="1UKsNUU0zrt" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0zoE" resolve="session" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0zrZ" role="2OqNvi">
-                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1UKsNUU0zI1" role="2OqNvi">
-              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-              <node concept="2YIFZM" id="1UKsNUU0zI2" role="37wK5m">
-                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                <node concept="3cmrfG" id="1UKsNUU0zI3" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrEW8" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0zoQ" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0zrx" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0zry" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0zrz" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0zr$" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0zo8" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0zr_" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0zoW" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0zrA" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0zrB" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0zs1" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0zs0" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0zs2" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0zp0" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0zrD" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0zrE" role="37wK5m">
-              <property role="3cmrfH" value="0" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0zs4" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0zs3" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0zol" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0zs5" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08cu" role="1SL9yI">
-      <property role="TrG5h" value="worksWithoutACloseCallback" />
-      <node concept="3cqZAl" id="1UKsNUU08cx" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08cy" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0Eiy" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0Eix" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0Eiz" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0Ej0" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0Ej3" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0EiA" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0Ei_" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0EiB" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0Ej4" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0Ej7" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0EiE" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0EiD" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0EiF" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0Ej8" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="2ShNRf" id="1UKsNUU0Ejx" role="37wK5m">
-                <node concept="1pGfFk" id="1UKsNUU0Eku" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
-                  <node concept="37vLTw" id="1UKsNUU0Ekv" role="37wK5m">
-                    <ref role="3cqZAo" node="1UKsNUU0Eix" resolve="inner" />
-                  </node>
-                </node>
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0Ejb" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0Eix" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0Ejc" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0EiL" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0EkE" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0Ejd" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0EiD" resolve="session" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0EkF" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0EiN" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0EAP" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0EkY" role="2Oq$k0">
-              <node concept="37vLTw" id="1UKsNUU0Ejn" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0EiD" resolve="session" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0EkZ" role="2OqNvi">
-                <ref role="37wK5l" to="ohr7:~McpTransport.closeGracefully()" resolve="closeGracefully" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1UKsNUU0EAQ" role="2OqNvi">
-              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-              <node concept="2YIFZM" id="1UKsNUU0EAR" role="37wK5m">
-                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                <node concept="3cmrfG" id="1UKsNUU0EAS" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrFrb" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0EiS" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0Ejr" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0Ejs" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0El1" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0El0" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0El2" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0EiW" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0Eju" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0Ejv" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0El4" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0El3" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0Ei_" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0El5" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhU" resolve="closeGracefullyCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08cz" role="1SL9yI">
-      <property role="TrG5h" value="reportsEachSessionSeparately" />
-      <node concept="3cqZAl" id="1UKsNUU08cA" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08cB" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0LOg" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0LOf" role="3cpWs9">
-            <property role="3TUv4t" value="true" />
-            <property role="TrG5h" value="closed" />
-            <node concept="10Q1$e" id="1UKsNUU0LOi" role="1tU5fm">
-              <node concept="10Oyi0" id="1UKsNUU0LOh" role="10Q1$1" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0LOn" role="33vP2m">
-              <node concept="3$_iS1" id="1UKsNUU0LOl" role="2ShVmc">
-                <node concept="3$GHV9" id="1UKsNUU0LOm" role="3$GQph">
-                  <node concept="3cmrfG" id="1UKsNUU0LOk" role="3$I4v7">
-                    <property role="3cmrfH" value="1" />
-                  </node>
-                </node>
-                <node concept="10Oyi0" id="1UKsNUU0LOj" role="3$_nBY" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0LOp" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0LOo" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0LOq" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0LPl" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0LPo" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0LOt" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0LOs" role="3cpWs9">
-            <property role="TrG5h" value="provider" />
-            <node concept="3uibUv" id="1UKsNUU0LOu" role="1tU5fm">
-              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0LPp" role="33vP2m">
-              <node concept="1pGfFk" id="1UKsNUU0LRe" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeEHv" resolve="SerializedTransportProvider" />
-                <node concept="37vLTw" id="1UKsNUU0LRf" role="37wK5m">
-                  <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
-                </node>
-                <node concept="2ShNRf" id="1UKsNUU0LRg" role="37wK5m">
-                  <node concept="YeOm9" id="1UKsNUU0LRh" role="2ShVmc">
-                    <node concept="1Y3b0j" id="1UKsNUU0LRi" role="YeSDq">
-                      <ref role="1Y3XeK" to="wyt6:~Runnable" resolve="Runnable" />
-                      <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
-                      <node concept="3clFb_" id="1UKsNUU0LRj" role="jymVt">
-                        <property role="TrG5h" value="run" />
-                        <node concept="3clFbS" id="1UKsNUU0LRk" role="3clF47">
-                          <node concept="3clFbF" id="1UKsNUU0LRl" role="3cqZAp">
-                            <node concept="3uNrnE" id="1UKsNUU0LRm" role="3clFbG">
-                              <node concept="AH0OO" id="1UKsNUU0LRn" role="2$L3a6">
-                                <node concept="37vLTw" id="1UKsNUU0LRo" role="AHHXb">
-                                  <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
-                                </node>
-                                <node concept="3cmrfG" id="1UKsNUU0LRp" role="AHEQo">
-                                  <property role="3cmrfH" value="0" />
-                                </node>
-                              </node>
-                            </node>
-                          </node>
-                        </node>
-                        <node concept="3Tm1VV" id="1UKsNUU0LRq" role="1B3o_S" />
-                        <node concept="3cqZAl" id="1UKsNUU0LRr" role="3clF45" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0LOI" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0LOH" role="3cpWs9">
-            <property role="TrG5h" value="first" />
-            <node concept="3uibUv" id="1UKsNUU0LOJ" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0LRs" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0LRt" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0LRu" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
-              </node>
-              <node concept="2ShNRf" id="1UKsNUU0LRT" role="37wK5m">
-                <node concept="HV5vD" id="1UKsNUU0LRW" role="2ShVmc">
-                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0LOP" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0LOO" role="3cpWs9">
-            <property role="TrG5h" value="second" />
-            <node concept="3uibUv" id="1UKsNUU0LOQ" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0LRw" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0LRx" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0LRy" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0LOo" resolve="inner" />
-              </node>
-              <node concept="2ShNRf" id="1UKsNUU0LRX" role="37wK5m">
-                <node concept="HV5vD" id="1UKsNUU0LS0" role="2ShVmc">
-                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrFKW" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0LOV" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0LSb" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0LR$" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0LOH" resolve="first" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0LSc" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0LOX" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0LRA" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0LRB" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0LRC" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0LRD" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0LRE" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrGl4" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0LP3" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0LSn" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0LRF" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0LOO" resolve="second" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0LSo" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0LP5" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0LRH" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0LRI" role="37wK5m">
-              <property role="3cmrfH" value="2" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0LRJ" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0LRK" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0LRL" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrGsQ" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0LPb" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0LSz" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0LRM" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0LOH" resolve="first" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0LS$" role="2OqNvi">
-              <ref role="37wK5l" to="ohr7:~McpTransport.close()" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0LPd" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0LRO" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0LRP" role="37wK5m">
-              <property role="3cmrfH" value="2" />
-            </node>
-            <node concept="AH0OO" id="1UKsNUU0LRQ" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0LRR" role="AHHXb">
-                <ref role="3cqZAo" node="1UKsNUU0LOf" resolve="closed" />
-              </node>
-              <node concept="3cmrfG" id="1UKsNUU0LRS" role="AHEQo">
-                <property role="3cmrfH" value="0" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="1LZb2c" id="1UKsNUU08cC" role="1SL9yI">
-      <property role="TrG5h" value="passesProviderCallsThrough" />
-      <node concept="3cqZAl" id="1UKsNUU08cF" role="3clF45" />
-      <node concept="3clFbS" id="1UKsNUU08cG" role="3clF47">
-        <node concept="3cpWs8" id="1UKsNUU0T71" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0T70" role="3cpWs9">
-            <property role="TrG5h" value="inner" />
-            <node concept="3uibUv" id="1UKsNUU0T72" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0T7S" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0T7V" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0T75" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0T74" role="3cpWs9">
-            <property role="TrG5h" value="transport" />
-            <node concept="3uibUv" id="1UKsNUU0T76" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0T7W" role="33vP2m">
-              <node concept="HV5vD" id="1UKsNUU0T7Z" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0T79" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0T78" role="3cpWs9">
-            <property role="TrG5h" value="provider" />
-            <node concept="3uibUv" id="1UKsNUU0T7a" role="1tU5fm">
-              <ref role="3uigEE" to="tq99:26_mWGm_a0g" resolve="SerializedTransportProvider" />
-            </node>
-            <node concept="2ShNRf" id="1UKsNUU0T80" role="33vP2m">
-              <node concept="1pGfFk" id="1UKsNUU0T8X" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
-                <node concept="37vLTw" id="1UKsNUU0T8Y" role="37wK5m">
-                  <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="1UKsNUU0T7e" role="3cqZAp">
-          <node concept="3cpWsn" id="1UKsNUU0T7d" role="3cpWs9">
-            <property role="TrG5h" value="session" />
-            <node concept="3uibUv" id="1UKsNUU0T7f" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
-            </node>
-            <node concept="2YIFZM" id="1UKsNUU0T8Z" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
-              <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
-              <node concept="37vLTw" id="1UKsNUU0T90" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0T91" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
-              </node>
-              <node concept="37vLTw" id="1UKsNUU0T92" role="37wK5m">
-                <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7k" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0TrU" role="3clFbG">
-            <node concept="2OqwBi" id="1UKsNUU0T9U" role="2Oq$k0">
-              <node concept="37vLTw" id="1UKsNUU0T9b" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0T9V" role="2OqNvi">
-                <ref role="37wK5l" to="tq99:26_mWGm_a2m" resolve="notifyClients" />
-                <node concept="Xl_RD" id="1UKsNUU0T9W" role="37wK5m">
-                  <property role="Xl_RC" value="notifications/test" />
-                </node>
-                <node concept="10Nm6u" id="1UKsNUU0T9X" role="37wK5m" />
-              </node>
-            </node>
-            <node concept="liA8E" id="1UKsNUU0TrV" role="2OqNvi">
-              <ref role="37wK5l" to="ebll:~Mono.block(java.time.Duration)" resolve="block" />
-              <node concept="2YIFZM" id="1UKsNUU0TrW" role="37wK5m">
-                <ref role="1Pybhc" to="28m1:~Duration" resolve="Duration" />
-                <ref role="37wK5l" to="28m1:~Duration.ofSeconds(long)" resolve="ofSeconds" />
-                <node concept="3cmrfG" id="1UKsNUU0TrX" role="37wK5m">
-                  <property role="3cmrfH" value="10" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrG_e" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0T7r" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9h" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0T9i" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0T9Z" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0T9Y" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0Ta0" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVgw" resolve="notifyClientsCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7v" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9k" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
-            <node concept="2ShNRf" id="1UKsNUV8soH" role="37wK5m">
-              <node concept="Tc6Ow" id="1UKsNUV8soJ" role="2ShVmc">
-                <node concept="17QB3L" id="1UKsNUV8soK" role="HW$YZ" />
-                <node concept="Xl_RD" id="1UKsNUV8soL" role="HW$Y0">
-                  <property role="Xl_RC" value="test-version" />
-                </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0Ts9" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0Ta3" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0Tsa" role="2OqNvi">
-                <ref role="37wK5l" to="tq99:26_mWGm_a34" resolve="protocolVersions" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7$" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9o" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(java.lang.Object,java.lang.Object)" resolve="assertEquals" />
-            <node concept="2ShNRf" id="1UKsNUV8soM" role="37wK5m">
-              <node concept="Tc6Ow" id="1UKsNUV8soO" role="2ShVmc">
-                <node concept="17QB3L" id="1UKsNUV8soP" role="HW$YZ" />
-                <node concept="Xl_RD" id="1UKsNUV8soQ" role="HW$Y0">
-                  <property role="Xl_RC" value="test-version" />
-                </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0Tsl" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0Ta7" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T7d" resolve="session" />
-              </node>
-              <node concept="liA8E" id="1UKsNUU0Tsm" role="2OqNvi">
-                <ref role="37wK5l" to="ohr7:~McpTransport.protocolVersions()" resolve="protocolVersions" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7D" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9s" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertNotSame(java.lang.String,java.lang.Object,java.lang.Object)" resolve="assertNotSame" />
-            <node concept="Xl_RD" id="1UKsNUU0T9t" role="37wK5m">
-              <property role="Xl_RC" value="the session must get the wrapping transport" />
-            </node>
-            <node concept="37vLTw" id="1UKsNUU0T9u" role="37wK5m">
-              <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
-            </node>
-            <node concept="37vLTw" id="1UKsNUU0T9v" role="37wK5m">
-              <ref role="3cqZAo" node="1UKsNUU0T7d" resolve="session" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="1UKsNUVrHyy" role="3cqZAp" />
-        <node concept="3clFbF" id="1UKsNUU0T7I" role="3cqZAp">
-          <node concept="2OqwBi" id="1UKsNUU0Taj" role="3clFbG">
-            <node concept="37vLTw" id="1UKsNUU0T9w" role="2Oq$k0">
-              <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
-            </node>
-            <node concept="liA8E" id="1UKsNUU0Tak" role="2OqNvi">
-              <ref role="37wK5l" to="tq99:26_mWGm_a2X" resolve="close" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7K" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9y" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0T9z" role="37wK5m">
-              <property role="3cmrfH" value="1" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0Tam" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0Tal" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0Tan" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVg$" resolve="closeCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="1UKsNUU0T7O" role="3cqZAp">
-          <node concept="2YIFZM" id="1UKsNUU0T9_" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-            <ref role="37wK5l" to="rjhg:~Assert.assertEquals(long,long)" resolve="assertEquals" />
-            <node concept="3cmrfG" id="1UKsNUU0T9A" role="37wK5m">
-              <property role="3cmrfH" value="0" />
-            </node>
-            <node concept="2OqwBi" id="1UKsNUU0Tap" role="37wK5m">
-              <node concept="37vLTw" id="1UKsNUU0Tao" role="2Oq$k0">
-                <ref role="3cqZAo" node="1UKsNUU0T74" resolve="transport" />
-              </node>
-              <node concept="2OwXpG" id="1UKsNUU0Taq" role="2OqNvi">
-                <ref role="2Oxat5" node="1UKsNUTZVhQ" resolve="closeCalls" />
-              </node>
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
-  </node>
   <node concept="1lH9Xt" id="1UKsNUU3scV">
     <property role="3DII0k" value="2hh8MJdVwqT/none" />
     <property role="TrG5h" value="McpServerContributions" />
@@ -17741,6 +17511,237 @@
               <ref role="3cqZAo" to="pino:1UKsNUU3qh_" resolve="enabled" />
             </node>
             <node concept="3clFbT" id="1UKsNUV93v4" role="37vLTx" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1lH9Xt" id="1UKsNUU1wLx">
+    <property role="3DII0k" value="2hh8MJdVwqU/read" />
+    <property role="TrG5h" value="McpServerReloadFilter" />
+    <property role="3GE5qa" value="server" />
+    <node concept="1LZb2c" id="1UKsNUU1wLy" role="1SL9yI">
+      <property role="TrG5h" value="aModuleThatDependsOnTheServerContributesTools" />
+      <node concept="3cqZAl" id="1UKsNUU1wL_" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUV7Sho" role="3clF47">
+        <node concept="3clFbF" id="1UKsNUV7Shp" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUV7Shr" role="3clFbG">
+            <ref role="37wK5l" to="rjhg:~Assert.assertTrue(boolean)" resolve="assertTrue" />
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <node concept="2YIFZM" id="1UKsNUV7Shs" role="37wK5m">
+              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
+              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+              <node concept="2ShNRf" id="1UKsNUV7Sht" role="37wK5m">
+                <node concept="2i4dXS" id="1UKsNUV7Shv" role="2ShVmc">
+                  <node concept="3uibUv" id="1UKsNUV7Shw" role="HW$YZ">
+                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUV7Shx" role="HW$Y0">
+                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
+                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
+                    <node concept="37shsh" id="1UKsNUV7Shy" role="37wK5m">
+                      <node concept="1dCxOk" id="1UKsNUV7Sh$" role="37shsm">
+                        <property role="1XweGW" value="d9c9f15b-8e97-4ffa-a275-2ad9c9093942" />
+                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.ports" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU1wLB" role="1SL9yI">
+      <property role="TrG5h" value="theServerModuleItselfNeverTriggersARestart" />
+      <node concept="3cqZAl" id="1UKsNUU1wLE" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUV81yr" role="3clF47">
+        <node concept="3SKdUt" id="1UKsNUV81ys" role="3cqZAp">
+          <node concept="1PaTwC" id="1UKsNUV81yw" role="1aUNEU">
+            <node concept="3oM_SD" id="1UKsNUV81yy" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yz" role="1PaTwD">
+              <property role="3oM_SC" value="project" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81y$" role="1PaTwD">
+              <property role="3oM_SC" value="plugin" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81y_" role="1PaTwD">
+              <property role="3oM_SC" value="restarts" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yA" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yB" role="1PaTwD">
+              <property role="3oM_SC" value="server" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yC" role="1PaTwD">
+              <property role="3oM_SC" value="on" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yD" role="1PaTwD">
+              <property role="3oM_SC" value="reload;" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yE" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yF" role="1PaTwD">
+              <property role="3oM_SC" value="second" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yG" role="1PaTwD">
+              <property role="3oM_SC" value="restart" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yH" role="1PaTwD">
+              <property role="3oM_SC" value="would" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yI" role="1PaTwD">
+              <property role="3oM_SC" value="race" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yJ" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yK" role="1PaTwD">
+              <property role="3oM_SC" value="new" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yL" role="1PaTwD">
+              <property role="3oM_SC" value="classes" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yM" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yN" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1UKsNUV81yO" role="1PaTwD">
+              <property role="3oM_SC" value="port" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="1UKsNUV81yP" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUV81yR" role="3clFbG">
+            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <node concept="2YIFZM" id="1UKsNUV81yS" role="37wK5m">
+              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
+              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+              <node concept="2ShNRf" id="1UKsNUV81yT" role="37wK5m">
+                <node concept="2i4dXS" id="1UKsNUV81yV" role="2ShVmc">
+                  <node concept="3uibUv" id="1UKsNUV81yW" role="HW$YZ">
+                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUV81yX" role="HW$Y0">
+                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
+                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
+                    <node concept="37shsh" id="1UKsNUV81yY" role="37wK5m">
+                      <node concept="1dCxOk" id="1UKsNUV81z0" role="37shsm">
+                        <property role="1XweGW" value="efa15875-34f2-441b-8b63-48ada5190388" />
+                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU1wLG" role="1SL9yI">
+      <property role="TrG5h" value="theServerModuleWinsWhenReloadedWithAContributor" />
+      <node concept="3cqZAl" id="1UKsNUU1wLJ" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUV81z9" role="3clF47">
+        <node concept="3clFbF" id="1UKsNUV81za" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUV81zc" role="3clFbG">
+            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <node concept="2YIFZM" id="1UKsNUV81zd" role="37wK5m">
+              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
+              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+              <node concept="2ShNRf" id="1UKsNUV81ze" role="37wK5m">
+                <node concept="2i4dXS" id="1UKsNUV81zg" role="2ShVmc">
+                  <node concept="3uibUv" id="1UKsNUV81zh" role="HW$YZ">
+                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUV81zi" role="HW$Y0">
+                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
+                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
+                    <node concept="37shsh" id="1UKsNUV81zj" role="37wK5m">
+                      <node concept="1dCxOk" id="1UKsNUV81zl" role="37shsm">
+                        <property role="1XweGW" value="d9c9f15b-8e97-4ffa-a275-2ad9c9093942" />
+                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.ports" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUV81zm" role="HW$Y0">
+                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
+                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
+                    <node concept="37shsh" id="1UKsNUV81zn" role="37wK5m">
+                      <node concept="1dCxOk" id="1UKsNUV81zp" role="37shsm">
+                        <property role="1XweGW" value="efa15875-34f2-441b-8b63-48ada5190388" />
+                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU1wLL" role="1SL9yI">
+      <property role="TrG5h" value="aModuleWithoutTheServerDependencyDoesNotContribute" />
+      <node concept="3cqZAl" id="1UKsNUU1wLO" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUV81z_" role="3clF47">
+        <node concept="3clFbF" id="1UKsNUV81zA" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUV81zC" role="3clFbG">
+            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <node concept="2YIFZM" id="1UKsNUV81zD" role="37wK5m">
+              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
+              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+              <node concept="2ShNRf" id="1UKsNUV81zE" role="37wK5m">
+                <node concept="2i4dXS" id="1UKsNUV81zG" role="2ShVmc">
+                  <node concept="3uibUv" id="1UKsNUV81zH" role="HW$YZ">
+                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
+                  </node>
+                  <node concept="2YIFZM" id="1UKsNUV81zI" role="HW$Y0">
+                    <ref role="37wK5l" node="1UKsNUV7$fP" resolve="module" />
+                    <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
+                    <node concept="37shsh" id="1UKsNUV81zJ" role="37wK5m">
+                      <node concept="1dCxOk" id="1UKsNUV81zL" role="37shsm">
+                        <property role="1XweGW" value="a5d1e804-46c6-46fa-a5db-44443a7573d2" />
+                        <property role="1XxBO9" value="io.f1re.ai.mps.mcp.tests.helper" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1LZb2c" id="1UKsNUU1wLQ" role="1SL9yI">
+      <property role="TrG5h" value="anEmptyReloadDoesNotRestart" />
+      <node concept="3cqZAl" id="1UKsNUU1wLT" role="3clF45" />
+      <node concept="3clFbS" id="1UKsNUV81zU" role="3clF47">
+        <node concept="3clFbF" id="1UKsNUV81zV" role="3cqZAp">
+          <node concept="2YIFZM" id="1UKsNUV81zX" role="3clFbG">
+            <ref role="37wK5l" to="rjhg:~Assert.assertFalse(boolean)" resolve="assertFalse" />
+            <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
+            <node concept="2YIFZM" id="1UKsNUV81zY" role="37wK5m">
+              <ref role="37wK5l" to="tq99:26_mWGmmCxe" resolve="contributesTools" />
+              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+              <node concept="2ShNRf" id="1UKsNUV81zZ" role="37wK5m">
+                <node concept="2i4dXS" id="1UKsNUV81$1" role="2ShVmc">
+                  <node concept="3uibUv" id="1UKsNUV81$2" role="HW$YZ">
+                    <ref role="3uigEE" to="j8aq:~ReloadableModule" resolve="ReloadableModule" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>

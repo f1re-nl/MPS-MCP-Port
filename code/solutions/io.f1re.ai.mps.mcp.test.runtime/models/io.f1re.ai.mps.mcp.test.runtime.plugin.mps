@@ -4512,7 +4512,7 @@
             <property role="TrG5h" value="path" />
             <node concept="17QB3L" id="7eEcYdccKnj" role="1tU5fm" />
             <node concept="1rXfSq" id="7eEcYdccyxb" role="33vP2m">
-              <ref role="37wK5l" node="4rq4fGh0Odq" resolve="getEnvPath" />
+              <ref role="37wK5l" node="7eEcYdcdJ5Z" />
             </node>
           </node>
         </node>
@@ -5140,58 +5140,62 @@
       </node>
     </node>
     <node concept="2tJIrI" id="4rq4fGh7flX" role="jymVt" />
-    <node concept="2YIFZL" id="4rq4fGh0Odq" role="jymVt">
+    <node concept="3clFb_" id="7eEcYdcdJ5Z" role="jymVt">
       <property role="TrG5h" value="getEnvPath" />
-      <node concept="3clFbS" id="4rq4fGh0Odr" role="3clF47">
-        <node concept="3cpWs8" id="6QtGZ2WmiN$" role="3cqZAp">
-          <node concept="3cpWsn" id="6QtGZ2WmiN_" role="3cpWs9">
+      <node concept="3clFbS" id="7eEcYdcdJ60" role="3clF47">
+        <node concept="3cpWs8" id="7eEcYdcdJ62" role="3cqZAp">
+          <node concept="3cpWsn" id="7eEcYdcdJ61" role="3cpWs9">
             <property role="TrG5h" value="shellPath" />
-            <node concept="17QB3L" id="6QtGZ2Wmgx2" role="1tU5fm" />
-            <node concept="3K4zz7" id="6QtGZ2WmiNA" role="33vP2m">
-              <node concept="10Nm6u" id="6QtGZ2WmiNB" role="3K4E3e" />
-              <node concept="2YIFZM" id="7V1xErpYsYO" role="3K4GZi">
-                <ref role="37wK5l" node="4rq4fGh0YRt" resolve="loginShellPath" />
-                <ref role="1Pybhc" node="7V1xErpYrXU" resolve="AgentRuntimeUtils" />
-              </node>
-              <node concept="2YIFZM" id="6QtGZ2WmiND" role="3K4Cdx">
-                <ref role="37wK5l" node="4rq4fGgY3Iu" resolve="isWindows" />
-                <ref role="1Pybhc" node="4rq4fGgY3Gp" resolve="McpServerConfig" />
+            <node concept="17QB3L" id="7eEcYdcdQoH" role="1tU5fm" />
+            <node concept="1eOMI4" id="7eEcYdcdJ68" role="33vP2m">
+              <node concept="3K4zz7" id="7eEcYdcdJ67" role="1eOMHV">
+                <node concept="2YIFZM" id="7eEcYdcdJ6t" role="3K4Cdx">
+                  <ref role="1Pybhc" node="4rq4fGgY3Gp" resolve="McpServerConfig" />
+                  <ref role="37wK5l" node="4rq4fGgY3Iu" resolve="isWindows" />
+                </node>
+                <node concept="10Nm6u" id="7eEcYdcdJ65" role="3K4E3e" />
+                <node concept="2YIFZM" id="7eEcYdcdJ6y" role="3K4GZi">
+                  <ref role="1Pybhc" node="7V1xErpYrXU" resolve="AgentRuntimeUtils" />
+                  <ref role="37wK5l" node="4rq4fGh0YRt" resolve="loginShellPath" />
+                </node>
               </node>
             </node>
           </node>
         </node>
-        <node concept="3cpWs6" id="6QtGZ2Wm6fc" role="3cqZAp">
-          <node concept="3K4zz7" id="6QtGZ2Wmuon" role="3cqZAk">
-            <node concept="37vLTw" id="6QtGZ2WmvH3" role="3K4E3e">
-              <ref role="3cqZAo" node="6QtGZ2WmiN_" resolve="shellPath" />
-            </node>
-            <node concept="2YIFZM" id="6QtGZ2Wmymu" role="3K4GZi">
-              <ref role="37wK5l" to="wyt6:~System.getenv(java.lang.String)" resolve="getenv" />
-              <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
-              <node concept="Xl_RD" id="6QtGZ2Wm_WX" role="37wK5m">
-                <property role="Xl_RC" value="PATH" />
+        <node concept="3cpWs6" id="7eEcYdcdJ69" role="3cqZAp">
+          <node concept="1eOMI4" id="7eEcYdcdJ6h" role="3cqZAk">
+            <node concept="3K4zz7" id="7eEcYdcdJ6g" role="1eOMHV">
+              <node concept="3y3z36" id="7eEcYdcdJ6a" role="3K4Cdx">
+                <node concept="37vLTw" id="7eEcYdcdJ6b" role="3uHU7B">
+                  <ref role="3cqZAo" node="7eEcYdcdJ61" resolve="shellPath" />
+                </node>
+                <node concept="10Nm6u" id="7eEcYdcdJ6c" role="3uHU7w" />
               </node>
-            </node>
-            <node concept="3y3z36" id="6QtGZ2Wmr5j" role="3K4Cdx">
-              <node concept="10Nm6u" id="6QtGZ2Wmt4_" role="3uHU7w" />
-              <node concept="37vLTw" id="6QtGZ2WmnGS" role="3uHU7B">
-                <ref role="3cqZAo" node="6QtGZ2WmiN_" resolve="shellPath" />
+              <node concept="37vLTw" id="7eEcYdcdJ6d" role="3K4E3e">
+                <ref role="3cqZAo" node="7eEcYdcdJ61" resolve="shellPath" />
+              </node>
+              <node concept="2YIFZM" id="7eEcYdcdJ6B" role="3K4GZi">
+                <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                <ref role="37wK5l" to="wyt6:~System.getenv(java.lang.String)" resolve="getenv" />
+                <node concept="Xl_RD" id="7eEcYdcdJ6C" role="37wK5m">
+                  <property role="Xl_RC" value="PATH" />
+                </node>
               </node>
             </node>
           </node>
         </node>
       </node>
-      <node concept="3Tmbuc" id="4rq4fGh0OdP" role="1B3o_S" />
-      <node concept="17QB3L" id="4rq4fGh0OdQ" role="3clF45" />
-      <node concept="P$JXv" id="4rq4fGh0OdR" role="lGtFl">
-        <node concept="TZ5HA" id="4rq4fGh0OdS" role="TZ5H$">
-          <node concept="1dT_AC" id="4rq4fGh0OdT" role="1dT_Ay">
-            <property role="1dT_AB" value="PATH of the user's login shell. MPS started from the desktop often lacks entries like " />
+      <node concept="3Tmbuc" id="7eEcYdcdJ6i" role="1B3o_S" />
+      <node concept="17QB3L" id="7eEcYdcdQo9" role="3clF45" />
+      <node concept="P$JXv" id="7eEcYdcdJ6k" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdcdJ6l" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdcdJ6m" role="1dT_Ay">
+            <property role="1dT_AB" value="PATH of the user's login shell. MPS started from the desktop often lacks entries like" />
           </node>
         </node>
-        <node concept="TZ5HA" id="6QtGZ2WqDqM" role="TZ5H$">
-          <node concept="1dT_AC" id="6QtGZ2WqDqN" role="1dT_Ay">
-            <property role="1dT_AB" value="~/.local/bin that only the shell rc files add. Falls back to the process PATH." />
+        <node concept="TZ5HA" id="7eEcYdcdJ6n" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdcdJ6o" role="1dT_Ay">
+            <property role="1dT_AB" value="~/.local/bin that only the shell rc files add. Falls back to the process PATH. Tests override it to control the lookup." />
           </node>
         </node>
       </node>
@@ -5345,7 +5349,7 @@
             <property role="TrG5h" value="shellPath" />
             <node concept="17QB3L" id="4rq4fGh0$Au" role="1tU5fm" />
             <node concept="1rXfSq" id="4rq4fGh0$Av" role="33vP2m">
-              <ref role="37wK5l" node="4rq4fGh0Odq" resolve="getEnvPath" />
+              <ref role="37wK5l" node="7eEcYdcdJ5Z" />
             </node>
           </node>
         </node>
