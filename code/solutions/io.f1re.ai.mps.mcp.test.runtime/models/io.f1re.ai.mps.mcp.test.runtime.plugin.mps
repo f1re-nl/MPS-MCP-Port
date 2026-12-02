@@ -11497,6 +11497,22 @@
       <node concept="17QB3L" id="1JXut2XB3H1" role="1tU5fm" />
       <node concept="3Tm6S6" id="1JXut2XB3H2" role="1B3o_S" />
     </node>
+    <node concept="Wx3nA" id="7eEcYdc6BCG" role="jymVt">
+      <property role="TrG5h" value="MIN_AI_CREDITS" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3cpWsb" id="7eEcYdc6BCH" role="1tU5fm" />
+      <node concept="3cmrfG" id="7eEcYdc6BCI" role="33vP2m">
+        <property role="3cmrfH" value="30" />
+      </node>
+      <node concept="3Tm6S6" id="7eEcYdc6BCJ" role="1B3o_S" />
+      <node concept="z59LJ" id="7eEcYdc6BCK" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdc6BCL" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdc6BCM" role="1dT_Ay">
+            <property role="1dT_AB" value="Lowest value copilot accepts for --max-ai-credits. " />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="312cEg" id="1JXut2XB3QT" role="jymVt">
       <property role="3TUv4t" value="true" />
       <property role="TrG5h" value="mapper" />
@@ -12268,82 +12284,139 @@
           </node>
         </node>
         <node concept="3clFbH" id="1JXut2XB4AZ" role="3cqZAp" />
-        <node concept="3clFbJ" id="1JXut2XB4B0" role="3cqZAp">
-          <node concept="1Wc70l" id="1JXut2XB4B3" role="3clFbw">
-            <node concept="3y3z36" id="1JXut2XB4B6" role="3uHU7B">
-              <node concept="2OqwBi" id="1JXut2XB4B9" role="3uHU7B">
-                <node concept="37vLTw" id="1JXut2XB4Bc" role="2Oq$k0">
-                  <ref role="3cqZAo" node="1JXut2XB4yO" />
+        <node concept="3clFbJ" id="7eEcYdc6Nrb" role="3cqZAp">
+          <node concept="1Wc70l" id="7eEcYdc6Nrc" role="3clFbw">
+            <node concept="3y3z36" id="7eEcYdc6Nrd" role="3uHU7B">
+              <node concept="2OqwBi" id="7eEcYdc6Nsq" role="3uHU7B">
+                <node concept="37vLTw" id="7eEcYdc6NrF" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
                 </node>
-                <node concept="liA8E" id="1JXut2XB4Bd" role="2OqNvi">
+                <node concept="liA8E" id="7eEcYdc6Nsr" role="2OqNvi">
                   <ref role="37wK5l" node="4rq4fGgY5va" resolve="getMaxBudget" />
                 </node>
               </node>
-              <node concept="10Nm6u" id="1JXut2XB4Be" role="3uHU7w" />
+              <node concept="10Nm6u" id="7eEcYdc6Nrf" role="3uHU7w" />
             </node>
-            <node concept="3clFbC" id="1JXut2XB4Bf" role="3uHU7w">
-              <node concept="2OqwBi" id="1JXut2XB4Bi" role="3uHU7B">
-                <node concept="2OqwBi" id="1JXut2XB4Bl" role="2Oq$k0">
-                  <node concept="37vLTw" id="1JXut2XB4Bo" role="2Oq$k0">
-                    <ref role="3cqZAo" node="1JXut2XB4yO" />
+            <node concept="3clFbC" id="7eEcYdc6Nrg" role="3uHU7w">
+              <node concept="2OqwBi" id="7eEcYdc6Nuk" role="3uHU7B">
+                <node concept="2OqwBi" id="7eEcYdc6NsI" role="2Oq$k0">
+                  <node concept="37vLTw" id="7eEcYdc6NrR" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
                   </node>
-                  <node concept="liA8E" id="1JXut2XB4Bp" role="2OqNvi">
+                  <node concept="liA8E" id="7eEcYdc6NsJ" role="2OqNvi">
                     <ref role="37wK5l" node="4rq4fGgY5va" resolve="getMaxBudget" />
                   </node>
                 </node>
-                <node concept="liA8E" id="1JXut2XB4Bq" role="2OqNvi">
+                <node concept="liA8E" id="7eEcYdc6Nul" role="2OqNvi">
                   <ref role="37wK5l" node="6XJVZSz4knL" resolve="getUnit" />
                 </node>
               </node>
-              <node concept="Rm8GO" id="1JXut2XB4Br" role="3uHU7w">
+              <node concept="Rm8GO" id="7eEcYdc6NrV" role="3uHU7w">
                 <ref role="1Px2BO" node="6XJVZSz4kgY" resolve="CostUnit" />
                 <ref role="Rm8GQ" node="6XJVZSz4kh3" resolve="AI_CREDITS" />
               </node>
             </node>
           </node>
-          <node concept="3clFbS" id="1JXut2XB4Bs" role="3clFbx">
-            <node concept="3clFbF" id="1JXut2XB4Bt" role="3cqZAp">
-              <node concept="2OqwBi" id="1JXut2XB4Bv" role="3clFbG">
-                <node concept="37vLTw" id="1JXut2XB4By" role="2Oq$k0">
-                  <ref role="3cqZAo" node="1JXut2XB4yY" />
+          <node concept="3clFbS" id="7eEcYdc6Nrl" role="3clFbx">
+            <node concept="3cpWs8" id="7eEcYdc6Nrn" role="3cqZAp">
+              <node concept="3cpWsn" id="7eEcYdc6Nrm" role="3cpWs9">
+                <property role="TrG5h" value="credits" />
+                <node concept="3cpWsb" id="7eEcYdc6Nro" role="1tU5fm" />
+                <node concept="2YIFZM" id="7eEcYdc6NrY" role="33vP2m">
+                  <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                  <ref role="37wK5l" to="wyt6:~Math.max(long,long)" resolve="max" />
+                  <node concept="37vLTw" id="7eEcYdc6NrZ" role="37wK5m">
+                    <ref role="3cqZAo" node="7eEcYdc6BCG" resolve="MIN_AI_CREDITS" />
+                  </node>
+                  <node concept="10QFUN" id="7eEcYdc6Ns0" role="37wK5m">
+                    <node concept="2YIFZM" id="7eEcYdc6NsM" role="10QFUP">
+                      <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
+                      <ref role="37wK5l" to="wyt6:~Math.ceil(double)" resolve="ceil" />
+                      <node concept="2OqwBi" id="7eEcYdc6NwN" role="37wK5m">
+                        <node concept="2OqwBi" id="7eEcYdc6NvE" role="2Oq$k0">
+                          <node concept="37vLTw" id="7eEcYdc6Nuw" role="2Oq$k0">
+                            <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
+                          </node>
+                          <node concept="liA8E" id="7eEcYdc6NvF" role="2OqNvi">
+                            <ref role="37wK5l" node="4rq4fGgY5va" resolve="getMaxBudget" />
+                          </node>
+                        </node>
+                        <node concept="liA8E" id="7eEcYdc6NwO" role="2OqNvi">
+                          <ref role="37wK5l" node="6XJVZSz4knF" resolve="getValue" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3cpWsb" id="7eEcYdc6Ns4" role="10QFUM" />
+                  </node>
                 </node>
-                <node concept="TSZUe" id="1JXut2XB4Bz" role="2OqNvi">
-                  <node concept="Xl_RD" id="1JXut2XB4B_" role="25WWJ7">
+              </node>
+            </node>
+            <node concept="3clFbH" id="7eEcYdc7xp7" role="3cqZAp" />
+            <node concept="3clFbF" id="7eEcYdc72h0" role="3cqZAp">
+              <node concept="2OqwBi" id="7eEcYdc72h2" role="3clFbG">
+                <node concept="37vLTw" id="7eEcYdc72h5" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1JXut2XB4yY" resolve="cmd" />
+                </node>
+                <node concept="TSZUe" id="7eEcYdc72h6" role="2OqNvi">
+                  <node concept="Xl_RD" id="7eEcYdc72h8" role="25WWJ7">
                     <property role="Xl_RC" value="--max-ai-credits" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3clFbF" id="1JXut2XB4BA" role="3cqZAp">
-              <node concept="2OqwBi" id="1JXut2XB4BC" role="3clFbG">
-                <node concept="37vLTw" id="1JXut2XB4BF" role="2Oq$k0">
-                  <ref role="3cqZAo" node="1JXut2XB4yY" />
+            <node concept="3clFbF" id="7eEcYdc72hL" role="3cqZAp">
+              <node concept="2OqwBi" id="7eEcYdc72hN" role="3clFbG">
+                <node concept="37vLTw" id="7eEcYdc72hQ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1JXut2XB4yY" resolve="cmd" />
                 </node>
-                <node concept="TSZUe" id="1JXut2XB4BG" role="2OqNvi">
-                  <node concept="2YIFZM" id="1JXut2XB4BI" role="25WWJ7">
+                <node concept="TSZUe" id="7eEcYdc72hR" role="2OqNvi">
+                  <node concept="2YIFZM" id="7eEcYdc6Nu1" role="25WWJ7">
                     <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
                     <ref role="37wK5l" to="wyt6:~String.valueOf(long)" resolve="valueOf" />
-                    <node concept="10QFUN" id="1JXut2XB4BJ" role="37wK5m">
-                      <node concept="3cpWsb" id="1JXut2XB4BM" role="10QFUM" />
-                      <node concept="2YIFZM" id="1JXut2XB4BN" role="10QFUP">
-                        <ref role="1Pybhc" to="wyt6:~Math" resolve="Math" />
-                        <ref role="37wK5l" to="wyt6:~Math.ceil(double)" resolve="ceil" />
-                        <node concept="2OqwBi" id="1JXut2XB4BO" role="37wK5m">
-                          <node concept="2OqwBi" id="1JXut2XB4BR" role="2Oq$k0">
-                            <node concept="37vLTw" id="1JXut2XB4BU" role="2Oq$k0">
-                              <ref role="3cqZAo" node="1JXut2XB4yO" />
-                            </node>
-                            <node concept="liA8E" id="1JXut2XB4BV" role="2OqNvi">
-                              <ref role="37wK5l" node="4rq4fGgY5va" resolve="getMaxBudget" />
-                            </node>
-                          </node>
-                          <node concept="liA8E" id="1JXut2XB4BW" role="2OqNvi">
-                            <ref role="37wK5l" node="6XJVZSz4knF" resolve="getValue" />
-                          </node>
-                        </node>
-                      </node>
+                    <node concept="37vLTw" id="7eEcYdc6Nu2" role="37wK5m">
+                      <ref role="3cqZAo" node="7eEcYdc6Nrm" resolve="credits" />
                     </node>
                   </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdc7xjE" role="3cqZAp" />
+        <node concept="3clFbJ" id="7eEcYdc7dEx" role="3cqZAp">
+          <node concept="3y3z36" id="7eEcYdc7dEy" role="3clFbw">
+            <node concept="2OqwBi" id="7eEcYdc7dEP" role="3uHU7B">
+              <node concept="37vLTw" id="7eEcYdc7dED" role="2Oq$k0">
+                <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
+              </node>
+              <node concept="liA8E" id="7eEcYdc7dEQ" role="2OqNvi">
+                <ref role="37wK5l" node="4rq4fGgY5v3" resolve="getMaxTurns" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="7eEcYdc7dE$" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="7eEcYdc7dEA" role="3clFbx">
+            <node concept="2xdQw9" id="7eEcYdc7xj0" role="3cqZAp">
+              <property role="2xdLsb" value="gZ5fksE/warn" />
+              <node concept="3cpWs3" id="7eEcYdc7xj2" role="9lYJi">
+                <node concept="Xl_RD" id="7eEcYdc7xj5" role="3uHU7B">
+                  <property role="Xl_RC" value="copilot has no turn limit, ignoring maxTurns=" />
+                </node>
+                <node concept="2OqwBi" id="7eEcYdc7xj6" role="3uHU7w">
+                  <node concept="37vLTw" id="7eEcYdc7xj9" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
+                  </node>
+                  <node concept="liA8E" id="7eEcYdc7xja" role="2OqNvi">
+                    <ref role="37wK5l" node="4rq4fGgY5v3" resolve="getMaxTurns" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2OqwBi" id="7eEcYdc7xjb" role="9lYEk">
+                <node concept="37vLTw" id="7eEcYdc7xje" role="2Oq$k0">
+                  <ref role="3cqZAo" node="1JXut2XB4yO" resolve="request" />
+                </node>
+                <node concept="liA8E" id="7eEcYdc7xjf" role="2OqNvi">
+                  <ref role="37wK5l" node="6xt2RfN8mFP" resolve="getProject" />
                 </node>
               </node>
             </node>
