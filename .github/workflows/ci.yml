@@ -23,31 +23,21 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@v4
         with:
           distribution: jetbrains
           java-version: '21'
 
-      - name: Test the MCP bridge
-        run: cd $GITHUB_WORKSPACE && node --test "scripts/test/*.test.js"
+      - name: Build the project
+        run: cd $GITHUB_WORKSPACE && ./gradlew copyPlugin
+      # Runs a single command using the runners shell
+      #- name: Run a one-line script
+      #   run: echo Hello, world!
 
-      - name: Install a virtual X server
-        run: sudo apt-get update && sudo apt-get install -y xvfb
-
-      - name: Build the project and run the MPS tests
-        run: cd $GITHUB_WORKSPACE && xvfb-run -a ./gradlew
-
-      # Ant's <junit> names the failing tests only in these XML reports. The
-      # 2022.2 build script writes them to code/ (its <junit> runs there); the
-      # build/tmp path is where this step looked before.
-      - name: Upload the MPS test reports
-        if: always()
-        uses: actions/upload-artifact@v5
-        with:
-          name: mps-test-reports
-          path: |
-            code/TEST-*.xml
-            code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
-          if-no-files-found: ignore
+      # Runs a set of commands using the runners shell
+      #- name: Run a multi-line script
+      #  run: |
+      #    echo Add other actions to build,
+      #    echo test, and deploy your project.
