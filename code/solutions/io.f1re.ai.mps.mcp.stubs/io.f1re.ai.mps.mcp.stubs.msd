@@ -38,16 +38,16 @@
     </facet>
   </facets>
   <stubModelEntries>
-    <stubModelEntry path="${buildDeps}/jackson-annotations-2.20.jar" />
-    <stubModelEntry path="${buildDeps}/jackson-core-3.0.3.jar" />
-    <stubModelEntry path="${buildDeps}/jackson-databind-3.0.3.jar" />
-    <stubModelEntry path="${buildDeps}/jackson-dataformat-yaml-3.0.3.jar" />
-    <stubModelEntry path="${buildDeps}/json-schema-validator-3.0.0.jar" />
-    <stubModelEntry path="${buildDeps}/mcp-2.0.0.jar" />
-    <stubModelEntry path="${buildDeps}/mcp-core-2.0.0.jar" />
-    <stubModelEntry path="${buildDeps}/mcp-json-jackson3-2.0.0.jar" />
-    <stubModelEntry path="${buildDeps}/reactive-streams-1.0.4.jar" />
-    <stubModelEntry path="${buildDeps}/reactor-core-3.7.0.jar" />
+    <stubModelEntry path="${module}/lib/jackson-annotations-2.20.jar" />
+    <stubModelEntry path="${module}/lib/jackson-core-3.0.3.jar" />
+    <stubModelEntry path="${module}/lib/jackson-databind-3.0.3.jar" />
+    <stubModelEntry path="${module}/lib/jackson-dataformat-yaml-3.0.3.jar" />
+    <stubModelEntry path="${module}/lib/json-schema-validator-3.0.0.jar" />
+    <stubModelEntry path="${module}/lib/mcp-2.0.0.jar" />
+    <stubModelEntry path="${module}/lib/mcp-core-2.0.0.jar" />
+    <stubModelEntry path="${module}/lib/mcp-json-jackson3-2.0.0.jar" />
+    <stubModelEntry path="${module}/lib/reactive-streams-1.0.4.jar" />
+    <stubModelEntry path="${module}/lib/reactor-core-3.7.0.jar" />
   </stubModelEntries>
   <sourcePath />
   <dependencies>

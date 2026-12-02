@@ -95,7 +95,7 @@ tasks.register('resolveMcpSdk', Copy) {
     into 'code/solutions/io.f1re.ai.mps.mcp.stubs/lib'
 }
 
-task resolveMps(type: Copy) {
+task resolveMps(type: Sync) {
     description = 'Downloads and unpacks the MPS distribution'
     from { configurations.mpsDist.collect { zipTree(it) } }
     into mpsHomeDir
@@ -143,8 +143,11 @@ tasks.register('packagePlugins', RunAntScript) {
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
 }
 
-// A test MPS treats an unknown path variable as fatal. No module descriptor uses
-// one; the tests' TestInfo uses mcp-port.home (the project folder)
+// A test MPS treats an unknown path variable as fatal, so module descriptors must
+// not use one: the plugin under test ships them (e.g. in
+// io.f1re.ai.mps.mcp.stubs-src.jar), and MPS 2022.2 reads them while loading
+// plugins, before it registers the mps.macro.* macros the build script passes.
+// The tests' TestInfo uses mcp-port.home (the project folder) only at run time.
 tasks.register('testMps', RunAntScript) {
     dependsOn packagePlugins
     description = 'Runs the MPS tests of io.f1re.ai.mps.mcp.tests in a headless MPS'
@@ -153,15 +156,21 @@ tasks.register('testMps', RunAntScript) {
     // JUnit reports land in code/TEST-*.xml.
     targets = ['check']
     // <launchtests> forks MPS with this classpath, so it takes jdom from MPS's
-    // own util-8.jar: the older jdomForAnt jar shadows it and MPS fails to
+    // own util jar: the older jdomForAnt jar shadows it and MPS fails to
     // start (NoSuchMethodError on org.jdom.Element).
-    // util-8.jar carries org.jdom in MPS 2024.1.6, 2025.1.3 and 2026.1.1; fail
-    // clearly if another MPS version moves it, rather than in the forked MPS.
-    def mpsUtilJar = file("$mpsHomeDir/lib/util-8.jar")
-    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files(mpsUtilJar)
+    // org.jdom is in util-8.jar in MPS 2024.1 and later, and in util.jar in
+    // 2022.2; pick whichever carries it, and fail clearly if neither does,
+    // rather than in the forked MPS.
+    def mpsJdomCandidates = ['util-8.jar', 'util.jar'].collect { file("$mpsHomeDir/lib/$it") }
+    def mpsJdomJar = {
+        mpsJdomCandidates.find { jar ->
+            jar.exists() && new java.util.zip.ZipFile(jar).withCloseable { it.getEntry('org/jdom/Element.class') != null }
+        }
+    }
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files({ mpsJdomJar() ?: [] })
     doFirst {
-        if (!mpsUtilJar.exists()) {
-            throw new GradleException("MPS ${mpsVersion} has no ${mpsUtilJar}; testMps needs the jar that carries org.jdom in this MPS version")
+        if (!mpsJdomJar()) {
+            throw new GradleException("MPS ${mpsVersion}: none of ${mpsJdomCandidates*.name} in $mpsHomeDir/lib carries org.jdom; testMps needs that jar on its classpath")
         }
     }
 }
