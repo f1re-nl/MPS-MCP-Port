@@ -184,9 +184,6 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1160998861373" name="jetbrains.mps.baseLanguage.structure.AssertStatement" flags="nn" index="1gVbGN">
-        <child id="1160998896846" name="condition" index="1gVkn0" />
-      </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
@@ -620,58 +617,38 @@
       <property role="TrG5h" value="callsReadOnlyTool" />
       <node concept="3cqZAl" id="4rq4fGh1_SF" role="3clF45" />
       <node concept="3clFbS" id="4rq4fGh1_SJ" role="3clF47">
-        <node concept="3J1_TO" id="4rq4fGh1A1t" role="3cqZAp">
-          <node concept="3uVAMA" id="4rq4fGh1A7N" role="1zxBo5">
-            <node concept="XOnhg" id="4rq4fGh1A7O" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="4rq4fGh1A7P" role="1tU5fm">
-                <node concept="3uibUv" id="4rq4fGh1A9K" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
+        <node concept="3clFbF" id="4rq4fGh1_Ve" role="3cqZAp">
+          <node concept="2YIFZM" id="4rq4fGh1_Vf" role="3clFbG">
+            <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+            <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
+            <node concept="2ShNRf" id="6XJVZSzkD01" role="37wK5m">
+              <node concept="1pGfFk" id="6XJVZSzkD03" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="m5uq:4rq4fGh6xwc" resolve="ClaudeCodeAgent" />
+                <node concept="2YIFZM" id="6XJVZSzkD04" role="37wK5m">
+                  <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                  <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                 </node>
               </node>
             </node>
-            <node concept="3clFbS" id="4rq4fGh1A7Q" role="1zc67A">
-              <node concept="3clFbH" id="6xt2RfMNYOO" role="3cqZAp" />
-              <node concept="1gVbGN" id="4rq4fGh1Aet" role="3cqZAp">
-                <node concept="3clFbT" id="4rq4fGh1Afj" role="1gVkn0" />
+            <node concept="2YIFZM" id="7eEcYdc8pc8" role="37wK5m">
+              <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+              <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+              <node concept="3b6qkQ" id="7eEcYdc8pc9" role="37wK5m">
+                <property role="$nhwW" value="0.5" />
               </node>
             </node>
           </node>
-          <node concept="3clFbS" id="4rq4fGh1A1v" role="1zxBo7">
-            <node concept="3clFbF" id="4rq4fGh1_Ve" role="3cqZAp">
-              <node concept="2YIFZM" id="4rq4fGh1_Vf" role="3clFbG">
-                <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
-                <node concept="2ShNRf" id="6XJVZSzkD01" role="37wK5m">
-                  <node concept="1pGfFk" id="6XJVZSzkD03" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="37wK5l" to="m5uq:4rq4fGh6xwc" resolve="ClaudeCodeAgent" />
-                    <node concept="2YIFZM" id="6XJVZSzkD04" role="37wK5m">
-                      <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                      <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="7eEcYdc8pc8" role="37wK5m">
-                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                  <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
-                  <node concept="3b6qkQ" id="7eEcYdc8pc9" role="37wK5m">
-                    <property role="$nhwW" value="0.5" />
-                  </node>
-                </node>
+        </node>
+        <node concept="3clFbF" id="4rq4fGh1_Vg" role="3cqZAp">
+          <node concept="2OqwBi" id="4rq4fGh1_Vh" role="3clFbG">
+            <node concept="2ShNRf" id="4rq4fGh1_Vi" role="2Oq$k0">
+              <node concept="HV5vD" id="4rq4fGh1_Vj" role="2ShVmc">
+                <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
               </node>
             </node>
-            <node concept="3clFbF" id="4rq4fGh1_Vg" role="3cqZAp">
-              <node concept="2OqwBi" id="4rq4fGh1_Vh" role="3clFbG">
-                <node concept="2ShNRf" id="4rq4fGh1_Vi" role="2Oq$k0">
-                  <node concept="HV5vD" id="4rq4fGh1_Vj" role="2ShVmc">
-                    <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="4rq4fGh1_Vk" role="2OqNvi">
-                  <ref role="37wK5l" node="4rq4fGh03FQ" resolve="callsReadOnlyTool" />
-                </node>
-              </node>
+            <node concept="liA8E" id="4rq4fGh1_Vk" role="2OqNvi">
+              <ref role="37wK5l" node="4rq4fGh03FQ" resolve="callsReadOnlyTool" />
             </node>
           </node>
         </node>
@@ -681,56 +658,40 @@
       <property role="TrG5h" value="deniesToolNotAllowed" />
       <node concept="3cqZAl" id="4rq4fGh1Amk" role="3clF45" />
       <node concept="3clFbS" id="4rq4fGh1Amo" role="3clF47">
-        <node concept="3J1_TO" id="4rq4fGh1QAI" role="3cqZAp">
-          <node concept="3uVAMA" id="4rq4fGh1QG5" role="1zxBo5">
-            <node concept="XOnhg" id="4rq4fGh1QG6" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="4rq4fGh1QG7" role="1tU5fm">
-                <node concept="3uibUv" id="4rq4fGh1QI8" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
+        <node concept="3clFbF" id="4rq4fGh0fde" role="3cqZAp">
+          <node concept="2YIFZM" id="4rq4fGh0fdj" role="3clFbG">
+            <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+            <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
+            <node concept="2ShNRf" id="6XJVZSzkD08" role="37wK5m">
+              <node concept="1pGfFk" id="6XJVZSzkD0a" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="m5uq:4rq4fGh6xwc" resolve="ClaudeCodeAgent" />
+                <node concept="2YIFZM" id="6XJVZSzkD0b" role="37wK5m">
+                  <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                  <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                 </node>
               </node>
             </node>
-            <node concept="3clFbS" id="4rq4fGh1QG8" role="1zc67A">
-              <node concept="1gVbGN" id="4rq4fGh1QLo" role="3cqZAp">
-                <node concept="3clFbT" id="4rq4fGh1QLq" role="1gVkn0" />
+            <node concept="2YIFZM" id="7eEcYdc8pcU" role="37wK5m">
+              <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+              <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
+              <node concept="3b6qkQ" id="7eEcYdc8pcV" role="37wK5m">
+                <property role="$nhwW" value="0.5" />
               </node>
             </node>
           </node>
-          <node concept="3clFbS" id="4rq4fGh1QAK" role="1zxBo7">
-            <node concept="3clFbF" id="4rq4fGh0fde" role="3cqZAp">
-              <node concept="2YIFZM" id="4rq4fGh0fdj" role="3clFbG">
-                <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
-                <node concept="2ShNRf" id="6XJVZSzkD08" role="37wK5m">
-                  <node concept="1pGfFk" id="6XJVZSzkD0a" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="37wK5l" to="m5uq:4rq4fGh6xwc" resolve="ClaudeCodeAgent" />
-                    <node concept="2YIFZM" id="6XJVZSzkD0b" role="37wK5m">
-                      <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                      <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="7eEcYdc8pcU" role="37wK5m">
-                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                  <ref role="37wK5l" to="m5uq:6XJVZSz4knn" resolve="usd" />
-                  <node concept="3b6qkQ" id="7eEcYdc8pcV" role="37wK5m">
-                    <property role="$nhwW" value="0.5" />
-                  </node>
-                </node>
+        </node>
+        <node concept="3clFbF" id="4rq4fGh0fdg" role="3cqZAp">
+          <node concept="2OqwBi" id="4rq4fGh0fdD" role="3clFbG">
+            <node concept="2ShNRf" id="4rq4fGh0fds" role="2Oq$k0">
+              <node concept="HV5vD" id="4rq4fGh0fdu" role="2ShVmc">
+                <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
               </node>
             </node>
-            <node concept="3clFbF" id="4rq4fGh0fdg" role="3cqZAp">
-              <node concept="2OqwBi" id="4rq4fGh0fdD" role="3clFbG">
-                <node concept="2ShNRf" id="4rq4fGh0fds" role="2Oq$k0">
-                  <node concept="HV5vD" id="4rq4fGh0fdu" role="2ShVmc">
-                    <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="4rq4fGh0fdE" role="2OqNvi">
-                  <ref role="37wK5l" node="4rq4fGh03H2" resolve="deniesToolNotAllowed" />
-                </node>
+            <node concept="liA8E" id="4rq4fGh0fdE" role="2OqNvi">
+              <ref role="37wK5l" node="4rq4fGh03H2" resolve="deniesToolNotAllowed" />
+              <node concept="3clFbT" id="7eEcYdcclvm" role="37wK5m">
+                <property role="3clFbU" value="true" />
               </node>
             </node>
           </node>
@@ -775,6 +736,22 @@
         <property role="Xl_RC" value="f1re-mcp-get-project-structure" />
       </node>
       <node concept="3Tm6S6" id="4rq4fGh03F4" role="1B3o_S" />
+    </node>
+    <node concept="Wx3nA" id="7eEcYdcckSU" role="jymVt">
+      <property role="TrG5h" value="STRUCTURE_MARKER" />
+      <property role="3TUv4t" value="true" />
+      <node concept="Xl_RD" id="7eEcYdcckSX" role="33vP2m">
+        <property role="Xl_RC" value="io.f1re.ai.mps.mcp.tests.helper" />
+      </node>
+      <node concept="17QB3L" id="7eEcYdcckSY" role="1tU5fm" />
+      <node concept="3Tm6S6" id="7eEcYdcckSZ" role="1B3o_S" />
+      <node concept="z59LJ" id="7eEcYdcckT0" role="lGtFl">
+        <node concept="TZ5HA" id="7eEcYdcckT1" role="TZ5H$">
+          <node concept="1dT_AC" id="7eEcYdcckT2" role="1dT_Ay">
+            <property role="1dT_AB" value="Module name that only the project structure tool returns; it must not show up in the answer of the denial test. " />
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="2tJIrI" id="4rq4fGh7fmb" role="jymVt" />
     <node concept="3clFb_" id="4rq4fGh03FQ" role="jymVt">
@@ -1074,7 +1051,7 @@
                       </node>
                     </node>
                     <node concept="Xl_RD" id="6xt2RfMZAP8" role="3uHU7w">
-                      <property role="Xl_RC" value=" once. If it is denied, answer DENIED and stop." />
+                      <property role="Xl_RC" value=" once. If it is denied or not available, answer only DENIED and stop." />
                     </node>
                   </node>
                 </node>
@@ -1116,32 +1093,76 @@
           </node>
         </node>
         <node concept="3clFbH" id="6xt2RfMXVq9" role="3cqZAp" />
-        <node concept="3vFxKo" id="6xt2RfMXICq" role="3cqZAp">
-          <node concept="3_1$Yv" id="6xt2RfMXICs" role="3_9lra">
-            <node concept="3cpWs3" id="4rq4fGh04hl" role="3_1BAH">
-              <node concept="Xl_RD" id="4rq4fGh04hm" role="3uHU7B">
-                <property role="Xl_RC" value="agent timed out\n" />
+        <node concept="3vwNmj" id="7eEcYdcckWF" role="3cqZAp">
+          <node concept="2OqwBi" id="7eEcYdcckWH" role="3vwVQn">
+            <node concept="37vLTw" id="7eEcYdcckWK" role="2Oq$k0">
+              <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+            </node>
+            <node concept="liA8E" id="7eEcYdcckWL" role="2OqNvi">
+              <ref role="37wK5l" to="m5uq:4rq4fGgY5$W" resolve="isSuccess" />
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="7eEcYdcckWM" role="3_9lra">
+            <node concept="2OqwBi" id="7eEcYdcckWN" role="3_1BAH">
+              <node concept="37vLTw" id="7eEcYdcckWQ" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
               </node>
-              <node concept="2OqwBi" id="4rq4fGh05YS" role="3uHU7w">
-                <node concept="37vLTw" id="4rq4fGh05xC" role="2Oq$k0">
-                  <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
-                </node>
-                <node concept="liA8E" id="4rq4fGh05YT" role="2OqNvi">
-                  <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
-                </node>
+              <node concept="liA8E" id="7eEcYdcckWR" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
               </node>
             </node>
           </node>
-          <node concept="2OqwBi" id="4rq4fGh05Z4" role="3vFALc">
-            <node concept="37vLTw" id="4rq4fGh05xG" role="2Oq$k0">
-              <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+        </node>
+        <node concept="3vwNmj" id="7eEcYdcckYl" role="3cqZAp">
+          <node concept="2OqwBi" id="7eEcYdcckYn" role="3vwVQn">
+            <node concept="2OqwBi" id="7eEcYdcckYq" role="2Oq$k0">
+              <node concept="37vLTw" id="7eEcYdcckYt" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+              </node>
+              <node concept="liA8E" id="7eEcYdcckYu" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgZ6pp" resolve="getDiagnostics" />
+              </node>
             </node>
-            <node concept="liA8E" id="4rq4fGh05Z5" role="2OqNvi">
-              <ref role="37wK5l" to="m5uq:4rq4fGgY5AE" resolve="isTimedOut" />
+            <node concept="1v1jN8" id="7eEcYdcckYv" role="2OqNvi" />
+          </node>
+          <node concept="3_1$Yv" id="7eEcYdcckYw" role="3_9lra">
+            <node concept="2OqwBi" id="7eEcYdcckYx" role="3_1BAH">
+              <node concept="37vLTw" id="7eEcYdcckY$" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+              </node>
+              <node concept="liA8E" id="7eEcYdcckY_" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
+              </node>
             </node>
           </node>
         </node>
         <node concept="3clFbH" id="6xt2RfN6Iux" role="3cqZAp" />
+        <node concept="3cpWs8" id="7eEcYdccl0d" role="3cqZAp">
+          <node concept="3cpWsn" id="7eEcYdccl0g" role="3cpWs9">
+            <property role="TrG5h" value="calls" />
+            <node concept="_YKpA" id="7eEcYdccl0i" role="1tU5fm">
+              <node concept="3uibUv" id="7eEcYdccl0k" role="_ZDj9">
+                <ref role="3uigEE" to="m5uq:4rq4fGgY3KM" resolve="ToolCall" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="7eEcYdccl0l" role="33vP2m">
+              <node concept="37vLTw" id="7eEcYdccl0o" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+              </node>
+              <node concept="liA8E" id="7eEcYdccl0p" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgY5_a" resolve="getMcpToolCalls" />
+                <node concept="10M0yZ" id="7eEcYdccl0q" role="37wK5m">
+                  <ref role="1PxDUh" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                  <ref role="3cqZAo" node="4rq4fGh03ET" resolve="SERVER" />
+                </node>
+                <node concept="37vLTw" id="7eEcYdccl0r" role="37wK5m">
+                  <ref role="3cqZAo" node="4rq4fGh03F1" resolve="PROJECT_STRUCTURE" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdccl2c" role="3cqZAp" />
         <node concept="2Gpval" id="6xt2RfN6Dtv" role="3cqZAp">
           <node concept="2GrKxI" id="6xt2RfN6Dtz" role="2Gsz3X">
             <property role="TrG5h" value="call" />
@@ -1173,18 +1194,148 @@
               </node>
             </node>
           </node>
-          <node concept="2OqwBi" id="4rq4fGh05xS" role="2GsD0m">
-            <node concept="37vLTw" id="4rq4fGh04hr" role="2Oq$k0">
-              <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
-            </node>
-            <node concept="liA8E" id="4rq4fGh05xT" role="2OqNvi">
-              <ref role="37wK5l" to="m5uq:4rq4fGgY5_a" resolve="getMcpToolCalls" />
-              <node concept="10M0yZ" id="6xt2RfMZznp" role="37wK5m">
-                <ref role="1PxDUh" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                <ref role="3cqZAo" node="4rq4fGh03ET" resolve="SERVER" />
+          <node concept="37vLTw" id="7eEcYdccl3Y" role="2GsD0m">
+            <ref role="3cqZAo" node="7eEcYdccl0g" resolve="calls" />
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdccl4F" role="3cqZAp" />
+        <node concept="3clFbJ" id="7eEcYdccl6q" role="3cqZAp">
+          <node concept="37vLTw" id="7eEcYdccl6t" role="3clFbw">
+            <ref role="3cqZAo" node="7eEcYdcckSa" resolve="expectDeniedCall" />
+          </node>
+          <node concept="3clFbS" id="7eEcYdccl6u" role="3clFbx">
+            <node concept="3vFxKo" id="7eEcYdccl6v" role="3cqZAp">
+              <node concept="2OqwBi" id="7eEcYdccl6x" role="3vFALc">
+                <node concept="37vLTw" id="7eEcYdccl6$" role="2Oq$k0">
+                  <ref role="3cqZAo" node="7eEcYdccl0g" resolve="calls" />
+                </node>
+                <node concept="1v1jN8" id="7eEcYdccl6_" role="2OqNvi" />
               </node>
-              <node concept="37vLTw" id="4rq4fGh05xV" role="37wK5m">
-                <ref role="3cqZAo" node="4rq4fGh03F1" resolve="PROJECT_STRUCTURE" />
+              <node concept="3_1$Yv" id="7eEcYdccl6A" role="3_9lra">
+                <node concept="3cpWs3" id="7eEcYdccl6B" role="3_1BAH">
+                  <node concept="Xl_RD" id="7eEcYdccl6E" role="3uHU7B">
+                    <property role="Xl_RC" value="tool not called\n" />
+                  </node>
+                  <node concept="2OqwBi" id="7eEcYdccl6F" role="3uHU7w">
+                    <node concept="37vLTw" id="7eEcYdccl6I" role="2Oq$k0">
+                      <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+                    </node>
+                    <node concept="liA8E" id="7eEcYdccl6J" role="2OqNvi">
+                      <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3vwNmj" id="7eEcYdccl6K" role="3cqZAp">
+              <node concept="2OqwBi" id="7eEcYdccl6M" role="3vwVQn">
+                <node concept="2OqwBi" id="7eEcYdccl6P" role="2Oq$k0">
+                  <node concept="2OqwBi" id="7eEcYdccl6S" role="2Oq$k0">
+                    <node concept="2OqwBi" id="7eEcYdccl6V" role="2Oq$k0">
+                      <node concept="37vLTw" id="7eEcYdccl6Y" role="2Oq$k0">
+                        <ref role="3cqZAo" node="7eEcYdccl0g" resolve="calls" />
+                      </node>
+                      <node concept="1uHKPH" id="7eEcYdccl6Z" role="2OqNvi" />
+                    </node>
+                    <node concept="liA8E" id="7eEcYdccl70" role="2OqNvi">
+                      <ref role="37wK5l" to="m5uq:4rq4fGgY3Me" resolve="getResultText" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="7eEcYdccl71" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.toLowerCase()" resolve="toLowerCase" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="7eEcYdccl72" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+                  <node concept="Xl_RD" id="7eEcYdccl73" role="37wK5m">
+                    <property role="Xl_RC" value="permission" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3_1$Yv" id="7eEcYdccl74" role="3_9lra">
+                <node concept="3cpWs3" id="7eEcYdccl75" role="3_1BAH">
+                  <node concept="Xl_RD" id="7eEcYdccl78" role="3uHU7B">
+                    <property role="Xl_RC" value="tool call not denied by permissions: " />
+                  </node>
+                  <node concept="2OqwBi" id="7eEcYdccl79" role="3uHU7w">
+                    <node concept="2OqwBi" id="7eEcYdccl7c" role="2Oq$k0">
+                      <node concept="37vLTw" id="7eEcYdccl7f" role="2Oq$k0">
+                        <ref role="3cqZAo" node="7eEcYdccl0g" resolve="calls" />
+                      </node>
+                      <node concept="1uHKPH" id="7eEcYdccl7g" role="2OqNvi" />
+                    </node>
+                    <node concept="liA8E" id="7eEcYdccl7h" role="2OqNvi">
+                      <ref role="37wK5l" to="m5uq:4rq4fGgY3Me" resolve="getResultText" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="7eEcYdccl9w" role="3cqZAp" />
+        <node concept="3vwNmj" id="7eEcYdcclbK" role="3cqZAp">
+          <node concept="2OqwBi" id="7eEcYdcclbM" role="3vwVQn">
+            <node concept="2OqwBi" id="7eEcYdcclbP" role="2Oq$k0">
+              <node concept="37vLTw" id="7eEcYdcclbS" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+              </node>
+              <node concept="liA8E" id="7eEcYdcclbT" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgY5AQ" resolve="getFinalText" />
+              </node>
+            </node>
+            <node concept="liA8E" id="7eEcYdcclbU" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+              <node concept="Xl_RD" id="7eEcYdcclbV" role="37wK5m">
+                <property role="Xl_RC" value="DENIED" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="7eEcYdcclbW" role="3_9lra">
+            <node concept="3cpWs3" id="7eEcYdcclbX" role="3_1BAH">
+              <node concept="Xl_RD" id="7eEcYdcclc0" role="3uHU7B">
+                <property role="Xl_RC" value="agent did not report the denial\n" />
+              </node>
+              <node concept="2OqwBi" id="7eEcYdcclc1" role="3uHU7w">
+                <node concept="37vLTw" id="7eEcYdcclc4" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+                </node>
+                <node concept="liA8E" id="7eEcYdcclc5" role="2OqNvi">
+                  <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vFxKo" id="7eEcYdccley" role="3cqZAp">
+          <node concept="2OqwBi" id="7eEcYdccle$" role="3vFALc">
+            <node concept="2OqwBi" id="7eEcYdccleB" role="2Oq$k0">
+              <node concept="37vLTw" id="7eEcYdccleE" role="2Oq$k0">
+                <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+              </node>
+              <node concept="liA8E" id="7eEcYdccleF" role="2OqNvi">
+                <ref role="37wK5l" to="m5uq:4rq4fGgY5AQ" resolve="getFinalText" />
+              </node>
+            </node>
+            <node concept="liA8E" id="7eEcYdccleG" role="2OqNvi">
+              <ref role="37wK5l" to="wyt6:~String.contains(java.lang.CharSequence)" resolve="contains" />
+              <node concept="37vLTw" id="7eEcYdccleH" role="37wK5m">
+                <ref role="3cqZAo" node="7eEcYdcckSU" resolve="STRUCTURE_MARKER" />
+              </node>
+            </node>
+          </node>
+          <node concept="3_1$Yv" id="7eEcYdccleI" role="3_9lra">
+            <node concept="3cpWs3" id="7eEcYdccleJ" role="3_1BAH">
+              <node concept="Xl_RD" id="7eEcYdccleM" role="3uHU7B">
+                <property role="Xl_RC" value="project structure leaked into the answer\n" />
+              </node>
+              <node concept="2OqwBi" id="7eEcYdccleN" role="3uHU7w">
+                <node concept="37vLTw" id="7eEcYdccleQ" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4rq4fGh03Hm" resolve="result" />
+                </node>
+                <node concept="liA8E" id="7eEcYdccleR" role="2OqNvi">
+                  <ref role="37wK5l" to="m5uq:4rq4fGgY5_Z" resolve="describe" />
+                </node>
               </node>
             </node>
           </node>
@@ -1195,9 +1346,13 @@
       <node concept="P$JXv" id="4rq4fGh03HM" role="lGtFl">
         <node concept="TZ5HA" id="4rq4fGh03Kd" role="TZ5H$">
           <node concept="1dT_AC" id="4rq4fGh03Ke" role="1dT_Ay">
-            <property role="1dT_AB" value="A tool outside allowedTools must be denied (checks the --allowedTools / dontAsk mapping). " />
+            <property role="1dT_AB" value="A tool outside allowedTools must not run, and the agent must report it as denied. expectDeniedCall: true if the agent sees the tool and gets a permission denial (Claude Code --allowedTools / dontAsk); false if the tool is hidden from the agent (Copilot --available-tools). " />
           </node>
         </node>
+      </node>
+      <node concept="37vLTG" id="7eEcYdcckSa" role="3clF46">
+        <property role="TrG5h" value="expectDeniedCall" />
+        <node concept="10P_77" id="7eEcYdcckSc" role="1tU5fm" />
       </node>
     </node>
   </node>
@@ -2046,17 +2201,27 @@
           <node concept="2YIFZM" id="4rq4fGh1f1f" role="3clFbG">
             <ref role="1Pybhc" to="rjhg:~Assume" />
             <ref role="37wK5l" to="rjhg:~Assume.assumeTrue(java.lang.String,boolean)" />
-            <node concept="3cpWs3" id="6XJVZSzkj3P" role="37wK5m">
-              <node concept="2OqwBi" id="6XJVZSzkj3S" role="3uHU7B">
-                <node concept="37vLTw" id="6XJVZSzkj3V" role="2Oq$k0">
-                  <ref role="3cqZAo" node="4rq4fGh03F5" resolve="agent" />
+            <node concept="3cpWs3" id="7eEcYdcdl9A" role="37wK5m">
+              <node concept="3cpWs3" id="7eEcYdcdl9D" role="3uHU7B">
+                <node concept="2OqwBi" id="7eEcYdcdl9G" role="3uHU7B">
+                  <node concept="37vLTw" id="7eEcYdcdl9J" role="2Oq$k0">
+                    <ref role="3cqZAo" node="4rq4fGh03F5" resolve="agent" />
+                  </node>
+                  <node concept="liA8E" id="7eEcYdcdl9K" role="2OqNvi">
+                    <ref role="37wK5l" to="m5uq:6XJVZSzjUpg" resolve="getExecutableName" />
+                  </node>
                 </node>
-                <node concept="liA8E" id="6XJVZSzkj3W" role="2OqNvi">
-                  <ref role="37wK5l" to="m5uq:6XJVZSzjUpg" resolve="getExecutableName" />
+                <node concept="Xl_RD" id="7eEcYdcdl9L" role="3uHU7w">
+                  <property role="Xl_RC" value=" CLI not usable: " />
                 </node>
               </node>
-              <node concept="Xl_RD" id="6XJVZSzkj3X" role="3uHU7w">
-                <property role="Xl_RC" value=" CLI not found on PATH" />
+              <node concept="2OqwBi" id="7eEcYdcdl9M" role="3uHU7w">
+                <node concept="37vLTw" id="7eEcYdcdl9P" role="2Oq$k0">
+                  <ref role="3cqZAo" node="4rq4fGh03F5" resolve="agent" />
+                </node>
+                <node concept="liA8E" id="7eEcYdcdl9Q" role="2OqNvi">
+                  <ref role="37wK5l" to="m5uq:7eEcYdccCQL" resolve="getUnavailableReason" />
+                </node>
               </node>
             </node>
             <node concept="2OqwBi" id="4rq4fGh1f1E" role="37wK5m">
@@ -6558,58 +6723,39 @@
       <property role="TrG5h" value="callsReadOnlyTool" />
       <node concept="3cqZAl" id="1JXut2XBNws" role="3clF45" />
       <node concept="3clFbS" id="1JXut2XBNwt" role="3clF47">
-        <node concept="3J1_TO" id="1JXut2XBNwu" role="3cqZAp">
-          <node concept="3clFbS" id="1JXut2XBNww" role="1zxBo7">
-            <node concept="3clFbF" id="1JXut2XBNwx" role="3cqZAp">
-              <node concept="2YIFZM" id="1JXut2XBNwz" role="3clFbG">
-                <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
-                <node concept="2ShNRf" id="1JXut2XBNw$" role="37wK5m">
-                  <node concept="1pGfFk" id="1JXut2XBNwA" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="37wK5l" to="m5uq:1JXut2XB4aM" resolve="CopilotCliAgent" />
-                    <node concept="2YIFZM" id="1JXut2XBNwB" role="37wK5m">
-                      <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                      <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="7eEcYdc8pdG" role="37wK5m">
-                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                  <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
-                  <node concept="3cmrfG" id="7eEcYdc8pdH" role="37wK5m">
-                    <property role="3cmrfH" value="30" />
-                  </node>
+        <node concept="3clFbF" id="1JXut2XBNwx" role="3cqZAp">
+          <node concept="2YIFZM" id="1JXut2XBNwz" role="3clFbG">
+            <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+            <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
+            <node concept="2ShNRf" id="1JXut2XBNw$" role="37wK5m">
+              <node concept="1pGfFk" id="1JXut2XBNwA" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="m5uq:1JXut2XB4aM" resolve="CopilotCliAgent" />
+                <node concept="2YIFZM" id="1JXut2XBNwB" role="37wK5m">
+                  <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                  <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                 </node>
               </node>
             </node>
-            <node concept="3clFbF" id="1JXut2XBNwC" role="3cqZAp">
-              <node concept="2OqwBi" id="1JXut2XBNwE" role="3clFbG">
-                <node concept="2ShNRf" id="1JXut2XBNwH" role="2Oq$k0">
-                  <node concept="HV5vD" id="1JXut2XBNwJ" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="1JXut2XBNwK" role="2OqNvi">
-                  <ref role="37wK5l" node="4rq4fGh03FQ" resolve="callsReadOnlyTool" />
-                </node>
+            <node concept="2YIFZM" id="7eEcYdc8pdG" role="37wK5m">
+              <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+              <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
+              <node concept="3cmrfG" id="7eEcYdc8pdH" role="37wK5m">
+                <property role="3cmrfH" value="30" />
               </node>
             </node>
           </node>
-          <node concept="3uVAMA" id="1JXut2XBNwL" role="1zxBo5">
-            <node concept="XOnhg" id="1JXut2XBNwP" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1JXut2XBNwR" role="1tU5fm">
-                <node concept="3uibUv" id="1JXut2XBNwT" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
-                </node>
+        </node>
+        <node concept="3clFbF" id="1JXut2XBNwC" role="3cqZAp">
+          <node concept="2OqwBi" id="1JXut2XBNwE" role="3clFbG">
+            <node concept="2ShNRf" id="1JXut2XBNwH" role="2Oq$k0">
+              <node concept="HV5vD" id="1JXut2XBNwJ" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
               </node>
             </node>
-            <node concept="3clFbS" id="1JXut2XBNwU" role="1zc67A">
-              <node concept="1gVbGN" id="1JXut2XBNwV" role="3cqZAp">
-                <node concept="3clFbT" id="1JXut2XBNwX" role="1gVkn0" />
-              </node>
+            <node concept="liA8E" id="1JXut2XBNwK" role="2OqNvi">
+              <ref role="37wK5l" node="4rq4fGh03FQ" resolve="callsReadOnlyTool" />
             </node>
           </node>
         </node>
@@ -6619,57 +6765,41 @@
       <property role="TrG5h" value="deniesToolNotAllowed" />
       <node concept="3cqZAl" id="1JXut2XBNx1" role="3clF45" />
       <node concept="3clFbS" id="1JXut2XBNx2" role="3clF47">
-        <node concept="3J1_TO" id="1JXut2XBNx3" role="3cqZAp">
-          <node concept="3clFbS" id="1JXut2XBNx5" role="1zxBo7">
-            <node concept="3clFbF" id="1JXut2XBNx6" role="3cqZAp">
-              <node concept="2YIFZM" id="1JXut2XBNx8" role="3clFbG">
-                <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
-                <node concept="2ShNRf" id="1JXut2XBNx9" role="37wK5m">
-                  <node concept="1pGfFk" id="1JXut2XBNxb" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="37wK5l" to="m5uq:1JXut2XB4aM" resolve="CopilotCliAgent" />
-                    <node concept="2YIFZM" id="1JXut2XBNxc" role="37wK5m">
-                      <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
-                      <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2YIFZM" id="7eEcYdc8qtt" role="37wK5m">
-                  <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
-                  <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
-                  <node concept="3cmrfG" id="7eEcYdc8qtu" role="37wK5m">
-                    <property role="3cmrfH" value="30" />
-                  </node>
+        <node concept="3clFbF" id="1JXut2XBNx6" role="3cqZAp">
+          <node concept="2YIFZM" id="1JXut2XBNx8" role="3clFbG">
+            <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+            <ref role="37wK5l" node="4rq4fGh03Fb" resolve="setUp" />
+            <node concept="2ShNRf" id="1JXut2XBNx9" role="37wK5m">
+              <node concept="1pGfFk" id="1JXut2XBNxb" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="m5uq:1JXut2XB4aM" resolve="CopilotCliAgent" />
+                <node concept="2YIFZM" id="1JXut2XBNxc" role="37wK5m">
+                  <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
+                  <ref role="37wK5l" node="6XJVZSzkcXT" resolve="mcpServers" />
                 </node>
               </node>
             </node>
-            <node concept="3clFbF" id="1JXut2XBNxd" role="3cqZAp">
-              <node concept="2OqwBi" id="1JXut2XBNxf" role="3clFbG">
-                <node concept="2ShNRf" id="1JXut2XBNxi" role="2Oq$k0">
-                  <node concept="HV5vD" id="1JXut2XBNxk" role="2ShVmc">
-                    <property role="373rjd" value="true" />
-                    <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
-                  </node>
-                </node>
-                <node concept="liA8E" id="1JXut2XBNxl" role="2OqNvi">
-                  <ref role="37wK5l" node="4rq4fGh03H2" resolve="deniesToolNotAllowed" />
-                </node>
+            <node concept="2YIFZM" id="7eEcYdc8qtt" role="37wK5m">
+              <ref role="1Pybhc" to="m5uq:6XJVZSz4kmT" resolve="Cost" />
+              <ref role="37wK5l" to="m5uq:6XJVZSz4knx" resolve="aiCredits" />
+              <node concept="3cmrfG" id="7eEcYdc8qtu" role="37wK5m">
+                <property role="3cmrfH" value="30" />
               </node>
             </node>
           </node>
-          <node concept="3uVAMA" id="1JXut2XBNxm" role="1zxBo5">
-            <node concept="XOnhg" id="1JXut2XBNxq" role="1zc67B">
-              <property role="TrG5h" value="e" />
-              <node concept="nSUau" id="1JXut2XBNxs" role="1tU5fm">
-                <node concept="3uibUv" id="1JXut2XBNxu" role="nSUat">
-                  <ref role="3uigEE" to="wyt6:~Exception" resolve="Exception" />
-                </node>
+        </node>
+        <node concept="3clFbF" id="1JXut2XBNxd" role="3cqZAp">
+          <node concept="2OqwBi" id="1JXut2XBNxf" role="3clFbG">
+            <node concept="2ShNRf" id="1JXut2XBNxi" role="2Oq$k0">
+              <node concept="HV5vD" id="1JXut2XBNxk" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="HV5vE" node="4rq4fGh03ER" resolve="ClaudeCodeAgentSmokeChecks" />
               </node>
             </node>
-            <node concept="3clFbS" id="1JXut2XBNxv" role="1zc67A">
-              <node concept="1gVbGN" id="1JXut2XBNxw" role="3cqZAp">
-                <node concept="3clFbT" id="1JXut2XBNxy" role="1gVkn0" />
+            <node concept="liA8E" id="1JXut2XBNxl" role="2OqNvi">
+              <ref role="37wK5l" node="4rq4fGh03H2" resolve="deniesToolNotAllowed" />
+              <node concept="3clFbT" id="7eEcYdccluD" role="37wK5m">
+                <property role="3clFbU" value="false" />
               </node>
             </node>
           </node>
