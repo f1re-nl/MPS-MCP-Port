@@ -39,6 +39,10 @@
         <reference id="5617550519002745380" name="script" index="1l3spb" />
         <child id="4129895186893471026" name="artifacts" index="2JcizS" />
       </concept>
+      <concept id="927724900262033858" name="jetbrains.mps.build.structure.BuildSource_JavaOptions" flags="ng" index="2_Ic$z">
+        <property id="927724900262033861" name="generateDebugInfo" index="2_Ic$$" />
+        <property id="6998860900671147996" name="javaLevel" index="TZNOO" />
+      </concept>
       <concept id="4380385936562003279" name="jetbrains.mps.build.structure.BuildString" flags="ng" index="NbPM2">
         <child id="4903714810883783243" name="parts" index="3MwsjC" />
       </concept>
@@ -873,6 +877,10 @@
           </node>
         </node>
       </node>
+    </node>
+    <node concept="2_Ic$z" id="YFJnk5ceIJ" role="3989C9">
+      <property role="2_Ic$$" value="true" />
+      <property role="TZNOO" value="17" />
     </node>
     <node concept="22LTRH" id="1UKsNUVw3Go" role="1hWBAP">
       <property role="TrG5h" value="mcpTests" />
