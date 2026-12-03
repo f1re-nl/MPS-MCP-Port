@@ -15,21 +15,37 @@
  * |
  * -> packagePlugins
  * |
+ * -> zipPlugin
+ * |
  * -> assemble
  * |
  * -> copyPlugin
+ *
+ * packagePlugins -> testMps -> check (MPS tests)
+ *
+ * ./gradlew with no task runs check and copyPlugin.
  */
 
 plugins {
     id 'base'
+    id 'maven-publish'
     id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
+}
+
+// Published as io.f1re.ai.mps:mcp-server:<version>@zip. Releases pass
+// -Pversion=<mpsVersion>.<n> from the tag; local builds are snapshots.
+group = 'io.f1re.ai.mps'
+if (version == 'unspecified') {
+    version = "${mpsVersion}-SNAPSHOT"
+} else if (!version.toString().startsWith("${mpsVersion}.")) {
+    // A release tag on another version branch.
+    throw new GradleException("Version ${version} does not match this branch's MPS ${mpsVersion}: tag releases as v${mpsVersion}.<n>")
 }
 
 import de.itemis.mps.gradle.tasks.MpsGenerate
 import de.itemis.mps.gradle.RunAntScript
 
 ext {
-    mpsVersion = '2025.2.1'
     mpsHomeDir = file("$buildDir/mps")
     artifactsDir = file("$buildDir/artifacts")
 
@@ -72,12 +88,12 @@ dependencies {
 }
 
 tasks.register('resolveMcpSdk', Copy) {
-    description = 'Downloads the MCP Java SDK jar'
+    description = 'Downloads the MCP Java SDK jars into the stubs module'
     from { configurations.mcpSdk }
-    into "$buildDir/mcp"
+    into 'code/solutions/io.f1re.ai.mps.mcp.stubs/lib'
 }
 
-task resolveMps(type: Copy) {
+task resolveMps(type: Sync) {
     description = 'Downloads and unpacks the MPS distribution'
     from { configurations.mpsDist.collect { zipTree(it) } }
     into mpsHomeDir
@@ -97,21 +113,7 @@ tasks.register('generate', MpsGenerate) {
     if (moduleNamePattern) {
         modules = moduleNamePattern
     }
-    // Resolves ${buildDeps} in io.f1re.ai.mps.mcp's module descriptor, which
-    // references the MCP SDK jars copied by resolveMcpSdk. Same macro name as
-    // the buildDeps BuildFolderMacro already declared in io.f1re.ai.mps.build's
-    // BuildProject (which independently resolves it as ../../build/mcp).
-    folderMacros.put('buildDeps', layout.buildDirectory.dir('mcp'))
 }
-
-// The io.f1re.ai.mps.build solution contains a BuildProject (f1reMcpPlugins)
-// whose generated Ant script assumes code as its basedir (Ant defaults
-// basedir to the buildfile's own directory), so it has to be copied there
-// before being run rather than executed from source_gen directly.
-//
-// TODO: running MPS-based tests still needs to be wired up. The older
-// BuildLanguages/TestLanguages task types still exist in this plugin version
-// but are undocumented/deprecated and were intentionally not used.
 
 tasks.register('exportBuildScript', Copy) {
     dependsOn generate
@@ -124,8 +126,20 @@ tasks.register('exportBuildScript', Copy) {
     rename { 'build.xml' }
 }
 
-tasks.register('packagePlugins', RunAntScript) {
+// The ports module loads skills/ and templates/ from its jar root, but the
+// 2022.2 build script only jars them under resources/.
+tasks.register('copyPortsResources', Copy) {
+    description = 'Copies the ports module resources into its compile output, so they land at the jar root'
+    // exportBuildScript's declared output is all of code/.
     dependsOn exportBuildScript
+    from('code/solutions/io.f1re.ai.mps.mcp.ports/resources') {
+        exclude '**/trace.info', '**/exports', '**/checkpoints', '**/*.mps'
+    }
+    into 'code/build/tmp/mpsMcpBackportPlugin/java/out/io.f1re.ai.mps.mcp.ports'
+}
+
+tasks.register('packagePlugins', RunAntScript) {
+    dependsOn exportBuildScript, copyPortsResources
     description = 'Runs the exported Ant script to generate, compile and package the MPS languages/solutions into mps.zip'
     script = file('code/build.xml')
     // The exported script's "generate" target (jetbrains.mps.build.ant's
@@ -139,8 +153,90 @@ tasks.register('packagePlugins', RunAntScript) {
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
 }
 
-tasks.named('assemble') {
+tasks.register('testMps', RunAntScript) {
     dependsOn packagePlugins
+    description = 'Runs the MPS tests of io.f1re.ai.mps.mcp.tests in a headless MPS'
+    script = file('code/build.xml')
+    // Only runs the tests; reports go to code/TEST-*.xml.
+    targets = ['check']
+    // The forked test MPS needs MPS's own jdom (util-8.jar, or util.jar in
+    // 2022.2): with the older jdomForAnt jar it fails to start.
+    def mpsJdomCandidates = ['util-8.jar', 'util.jar'].collect { file("$mpsHomeDir/lib/$it") }
+    def mpsJdomJar = {
+        mpsJdomCandidates.find { jar ->
+            jar.exists() && new java.util.zip.ZipFile(jar).withCloseable { it.getEntry('org/jdom/Element.class') != null }
+        }
+    }
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files({ mpsJdomJar() ?: [] })
+    // The generated build.xml points jna.boot.library.path at lib/jna, but the
+    // MPS 2024.3 distribution keeps libjnidispatch in lib/jna/<arch>. Without
+    // it, MPS application plugins fail to start and run configuration types
+    // such as 'JUnit Tests' stay unregistered. A command-line property wins
+    // over the <property> in build.xml.
+    def jnaArch = System.getProperty('os.arch') in ['aarch64', 'arm64'] ? 'aarch64' : 'amd64'
+    scriptArgs = ["-Dbuild.jna.library.path=$mpsHomeDir/lib/jna/$jnaArch"]
+    doFirst {
+        if (!mpsJdomJar()) {
+            throw new GradleException("MPS ${mpsVersion}: none of ${mpsJdomCandidates*.name} in $mpsHomeDir/lib carries org.jdom; testMps needs that jar on its classpath")
+        }
+    }
+}
+
+tasks.named('check') {
+    dependsOn testMps
+}
+
+// The build script lays the plugin out as a folder; this zips it.
+def pluginLayoutDir = file('code/build/artifacts/mpsMcpBackportPlugin')
+
+tasks.register('zipPlugin', Zip) {
+    dependsOn packagePlugins
+    description = 'Zips the MpsMcpBackport plugin folder into mpsMcpBackport.zip'
+    from(pluginLayoutDir) { include 'MpsMcpBackport/**' }
+    // The relay Windows MCP clients connect through.
+    from('scripts') {
+        include 'mcp-bridge.js'
+        into 'MpsMcpBackport/scripts'
+    }
+    archiveFileName = 'mpsMcpBackport.zip'
+    destinationDirectory = pluginLayoutDir
+}
+
+// Publishing needs a token with write:packages: GITHUB_TOKEN in CI, or
+// gpr.user/gpr.key in ~/.gradle/gradle.properties.
+publishing {
+    publications {
+        mcpServer(MavenPublication) {
+            artifactId = 'mcp-server'
+            artifact(tasks.named('zipPlugin')) {
+                extension = 'zip'
+            }
+            pom {
+                name = 'F1re MCP server for MPS'
+                description = "MCP server plugin for MPS ${mpsVersion}, with the ported MPS MCP tools and extension points for tools, resources and instructions"
+                url = 'https://github.com/f1re-nl/MPS-MCP-Port'
+            }
+        }
+    }
+    repositories {
+        maven {
+            name = 'GitHubPackages'
+            url = 'https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port'
+            credentials {
+                username = findProperty('gpr.user') ?: System.getenv('GITHUB_ACTOR')
+                password = findProperty('gpr.key') ?: System.getenv('GITHUB_TOKEN')
+            }
+        }
+    }
+}
+
+// Only publish what passed the MPS tests.
+tasks.withType(PublishToMavenRepository).configureEach {
+    dependsOn check
+}
+
+tasks.named('assemble') {
+    dependsOn zipPlugin
     description = 'Assembles the distributable artifacts for this MPS project'
 }
 
@@ -151,5 +247,9 @@ tasks.register('copyPlugin', Copy) {
     into 'build/artifacts/'
 }
 
-// default should be "do all"
-defaultTasks 'copyPlugin'
+tasks.named('copyPlugin') {
+    // Only after the tests.
+    mustRunAfter check
+}
+
+defaultTasks 'check', 'copyPlugin'
