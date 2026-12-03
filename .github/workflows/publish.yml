@@ -16,6 +16,9 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # A normal run takes about 4 minutes; testMps's own watchdog (build.gradle)
+    # dumps threads and fails after 15. This only catches anything else.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
 

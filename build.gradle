@@ -173,6 +173,40 @@ tasks.register('testMps', RunAntScript) {
             throw new GradleException("MPS ${mpsVersion}: none of ${mpsJdomCandidates*.name} in $mpsHomeDir/lib carries org.jdom; testMps needs that jar on its classpath")
         }
     }
+    // <launchtests> has no timeout: a test that hangs in the forked MPS
+    // keeps the build waiting forever and leaves no report (the v2024.1.6.1
+    // publish sat for 3.5h). After testMpsTimeoutMinutes (default 15; the
+    // tests take under a minute) the watchdog prints a thread dump of every
+    // JVM this build forked, then kills them, so testMps fails and the log
+    // shows where the tests were stuck.
+    def timeoutMinutes = new BigDecimal(findProperty('testMpsTimeoutMinutes')?.toString() ?: '15')
+    def watchdog = null
+    doFirst {
+        def self = it
+        def jcmd = new File(System.getProperty('java.home'), 'bin/jcmd' + (org.gradle.internal.os.OperatingSystem.current().windows ? '.exe' : ''))
+        watchdog = new Timer('testMps-watchdog', true)
+        watchdog.schedule(new TimerTask() {
+            void run() {
+                if (self.state.executed) return
+                def forked = ProcessHandle.current().descendants().toList()
+                self.logger.error("testMps: still running after ${timeoutMinutes} minutes; thread dumps of the ${forked.size()} forked processes follow")
+                forked.each { p ->
+                    self.logger.error("==== pid ${p.pid()}: ${p.info().commandLine().orElse('?').take(300)}")
+                    if (jcmd.exists()) {
+                        def dump = new ProcessBuilder(jcmd.path, p.pid().toString(), 'Thread.print', '-l').redirectErrorStream(true).start()
+                        def text = dump.inputStream.text
+                        dump.waitFor()
+                        self.logger.error(text)
+                    }
+                }
+                // Children first, so the Ant fork sees its test JVM die and fails.
+                forked.reverse().each { it.destroyForcibly() }
+            }
+        }, (timeoutMinutes * 60_000).longValue())
+    }
+    doLast {
+        watchdog?.cancel()
+    }
 }
 
 tasks.named('check') {
