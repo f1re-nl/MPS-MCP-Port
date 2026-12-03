@@ -277,17 +277,11 @@
       <concept id="8064396509828172209" name="jetbrains.mps.baseLanguage.structure.UnaryMinus" flags="nn" index="1ZRNhn" />
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi">
       <concept id="361130699826193249" name="jetbrains.mps.lang.modelapi.structure.ModulePointer" flags="ng" index="1dCxOk">
@@ -11621,9 +11615,39 @@
     <property role="3GE5qa" value="server" />
     <node concept="3Tm1VV" id="1UKsNUTZVgo" role="1B3o_S" />
     <node concept="3UR2Jj" id="1UKsNUTZVk3" role="lGtFl">
-      <node concept="TZ5HA" id="1UKsNUTZVkf" role="TZ5H$">
-        <node concept="1dT_AC" id="1UKsNUTZVkg" role="1dT_Ay">
-          <property role="1dT_AB" value="Test doubles for the transport layer of the F1re MCP server." />
+      <node concept="1PaTwC" id="WEXeCuaMPl" role="1Vez_I">
+        <node concept="3oM_SD" id="WEXeCuaMPm" role="1PaTwD">
+          <property role="3oM_SC" value="Test" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPn" role="1PaTwD">
+          <property role="3oM_SC" value="doubles" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPo" role="1PaTwD">
+          <property role="3oM_SC" value="for" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPp" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPq" role="1PaTwD">
+          <property role="3oM_SC" value="transport" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPr" role="1PaTwD">
+          <property role="3oM_SC" value="layer" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPs" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPt" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPu" role="1PaTwD">
+          <property role="3oM_SC" value="F1re" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPv" role="1PaTwD">
+          <property role="3oM_SC" value="MCP" />
+        </node>
+        <node concept="3oM_SD" id="WEXeCuaMPw" role="1PaTwD">
+          <property role="3oM_SC" value="server." />
         </node>
       </node>
     </node>
@@ -11854,9 +11878,60 @@
         <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
       </node>
       <node concept="P$JXv" id="1UKsNUTZVk2" role="lGtFl">
-        <node concept="TZ5HA" id="1UKsNUTZVkh" role="TZ5H$">
-          <node concept="1dT_AC" id="1UKsNUTZVki" role="1dT_Ay">
-            <property role="1dT_AB" value="Starts a session on provider the way the SDK does and returns the transport that session would use." />
+        <node concept="1PaTwC" id="WEXeCuaMQd" role="1Vez_I">
+          <node concept="3oM_SD" id="WEXeCuaMQe" role="1PaTwD">
+            <property role="3oM_SC" value="Starts" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQf" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQg" role="1PaTwD">
+            <property role="3oM_SC" value="session" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQh" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQi" role="1PaTwD">
+            <property role="3oM_SC" value="provider" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQj" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQk" role="1PaTwD">
+            <property role="3oM_SC" value="way" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQl" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQm" role="1PaTwD">
+            <property role="3oM_SC" value="SDK" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQn" role="1PaTwD">
+            <property role="3oM_SC" value="does" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQo" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQp" role="1PaTwD">
+            <property role="3oM_SC" value="returns" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQq" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQr" role="1PaTwD">
+            <property role="3oM_SC" value="transport" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQs" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQt" role="1PaTwD">
+            <property role="3oM_SC" value="session" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQu" role="1PaTwD">
+            <property role="3oM_SC" value="would" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQv" role="1PaTwD">
+            <property role="3oM_SC" value="use." />
           </node>
         </node>
       </node>
@@ -11869,9 +11944,51 @@
         <ref role="3uigEE" to="ohr7:~McpServerTransportProvider" resolve="McpServerTransportProvider" />
       </node>
       <node concept="3UR2Jj" id="1UKsNUTZVh_" role="lGtFl">
-        <node concept="TZ5HA" id="1UKsNUTZVkj" role="TZ5H$">
-          <node concept="1dT_AC" id="1UKsNUTZVkk" role="1dT_Ay">
-            <property role="1dT_AB" value="Records the session factory the wrapper installs and counts the calls passed through to it." />
+        <node concept="1PaTwC" id="WEXeCuaMPx" role="1Vez_I">
+          <node concept="3oM_SD" id="WEXeCuaMPy" role="1PaTwD">
+            <property role="3oM_SC" value="Records" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPz" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMP$" role="1PaTwD">
+            <property role="3oM_SC" value="session" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMP_" role="1PaTwD">
+            <property role="3oM_SC" value="factory" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPA" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPB" role="1PaTwD">
+            <property role="3oM_SC" value="wrapper" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPC" role="1PaTwD">
+            <property role="3oM_SC" value="installs" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPD" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPE" role="1PaTwD">
+            <property role="3oM_SC" value="counts" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPF" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPG" role="1PaTwD">
+            <property role="3oM_SC" value="calls" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPH" role="1PaTwD">
+            <property role="3oM_SC" value="passed" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPI" role="1PaTwD">
+            <property role="3oM_SC" value="through" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPJ" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPK" role="1PaTwD">
+            <property role="3oM_SC" value="it." />
           </node>
         </node>
       </node>
@@ -12051,9 +12168,42 @@
         <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
       </node>
       <node concept="3UR2Jj" id="1UKsNUTZVj7" role="lGtFl">
-        <node concept="TZ5HA" id="1UKsNUTZVkl" role="TZ5H$">
-          <node concept="1dT_AC" id="1UKsNUTZVkm" role="1dT_Ay">
-            <property role="1dT_AB" value="A session transport whose sends fail failuresLeft times with failureMessage before succeeding." />
+        <node concept="1PaTwC" id="WEXeCuaMPL" role="1Vez_I">
+          <node concept="3oM_SD" id="WEXeCuaMPM" role="1PaTwD">
+            <property role="3oM_SC" value="A" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPN" role="1PaTwD">
+            <property role="3oM_SC" value="session" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPO" role="1PaTwD">
+            <property role="3oM_SC" value="transport" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPP" role="1PaTwD">
+            <property role="3oM_SC" value="whose" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPQ" role="1PaTwD">
+            <property role="3oM_SC" value="sends" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPR" role="1PaTwD">
+            <property role="3oM_SC" value="fail" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPS" role="1PaTwD">
+            <property role="3oM_SC" value="failuresLeft" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPT" role="1PaTwD">
+            <property role="3oM_SC" value="times" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPU" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPV" role="1PaTwD">
+            <property role="3oM_SC" value="failureMessage" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPW" role="1PaTwD">
+            <property role="3oM_SC" value="before" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMPX" role="1PaTwD">
+            <property role="3oM_SC" value="succeeding." />
           </node>
         </node>
       </node>
@@ -12321,9 +12471,66 @@
       <node concept="3Tm1VV" id="1UKsNUU274i" role="1B3o_S" />
       <node concept="3cqZAl" id="1UKsNUU274j" role="3clF45" />
       <node concept="P$JXv" id="1UKsNUU274k" role="lGtFl">
-        <node concept="TZ5HA" id="1UKsNUU2784" role="TZ5H$">
-          <node concept="1dT_AC" id="1UKsNUU2785" role="1dT_Ay">
-            <property role="1dT_AB" value="Starts the F1re MCP server for the first open project if it is not running, as a project open would." />
+        <node concept="1PaTwC" id="WEXeCuaMQw" role="1Vez_I">
+          <node concept="3oM_SD" id="WEXeCuaMQx" role="1PaTwD">
+            <property role="3oM_SC" value="Starts" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQy" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQz" role="1PaTwD">
+            <property role="3oM_SC" value="F1re" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ$" role="1PaTwD">
+            <property role="3oM_SC" value="MCP" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ_" role="1PaTwD">
+            <property role="3oM_SC" value="server" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQA" role="1PaTwD">
+            <property role="3oM_SC" value="for" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQB" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQC" role="1PaTwD">
+            <property role="3oM_SC" value="first" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQD" role="1PaTwD">
+            <property role="3oM_SC" value="open" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQE" role="1PaTwD">
+            <property role="3oM_SC" value="project" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQF" role="1PaTwD">
+            <property role="3oM_SC" value="if" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQG" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQH" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQI" role="1PaTwD">
+            <property role="3oM_SC" value="not" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQJ" role="1PaTwD">
+            <property role="3oM_SC" value="running," />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQK" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQL" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQM" role="1PaTwD">
+            <property role="3oM_SC" value="project" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQN" role="1PaTwD">
+            <property role="3oM_SC" value="open" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQO" role="1PaTwD">
+            <property role="3oM_SC" value="would." />
           </node>
         </node>
       </node>
@@ -12333,9 +12540,48 @@
       <property role="TrG5h" value="McpTestClient" />
       <node concept="3Tm1VV" id="1UKsNUU274m" role="1B3o_S" />
       <node concept="3UR2Jj" id="1UKsNUU2783" role="lGtFl">
-        <node concept="TZ5HA" id="1UKsNUU2786" role="TZ5H$">
-          <node concept="1dT_AC" id="1UKsNUU2787" role="1dT_Ay">
-            <property role="1dT_AB" value="A minimal MCP client on the server's loopback port: one JSON-RPC message per line." />
+        <node concept="1PaTwC" id="WEXeCuaMPY" role="1Vez_I">
+          <node concept="3oM_SD" id="WEXeCuaMPZ" role="1PaTwD">
+            <property role="3oM_SC" value="A" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ0" role="1PaTwD">
+            <property role="3oM_SC" value="minimal" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ1" role="1PaTwD">
+            <property role="3oM_SC" value="MCP" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ2" role="1PaTwD">
+            <property role="3oM_SC" value="client" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ3" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ4" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ5" role="1PaTwD">
+            <property role="3oM_SC" value="server's" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ6" role="1PaTwD">
+            <property role="3oM_SC" value="loopback" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ7" role="1PaTwD">
+            <property role="3oM_SC" value="port:" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ8" role="1PaTwD">
+            <property role="3oM_SC" value="one" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQ9" role="1PaTwD">
+            <property role="3oM_SC" value="JSON-RPC" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQa" role="1PaTwD">
+            <property role="3oM_SC" value="message" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQb" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="WEXeCuaMQc" role="1PaTwD">
+            <property role="3oM_SC" value="line." />
           </node>
         </node>
       </node>
@@ -12655,9 +12901,48 @@
           <ref role="3uigEE" to="x0b9:~JsonNode" resolve="JsonNode" />
         </node>
         <node concept="P$JXv" id="1UKsNUU276b" role="lGtFl">
-          <node concept="TZ5HA" id="1UKsNUU2788" role="TZ5H$">
-            <node concept="1dT_AC" id="1UKsNUU2789" role="1dT_Ay">
-              <property role="1dT_AB" value="The next message from the server, or null when the server closed the connection." />
+          <node concept="1PaTwC" id="WEXeCuaMQP" role="1Vez_I">
+            <node concept="3oM_SD" id="WEXeCuaMQQ" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQR" role="1PaTwD">
+              <property role="3oM_SC" value="next" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQS" role="1PaTwD">
+              <property role="3oM_SC" value="message" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQT" role="1PaTwD">
+              <property role="3oM_SC" value="from" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQU" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQV" role="1PaTwD">
+              <property role="3oM_SC" value="server," />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQW" role="1PaTwD">
+              <property role="3oM_SC" value="or" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQX" role="1PaTwD">
+              <property role="3oM_SC" value="null" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQY" role="1PaTwD">
+              <property role="3oM_SC" value="when" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMQZ" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR0" role="1PaTwD">
+              <property role="3oM_SC" value="server" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR1" role="1PaTwD">
+              <property role="3oM_SC" value="closed" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR2" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR3" role="1PaTwD">
+              <property role="3oM_SC" value="connection." />
             </node>
           </node>
         </node>
@@ -12779,9 +13064,51 @@
           <ref role="3uigEE" to="x0b9:~JsonNode" resolve="JsonNode" />
         </node>
         <node concept="P$JXv" id="1UKsNUU276R" role="lGtFl">
-          <node concept="TZ5HA" id="1UKsNUU278a" role="TZ5H$">
-            <node concept="1dT_AC" id="1UKsNUU278b" role="1dT_Ay">
-              <property role="1dT_AB" value="Sends a request and returns its response, skipping notifications; fails if the connection ends first." />
+          <node concept="1PaTwC" id="WEXeCuaMR4" role="1Vez_I">
+            <node concept="3oM_SD" id="WEXeCuaMR5" role="1PaTwD">
+              <property role="3oM_SC" value="Sends" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR6" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR7" role="1PaTwD">
+              <property role="3oM_SC" value="request" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR8" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR9" role="1PaTwD">
+              <property role="3oM_SC" value="returns" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRa" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRb" role="1PaTwD">
+              <property role="3oM_SC" value="response," />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRc" role="1PaTwD">
+              <property role="3oM_SC" value="skipping" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRd" role="1PaTwD">
+              <property role="3oM_SC" value="notifications;" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRe" role="1PaTwD">
+              <property role="3oM_SC" value="fails" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRf" role="1PaTwD">
+              <property role="3oM_SC" value="if" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRg" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRh" role="1PaTwD">
+              <property role="3oM_SC" value="connection" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRi" role="1PaTwD">
+              <property role="3oM_SC" value="ends" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRj" role="1PaTwD">
+              <property role="3oM_SC" value="first." />
             </node>
           </node>
         </node>
@@ -12921,9 +13248,57 @@
         <node concept="3Tm1VV" id="1UKsNUU277L" role="1B3o_S" />
         <node concept="10P_77" id="1UKsNUU277M" role="3clF45" />
         <node concept="P$JXv" id="1UKsNUU277N" role="lGtFl">
-          <node concept="TZ5HA" id="1UKsNUU278c" role="TZ5H$">
-            <node concept="1dT_AC" id="1UKsNUU278d" role="1dT_Ay">
-              <property role="1dT_AB" value="True when the server ends the connection within the socket timeout, skipping any messages it still sends." />
+          <node concept="1PaTwC" id="WEXeCuaMRk" role="1Vez_I">
+            <node concept="3oM_SD" id="WEXeCuaMRl" role="1PaTwD">
+              <property role="3oM_SC" value="True" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRm" role="1PaTwD">
+              <property role="3oM_SC" value="when" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRn" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRo" role="1PaTwD">
+              <property role="3oM_SC" value="server" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRp" role="1PaTwD">
+              <property role="3oM_SC" value="ends" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRq" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRr" role="1PaTwD">
+              <property role="3oM_SC" value="connection" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRs" role="1PaTwD">
+              <property role="3oM_SC" value="within" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRt" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRu" role="1PaTwD">
+              <property role="3oM_SC" value="socket" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRv" role="1PaTwD">
+              <property role="3oM_SC" value="timeout," />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRw" role="1PaTwD">
+              <property role="3oM_SC" value="skipping" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRx" role="1PaTwD">
+              <property role="3oM_SC" value="any" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRy" role="1PaTwD">
+              <property role="3oM_SC" value="messages" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMRz" role="1PaTwD">
+              <property role="3oM_SC" value="it" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR$" role="1PaTwD">
+              <property role="3oM_SC" value="still" />
+            </node>
+            <node concept="3oM_SD" id="WEXeCuaMR_" role="1PaTwD">
+              <property role="3oM_SC" value="sends." />
             </node>
           </node>
         </node>

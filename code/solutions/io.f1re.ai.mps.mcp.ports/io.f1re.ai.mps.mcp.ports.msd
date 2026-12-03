@@ -23,7 +23,6 @@
     <dependency reexport="false">efa15875-34f2-441b-8b63-48ada5190388(io.f1re.ai.mps.mcp)</dependency>
     <dependency reexport="false">ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)</dependency>
     <dependency reexport="false">5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.utils)</dependency>
-    <dependency reexport="false">d44dab97-aaac-44cb-9745-8a14db674c03(jetbrains.mps.baseLanguage.tuples.runtime)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
