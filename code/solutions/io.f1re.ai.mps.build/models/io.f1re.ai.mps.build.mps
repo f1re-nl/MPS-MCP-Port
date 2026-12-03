@@ -39,6 +39,10 @@
         <reference id="5617550519002745380" name="script" index="1l3spb" />
         <child id="4129895186893471026" name="artifacts" index="2JcizS" />
       </concept>
+      <concept id="927724900262033858" name="jetbrains.mps.build.structure.BuildSource_JavaOptions" flags="ng" index="2_Ic$z">
+        <property id="927724900262033861" name="generateDebugInfo" index="2_Ic$$" />
+        <property id="6998860900671147996" name="javaLevel" index="TZNOO" />
+      </concept>
       <concept id="4380385936562003279" name="jetbrains.mps.build.structure.BuildString" flags="ng" index="NbPM2">
         <child id="4903714810883783243" name="parts" index="3MwsjC" />
       </concept>
@@ -765,14 +769,6 @@
       </node>
     </node>
     <node concept="1gjT0q" id="1UKsNUVvQoW" role="10PD9s" />
-    <node concept="398rNT" id="6_T7vhV9_c4" role="1l3spd">
-      <property role="TrG5h" value="mps.macro.mcp-port.home" />
-      <node concept="55IIr" id="6_T7vhV9_c5" role="398pKh">
-        <node concept="2Ry0Ak" id="6_T7vhV9_c6" role="iGT6I">
-          <property role="2Ry0Am" value="." />
-        </node>
-      </node>
-    </node>
     <node concept="2G$12M" id="1UKsNUVvQp0" role="3989C9">
       <property role="TrG5h" value="MpsMcpBackportTests" />
       <node concept="1E1JtA" id="1UKsNUVvQp1" role="2G$12L">
@@ -896,6 +892,18 @@
       <node concept="22LTRM" id="1UKsNUVw3Gs" role="22LTRK">
         <ref role="22LTRN" node="1UKsNUVvQp1" resolve="io.f1re.ai.mps.mcp.tests" />
       </node>
+    </node>
+    <node concept="398rNT" id="6_T7vhV9_c4" role="1l3spd">
+      <property role="TrG5h" value="mps.macro.mcp-port.home" />
+      <node concept="55IIr" id="6_T7vhV9_c5" role="398pKh">
+        <node concept="2Ry0Ak" id="6_T7vhV9_c6" role="iGT6I">
+          <property role="2Ry0Am" value="." />
+        </node>
+      </node>
+    </node>
+    <node concept="2_Ic$z" id="YFJnk5ceIJ" role="3989C9">
+      <property role="2_Ic$$" value="true" />
+      <property role="TZNOO" value="17" />
     </node>
   </node>
 </model>
