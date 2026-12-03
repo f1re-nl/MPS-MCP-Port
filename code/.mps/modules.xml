@@ -7,6 +7,7 @@
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.stubs/io.f1re.ai.mps.mcp.stubs.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.tests.helper/io.f1re.ai.mps.mcp.tests.helper.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.tests/io.f1re.ai.mps.mcp.tests.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.utils/io.f1re.ai.mps.mcp.utils.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp/io.f1re.ai.mps.mcp.msd" folder="" />
     </projectModules>
   </component>
