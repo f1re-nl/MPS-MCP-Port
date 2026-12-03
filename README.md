@@ -33,7 +33,10 @@ only build setting that differs between branches. Pushing a tag `v<mpsVersion>.<
 (for example `v2024.1.6.1`) runs the tests and publishes the plugin zip to GitHub Packages as
 `io.f1re.ai.mps:mcp-server:<mpsVersion>.<n>@zip`; the build rejects a tag that does not start with
 the branch's `mpsVersion`. The zip holds the `MpsMcpBackport`
-plugin folder, including `scripts/mcp-bridge.js`.
+plugin folder, including `scripts/mcp-bridge.js` and the build solution `io.f1re.ai.mps.build`
+(under `languages/build`). With that solution on the MPS library path, a downstream build script
+can declare a dependency on the `mpsMcpBackportPlugin` build project and reference its plugin and
+modules.
 
 GitHub Packages needs a token even to download. Each user creates their own classic personal access
 token with the `read:packages` scope and puts it in `~/.gradle/gradle.properties` as `gpr.user`
@@ -69,7 +72,11 @@ tasks.register('resolveMcpServer', Sync) {
 
 - io.f1re.ai.mps.build
 
-Build solution
+Build solution: the `mpsMcpBackportPlugin` build script (`code/build.xml`), packaged into the plugin
+
+- io.f1re.ai.mps.build.allScripts
+
+Bootstrap build script (`code/build-allScripts.xml`): generates io.f1re.ai.mps.build and packages it
 
 - io.f1re.ai.mps.mcp
 

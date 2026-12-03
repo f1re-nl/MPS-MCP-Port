@@ -11,6 +11,10 @@
  * |
  * -> generate
  * |
+ * -> exportAllScripts
+ * |
+ * -> buildScripts
+ * |
  * -> exportBuildScript
  * |
  * -> packagePlugins
@@ -49,17 +53,14 @@ ext {
     mpsHomeDir = file("$buildDir/mps")
     artifactsDir = file("$buildDir/artifacts")
 
-    // Only io.f1re.ai.mps.build needs to go through the lightweight
-    // de.itemis.mps.gradle "generate" task - just enough to produce the
-    // f1reMcpPlugins Ant script. Everything that uses the project's own
-    // custom languages (io.f1re.ai.mps.mcp, and the languages themselves)
-    // is generated and compiled by that Ant script instead, since it drives
-    // MPS's real backend (which sequences languages before their consumers
-    // correctly) rather than this lightweight harness (which doesn't).
+    // The lightweight "generate" task only bootstraps build-allScripts.xml,
+    // which generates and packages the build solution (and so build.xml).
+    // Everything else goes through the Ant scripts, which use MPS's real
+    // backend and order languages before their consumers.
     languageModules = [
     ]
     solutionModules = [
-    'io.f1re.ai.mps.build',
+    'io.f1re.ai.mps.build.allScripts',
     ]
 }
 
@@ -115,15 +116,38 @@ tasks.register('generate', MpsGenerate) {
     }
 }
 
-tasks.register('exportBuildScript', Copy) {
+def exportScript(Copy task, String sourceGenDir, String scriptName) {
+    def scripts = fileTree(sourceGenDir) { include '*.xml' }
+    task.from(scripts)
+    task.into 'code'
+    task.rename { scriptName }
+    task.doFirst {
+        if (scripts.files.size() != 1) {
+            throw new GradleException("Expected exactly one generated build script in ${sourceGenDir}, found ${scripts.files*.name}")
+        }
+    }
+}
+
+tasks.register('exportAllScripts', Copy) {
     dependsOn generate
+    description = 'Copies the generated allScripts Ant script into the MPS project root'
+    exportScript(it, 'code/solutions/io.f1re.ai.mps.build.allScripts/source_gen/io/f1re/ai/mps/build/allScripts', 'build-allScripts.xml')
+}
+
+tasks.register('buildScripts', RunAntScript) {
+    dependsOn exportAllScripts
+    description = 'Runs build-allScripts.xml: generates the io.f1re.ai.mps.build solution and packages it for the plugin'
+    script = file('code/build-allScripts.xml')
+    targets = ['generate', 'build']
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+}
+
+tasks.register('exportBuildScript', Copy) {
+    dependsOn buildScripts
     description = 'Copies the generated Ant build script into the MPS project root'
-    from 'code/solutions/io.f1re.ai.mps.build/source_gen/io/f1re/ai/mps/build/f1reMcpPlugins.xml'
-    into 'code'
     // packagePlugins runs code/build.xml, so the exported script has to
-    // land under that name -- without the rename it was copied as f1reMcpPlugins.xml
-    // and the Ant run silently used a stale, hand-copied build.xml instead.
-    rename { 'build.xml' }
+    // land under that name.
+    exportScript(it, 'code/solutions/io.f1re.ai.mps.build/source_gen/io/f1re/ai/mps/build', 'build.xml')
 }
 
 // The ports module loads skills/ and templates/ from its jar root, but the
@@ -213,13 +237,14 @@ tasks.named('check') {
     dependsOn testMps
 }
 
-// The build script lays the plugin out as a folder; this zips it.
 def pluginLayoutDir = file('code/build/artifacts/mpsMcpBackportPlugin')
+def buildScriptsLayoutDir = file('code/build/artifacts/io.f1re.ai.mps.build.allScripts')
 
 tasks.register('zipPlugin', Zip) {
-    dependsOn packagePlugins
+    dependsOn packagePlugins, buildScripts
     description = 'Zips the MpsMcpBackport plugin folder into mpsMcpBackport.zip'
     from(pluginLayoutDir) { include 'MpsMcpBackport/**' }
+    from(buildScriptsLayoutDir) { include 'MpsMcpBackport/**' }
     // The relay Windows MCP clients connect through.
     from('scripts') {
         include 'mcp-bridge.js'
