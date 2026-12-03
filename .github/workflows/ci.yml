@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: jetbrains
-          java-version: '21'
+          java-version: '17'
 
       - name: Test the MCP bridge
         run: cd $GITHUB_WORKSPACE && node --test "scripts/test/*.test.js"
