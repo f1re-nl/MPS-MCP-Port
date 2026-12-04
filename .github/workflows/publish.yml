@@ -26,6 +26,8 @@ jobs:
         with:
           distribution: jetbrains
           java-version: '17'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Test the MCP bridge
         run: node --test "scripts/test/*.test.js"
