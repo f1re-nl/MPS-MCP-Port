@@ -774,6 +774,14 @@
       </node>
     </node>
     <node concept="1gjT0q" id="1UKsNUVvQoW" role="10PD9s" />
+    <node concept="398rNT" id="6_T7vhV9_c4" role="1l3spd">
+      <property role="TrG5h" value="mps.macro.mcp-port.home" />
+      <node concept="55IIr" id="6_T7vhV9_c5" role="398pKh">
+        <node concept="2Ry0Ak" id="6_T7vhV9_c6" role="iGT6I">
+          <property role="2Ry0Am" value="." />
+        </node>
+      </node>
+    </node>
     <node concept="2G$12M" id="1UKsNUVvQp0" role="3989C9">
       <property role="TrG5h" value="MpsMcpBackportTests" />
       <node concept="1E1JtA" id="1UKsNUVvQp1" role="2G$12L">
@@ -896,14 +904,6 @@
       </node>
       <node concept="22LTRM" id="1UKsNUVw3Gs" role="22LTRK">
         <ref role="22LTRN" node="1UKsNUVvQp1" resolve="io.f1re.ai.mps.mcp.tests" />
-      </node>
-    </node>
-    <node concept="398rNT" id="6_T7vhV9_c4" role="1l3spd">
-      <property role="TrG5h" value="mps.macro.mcp-port.home" />
-      <node concept="55IIr" id="6_T7vhV9_c5" role="398pKh">
-        <node concept="2Ry0Ak" id="6_T7vhV9_c6" role="iGT6I">
-          <property role="2Ry0Am" value="." />
-        </node>
       </node>
     </node>
     <node concept="2_Ic$z" id="YFJnk5ceIJ" role="3989C9">
