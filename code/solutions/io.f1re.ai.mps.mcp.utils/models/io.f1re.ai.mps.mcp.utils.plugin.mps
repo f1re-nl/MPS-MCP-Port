@@ -376,6 +376,10 @@
       <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
         <child id="540871147943773366" name="argument" index="25WWJ7" />
       </concept>
+      <concept id="1226511727824" name="jetbrains.mps.baseLanguage.collections.structure.SetType" flags="in" index="2hMVRd">
+        <child id="1226511765987" name="elementType" index="2hN53Y" />
+      </concept>
+      <concept id="1226516258405" name="jetbrains.mps.baseLanguage.collections.structure.HashSetCreator" flags="nn" index="2i4dXS" />
       <concept id="1151688443754" name="jetbrains.mps.baseLanguage.collections.structure.ListType" flags="in" index="_YKpA">
         <child id="1151688676805" name="elementType" index="_ZDj9" />
       </concept>
@@ -391,10 +395,12 @@
       <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
         <child id="1237721435808" name="initValue" index="HW$Y0" />
         <child id="1237721435807" name="elementType" index="HW$YZ" />
+        <child id="1237731803878" name="copyFrom" index="I$8f6" />
       </concept>
       <concept id="1227008614712" name="jetbrains.mps.baseLanguage.collections.structure.LinkedListCreator" flags="nn" index="2Jqq0_" />
       <concept id="1227022179634" name="jetbrains.mps.baseLanguage.collections.structure.AddLastElementOperation" flags="nn" index="2Ke9KJ" />
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
+      <concept id="1160666733551" name="jetbrains.mps.baseLanguage.collections.structure.AddAllElementsOperation" flags="nn" index="X8dFx" />
       <concept id="1197683403723" name="jetbrains.mps.baseLanguage.collections.structure.MapType" flags="in" index="3rvAFt">
         <child id="1197683466920" name="keyType" index="3rvQeY" />
         <child id="1197683475734" name="valueType" index="3rvSg0" />
@@ -9258,6 +9264,322 @@
       <node concept="37vLTG" id="1nDQJ8o_JUr" role="3clF46">
         <property role="TrG5h" value="node" />
         <node concept="3Tqbb2" id="1nDQJ8o_JUq" role="1tU5fm" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="5izcz_k0meo" role="jymVt" />
+    <node concept="2YIFZL" id="5izcz_jZw9L" role="jymVt">
+      <property role="TrG5h" value="visibleLanguages" />
+      <node concept="3Tm1VV" id="5izcz_jZw9P" role="1B3o_S" />
+      <node concept="2hMVRd" id="5izcz_jZw9Q" role="3clF45">
+        <node concept="3uibUv" id="5izcz_jZw9S" role="2hN53Y">
+          <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="5izcz_jZw9T" role="3clF46">
+        <property role="TrG5h" value="model" />
+        <node concept="3uibUv" id="5izcz_jZw9V" role="1tU5fm">
+          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+        </node>
+      </node>
+      <node concept="3clFbS" id="5izcz_jZw9W" role="3clF47">
+        <node concept="3cpWs8" id="5izcz_jZw9X" role="3cqZAp">
+          <node concept="3cpWsn" id="5izcz_jZwa0" role="3cpWs9">
+            <property role="TrG5h" value="repo" />
+            <node concept="3uibUv" id="5izcz_jZwa2" role="1tU5fm">
+              <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
+            </node>
+            <node concept="2OqwBi" id="5izcz_jZwa3" role="33vP2m">
+              <node concept="37vLTw" id="5izcz_jZwa6" role="2Oq$k0">
+                <ref role="3cqZAo" node="5izcz_jZw9T" resolve="model" />
+              </node>
+              <node concept="liA8E" id="5izcz_jZwa7" role="2OqNvi">
+                <ref role="37wK5l" to="mhbf:~SModel.getRepository()" resolve="getRepository" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5izcz_jZwa8" role="3cqZAp">
+          <node concept="3cpWsn" id="5izcz_jZwab" role="3cpWs9">
+            <property role="TrG5h" value="registry" />
+            <node concept="3uibUv" id="5izcz_jZwad" role="1tU5fm">
+              <ref role="3uigEE" to="vndm:~LanguageRegistry" resolve="LanguageRegistry" />
+            </node>
+            <node concept="2YIFZM" id="5izcz_jZwae" role="33vP2m">
+              <ref role="1Pybhc" to="vndm:~LanguageRegistry" resolve="LanguageRegistry" />
+              <ref role="37wK5l" to="vndm:~LanguageRegistry.getInstance(org.jetbrains.mps.openapi.module.SRepository)" resolve="getInstance" />
+              <node concept="37vLTw" id="5izcz_jZwaf" role="37wK5m">
+                <ref role="3cqZAo" node="5izcz_jZwa0" resolve="repo" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5izcz_jZwag" role="3cqZAp">
+          <node concept="3cpWsn" id="5izcz_jZwaj" role="3cpWs9">
+            <property role="TrG5h" value="used" />
+            <node concept="2hMVRd" id="5izcz_jZwal" role="1tU5fm">
+              <node concept="3uibUv" id="5izcz_jZwan" role="2hN53Y">
+                <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="5izcz_jZwao" role="33vP2m">
+              <node concept="2i4dXS" id="5izcz_jZwaq" role="2ShVmc">
+                <node concept="3uibUv" id="5izcz_jZwar" role="HW$YZ">
+                  <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+                </node>
+                <node concept="2OqwBi" id="5izcz_jZwas" role="I$8f6">
+                  <node concept="2ShNRf" id="5izcz_jZwav" role="2Oq$k0">
+                    <node concept="1pGfFk" id="5izcz_jZwax" role="2ShVmc">
+                      <property role="373rjd" value="true" />
+                      <ref role="37wK5l" to="w1kc:~ModelDependencyResolver.&lt;init&gt;(jetbrains.mps.smodel.language.LanguageRegistry,org.jetbrains.mps.openapi.module.SRepository)" resolve="ModelDependencyResolver" />
+                      <node concept="37vLTw" id="5izcz_jZway" role="37wK5m">
+                        <ref role="3cqZAo" node="5izcz_jZwab" resolve="registry" />
+                      </node>
+                      <node concept="37vLTw" id="5izcz_jZwaz" role="37wK5m">
+                        <ref role="3cqZAo" node="5izcz_jZwa0" resolve="repo" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5izcz_jZwa$" role="2OqNvi">
+                    <ref role="37wK5l" to="w1kc:~ModelDependencyResolver.usedLanguages(org.jetbrains.mps.openapi.model.SModel)" resolve="usedLanguages" />
+                    <node concept="37vLTw" id="5izcz_jZwa_" role="37wK5m">
+                      <ref role="3cqZAo" node="5izcz_jZw9T" resolve="model" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="5izcz_jZwaA" role="3cqZAp">
+          <node concept="3cpWsn" id="5izcz_jZwaD" role="3cpWs9">
+            <property role="TrG5h" value="visible" />
+            <node concept="2hMVRd" id="5izcz_jZwaF" role="1tU5fm">
+              <node concept="3uibUv" id="5izcz_jZwaH" role="2hN53Y">
+                <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+              </node>
+            </node>
+            <node concept="2ShNRf" id="5izcz_jZwaI" role="33vP2m">
+              <node concept="2i4dXS" id="5izcz_jZwaK" role="2ShVmc">
+                <node concept="3uibUv" id="5izcz_jZwaL" role="HW$YZ">
+                  <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+                </node>
+                <node concept="37vLTw" id="5izcz_jZwaM" role="I$8f6">
+                  <ref role="3cqZAo" node="5izcz_jZwaj" resolve="used" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="5izcz_jZwaN" role="3cqZAp" />
+        <node concept="3cpWs8" id="5izcz_jZwaO" role="3cqZAp">
+          <node concept="3cpWsn" id="5izcz_jZwaR" role="3cpWs9">
+            <property role="TrG5h" value="hierarchy" />
+            <node concept="3uibUv" id="5izcz_jZwaT" role="1tU5fm">
+              <ref role="3uigEE" to="w1kc:~SLanguageHierarchy" resolve="SLanguageHierarchy" />
+            </node>
+            <node concept="2ShNRf" id="5izcz_jZwaU" role="33vP2m">
+              <node concept="1pGfFk" id="5izcz_jZwaW" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="w1kc:~SLanguageHierarchy.&lt;init&gt;(jetbrains.mps.smodel.language.LanguageRegistry,java.util.Collection)" resolve="SLanguageHierarchy" />
+                <node concept="37vLTw" id="5izcz_jZwaX" role="37wK5m">
+                  <ref role="3cqZAo" node="5izcz_jZwab" resolve="registry" />
+                </node>
+                <node concept="37vLTw" id="5izcz_jZwaY" role="37wK5m">
+                  <ref role="3cqZAo" node="5izcz_jZwaj" resolve="used" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5izcz_jZwaZ" role="3cqZAp">
+          <node concept="2OqwBi" id="5izcz_jZwb1" role="3clFbG">
+            <node concept="37vLTw" id="5izcz_jZwb4" role="2Oq$k0">
+              <ref role="3cqZAo" node="5izcz_jZwaD" resolve="visible" />
+            </node>
+            <node concept="X8dFx" id="5izcz_jZwb5" role="2OqNvi">
+              <node concept="2OqwBi" id="5izcz_jZwb7" role="25WWJ7">
+                <node concept="37vLTw" id="5izcz_jZwba" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5izcz_jZwaR" resolve="hierarchy" />
+                </node>
+                <node concept="liA8E" id="5izcz_jZwbb" role="2OqNvi">
+                  <ref role="37wK5l" to="w1kc:~SLanguageHierarchy.getExtended()" resolve="getExtended" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5izcz_jZwbc" role="3cqZAp">
+          <node concept="2OqwBi" id="5izcz_jZwbe" role="3clFbG">
+            <node concept="37vLTw" id="5izcz_jZwbh" role="2Oq$k0">
+              <ref role="3cqZAo" node="5izcz_jZwaD" resolve="visible" />
+            </node>
+            <node concept="X8dFx" id="5izcz_jZwbi" role="2OqNvi">
+              <node concept="2OqwBi" id="5izcz_jZwbk" role="25WWJ7">
+                <node concept="37vLTw" id="5izcz_jZwbn" role="2Oq$k0">
+                  <ref role="3cqZAo" node="5izcz_jZwaR" resolve="hierarchy" />
+                </node>
+                <node concept="liA8E" id="5izcz_jZwbo" role="2OqNvi">
+                  <ref role="37wK5l" to="w1kc:~SLanguageHierarchy.getAggregated()" resolve="getAggregated" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="5izcz_jZwbp" role="3cqZAp" />
+        <node concept="3SKdUt" id="5izcz_jZwbq" role="3cqZAp">
+          <node concept="1PaTwC" id="5izcz_jZwbu" role="1aUNEU">
+            <node concept="3oM_SD" id="5izcz_jZwbw" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbx" role="1PaTwD">
+              <property role="3oM_SC" value="runtime" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwby" role="1PaTwD">
+              <property role="3oM_SC" value="hierarchy" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbz" role="1PaTwD">
+              <property role="3oM_SC" value="skips" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwb$" role="1PaTwD">
+              <property role="3oM_SC" value="languages" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwb_" role="1PaTwD">
+              <property role="3oM_SC" value="without" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbA" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbB" role="1PaTwD">
+              <property role="3oM_SC" value="deployed" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbC" role="1PaTwD">
+              <property role="3oM_SC" value="runtime." />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbD" role="1PaTwD">
+              <property role="3oM_SC" value="The" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbE" role="1PaTwD">
+              <property role="3oM_SC" value="source" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbF" role="1PaTwD">
+              <property role="3oM_SC" value="modules'" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbG" role="1PaTwD">
+              <property role="3oM_SC" value="extends" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbH" role="1PaTwD">
+              <property role="3oM_SC" value="closure" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbI" role="1PaTwD">
+              <property role="3oM_SC" value="covers" />
+            </node>
+            <node concept="3oM_SD" id="5izcz_jZwbJ" role="1PaTwD">
+              <property role="3oM_SC" value="them." />
+            </node>
+          </node>
+        </node>
+        <node concept="2Gpval" id="5izcz_jZwbK" role="3cqZAp">
+          <node concept="2GrKxI" id="5izcz_jZwbO" role="2Gsz3X">
+            <property role="TrG5h" value="l" />
+          </node>
+          <node concept="37vLTw" id="5izcz_jZwbP" role="2GsD0m">
+            <ref role="3cqZAo" node="5izcz_jZwaj" resolve="used" />
+          </node>
+          <node concept="3clFbS" id="5izcz_jZwbQ" role="2LFqv$">
+            <node concept="3cpWs8" id="5izcz_jZwbR" role="3cqZAp">
+              <node concept="3cpWsn" id="5izcz_jZwbU" role="3cpWs9">
+                <property role="TrG5h" value="module" />
+                <node concept="3uibUv" id="5izcz_jZwbW" role="1tU5fm">
+                  <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
+                </node>
+                <node concept="2OqwBi" id="5izcz_jZwbX" role="33vP2m">
+                  <node concept="2OqwBi" id="5izcz_jZwc0" role="2Oq$k0">
+                    <node concept="2GrUjf" id="5izcz_jZwc3" role="2Oq$k0">
+                      <ref role="2Gs0qQ" node="5izcz_jZwbO" resolve="l" />
+                    </node>
+                    <node concept="liA8E" id="5izcz_jZwc4" role="2OqNvi">
+                      <ref role="37wK5l" to="c17a:~SLanguage.getSourceModuleReference()" resolve="getSourceModuleReference" />
+                    </node>
+                  </node>
+                  <node concept="liA8E" id="5izcz_jZwc5" role="2OqNvi">
+                    <ref role="37wK5l" to="lui2:~SModuleReference.resolve(org.jetbrains.mps.openapi.module.SRepository)" resolve="resolve" />
+                    <node concept="37vLTw" id="5izcz_jZwc6" role="37wK5m">
+                      <ref role="3cqZAo" node="5izcz_jZwa0" resolve="repo" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbH" id="5izcz_jZwc7" role="3cqZAp" />
+            <node concept="3clFbJ" id="5izcz_jZwc8" role="3cqZAp">
+              <node concept="3fqX7Q" id="5izcz_jZwcb" role="3clFbw">
+                <node concept="1eOMI4" id="5izcz_jZwcd" role="3fr31v">
+                  <node concept="2ZW3vV" id="5izcz_jZwcf" role="1eOMHV">
+                    <node concept="37vLTw" id="5izcz_jZwci" role="2ZW6bz">
+                      <ref role="3cqZAo" node="5izcz_jZwbU" resolve="module" />
+                    </node>
+                    <node concept="3uibUv" id="5izcz_jZwcj" role="2ZW6by">
+                      <ref role="3uigEE" to="w1kc:~Language" resolve="Language" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3clFbS" id="5izcz_jZwck" role="3clFbx">
+                <node concept="3N13vt" id="5izcz_jZwcl" role="3cqZAp" />
+              </node>
+            </node>
+            <node concept="3clFbH" id="5izcz_jZwcm" role="3cqZAp" />
+            <node concept="2Gpval" id="5izcz_jZwcn" role="3cqZAp">
+              <node concept="2GrKxI" id="5izcz_jZwcr" role="2Gsz3X">
+                <property role="TrG5h" value="ext" />
+              </node>
+              <node concept="2OqwBi" id="5izcz_jZwcs" role="2GsD0m">
+                <node concept="1eOMI4" id="5izcz_jZwcv" role="2Oq$k0">
+                  <node concept="10QFUN" id="5izcz_jZwcx" role="1eOMHV">
+                    <node concept="3uibUv" id="5izcz_jZwc$" role="10QFUM">
+                      <ref role="3uigEE" to="w1kc:~Language" resolve="Language" />
+                    </node>
+                    <node concept="37vLTw" id="5izcz_jZwc_" role="10QFUP">
+                      <ref role="3cqZAo" node="5izcz_jZwbU" resolve="module" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="liA8E" id="5izcz_jZwcA" role="2OqNvi">
+                  <ref role="37wK5l" to="w1kc:~Language.getAllExtendedLanguages()" resolve="getAllExtendedLanguages" />
+                </node>
+              </node>
+              <node concept="3clFbS" id="5izcz_jZwcB" role="2LFqv$">
+                <node concept="3clFbF" id="5izcz_jZwcC" role="3cqZAp">
+                  <node concept="2OqwBi" id="5izcz_jZwcE" role="3clFbG">
+                    <node concept="37vLTw" id="5izcz_jZwcH" role="2Oq$k0">
+                      <ref role="3cqZAo" node="5izcz_jZwaD" resolve="visible" />
+                    </node>
+                    <node concept="TSZUe" id="5izcz_jZwcI" role="2OqNvi">
+                      <node concept="2YIFZM" id="5izcz_jZwcK" role="25WWJ7">
+                        <ref role="1Pybhc" to="2k9e:~MetaAdapterFactory" resolve="MetaAdapterFactory" />
+                        <ref role="37wK5l" to="2k9e:~MetaAdapterFactory.getLanguage(org.jetbrains.mps.openapi.module.SModuleReference)" resolve="getLanguage" />
+                        <node concept="2OqwBi" id="5izcz_jZwcL" role="37wK5m">
+                          <node concept="2GrUjf" id="5izcz_jZwcO" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="5izcz_jZwcr" resolve="ext" />
+                          </node>
+                          <node concept="liA8E" id="5izcz_jZwcP" role="2OqNvi">
+                            <ref role="37wK5l" to="z1c4:~AbstractModule.getModuleReference()" resolve="getModuleReference" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="5izcz_jZwcQ" role="3cqZAp" />
+        <node concept="3cpWs6" id="5izcz_jZwcR" role="3cqZAp">
+          <node concept="37vLTw" id="5izcz_jZwcS" role="3cqZAk">
+            <ref role="3cqZAo" node="5izcz_jZwaD" resolve="visible" />
+          </node>
+        </node>
       </node>
     </node>
   </node>

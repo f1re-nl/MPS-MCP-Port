@@ -3516,18 +3516,16 @@
             </node>
             <node concept="3clFbJ" id="5nWn_qyOeli" role="3cqZAp">
               <node concept="3fqX7Q" id="5nWn_qyOelj" role="3clFbw">
-                <node concept="2OqwBi" id="5nWn_qyOfBc" role="3fr31v">
-                  <node concept="2OqwBi" id="5nWn_qyOfs_" role="2Oq$k0">
-                    <node concept="37vLTw" id="5nWn_qyOeHA" role="2Oq$k0">
-                      <ref role="3cqZAo" node="5nWn_qyOel8" resolve="internal" />
-                    </node>
-                    <node concept="liA8E" id="5nWn_qyOfsA" role="2OqNvi">
-                      <ref role="37wK5l" to="w1kc:~SModelInternal.importedLanguageIds()" resolve="importedLanguageIds" />
+                <node concept="2OqwBi" id="5izcz_k18pY" role="3fr31v">
+                  <node concept="2YIFZM" id="5izcz_k18q1" role="2Oq$k0">
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
+                    <ref role="37wK5l" to="sfyv:5izcz_jZw9L" resolve="visibleLanguages" />
+                    <node concept="37vLTw" id="5izcz_k18q2" role="37wK5m">
+                      <ref role="3cqZAo" node="5nWn_qyOeiN" resolve="model" />
                     </node>
                   </node>
-                  <node concept="liA8E" id="5nWn_qyOfBd" role="2OqNvi">
-                    <ref role="37wK5l" to="33ny:~Collection.contains(java.lang.Object)" resolve="contains" />
-                    <node concept="37vLTw" id="5nWn_qyOfBe" role="37wK5m">
+                  <node concept="3JPx81" id="5izcz_k18q3" role="2OqNvi">
+                    <node concept="37vLTw" id="5izcz_k18q5" role="25WWJ7">
                       <ref role="3cqZAo" node="5nWn_qyOele" resolve="language" />
                     </node>
                   </node>
