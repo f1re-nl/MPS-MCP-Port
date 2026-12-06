@@ -32,6 +32,8 @@
 
 plugins {
     id 'base'
+    // Provides javaToolchains without the java plugin.
+    id 'jvm-toolchains'
     id 'maven-publish'
     id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
 }
@@ -48,6 +50,15 @@ if (version == 'unspecified') {
 
 import de.itemis.mps.gradle.tasks.MpsGenerate
 import de.itemis.mps.gradle.RunAntScript
+
+// MPS 2026+ runs on Java 25, earlier versions on Java 21. Every MPS process
+// (generate and the Ant scripts) forks on this JDK rather than on the JVM
+// Gradle itself runs on; the foojay resolver downloads it if missing.
+def mpsJavaVersion = (mpsVersion.tokenize('.')[0] as int) >= 2026 ? 25 : 21
+def mpsJavaLauncher = javaToolchains.launcherFor {
+    languageVersion = JavaLanguageVersion.of(mpsJavaVersion)
+}
+def mpsJavaExecutable = { mpsJavaLauncher.get().executablePath.asFile.absolutePath }
 
 ext {
     mpsHomeDir = file("$buildDir/mps")
@@ -111,6 +122,7 @@ tasks.register('generate', MpsGenerate) {
     description = 'Generates code for all project models'
     mpsHome = mpsHomeDir
     projectLocation = file('./code/')
+    javaLauncher = mpsJavaLauncher
     if (moduleNamePattern) {
         modules = moduleNamePattern
     }
@@ -140,6 +152,7 @@ tasks.register('buildScripts', RunAntScript) {
     script = file('code/build-allScripts.xml')
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    executable = mpsJavaExecutable()
 }
 
 tasks.register('exportBuildScript', Copy) {
@@ -175,6 +188,7 @@ tasks.register('packagePlugins', RunAntScript) {
     // source_gen already contains, so both targets have to run, in order.
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    executable = mpsJavaExecutable()
 }
 
 tasks.register('testMps', RunAntScript) {
@@ -183,6 +197,7 @@ tasks.register('testMps', RunAntScript) {
     script = file('code/build.xml')
     // Only runs the tests; reports go to code/TEST-*.xml.
     targets = ['check']
+    executable = mpsJavaExecutable()
     // The forked test MPS needs MPS's own jdom (util-8.jar, or util.jar in
     // 2022.2): with the older jdomForAnt jar it fails to start.
     def mpsJdomCandidates = ['util-8.jar', 'util.jar'].collect { file("$mpsHomeDir/lib/$it") }
@@ -214,7 +229,7 @@ tasks.register('testMps', RunAntScript) {
     def watchdog = null
     doFirst {
         def self = it
-        def jcmd = new File(System.getProperty('java.home'), 'bin/jcmd' + (org.gradle.internal.os.OperatingSystem.current().windows ? '.exe' : ''))
+        def jcmd = new File(mpsJavaLauncher.get().metadata.installationPath.asFile, 'bin/jcmd' + (org.gradle.internal.os.OperatingSystem.current().windows ? '.exe' : ''))
         watchdog = new Timer('testMps-watchdog', true)
         watchdog.schedule(new TimerTask() {
             void run() {

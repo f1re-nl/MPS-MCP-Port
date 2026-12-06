@@ -901,6 +901,12 @@
         <node concept="24YFd4" id="2fL7HkFZEme" role="24YFd7">
           <ref role="24YFd5" to="ffeo:5CFKsRWVb8B" resolve="jetbrains.mps.execution.configurations" />
         </node>
+        <node concept="24YFd4" id="zzTk3zOVAW" role="24YFd7">
+          <ref role="24YFd5" to="ffeo:5ziJCXbfbGU" resolve="intellij.structureView.plugin" />
+        </node>
+        <node concept="24YFd4" id="zzTk3zOVBh" role="24YFd7">
+          <ref role="24YFd5" to="ffeo:3TAvYl1bTr3" resolve="intellij.testRunner.plugin" />
+        </node>
       </node>
       <node concept="22LTRM" id="1UKsNUVw3Gs" role="22LTRK">
         <ref role="22LTRN" node="1UKsNUVvQp1" resolve="io.f1re.ai.mps.mcp.tests" />
