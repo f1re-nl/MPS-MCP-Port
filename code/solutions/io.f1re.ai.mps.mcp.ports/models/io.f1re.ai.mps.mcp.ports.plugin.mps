@@ -4065,6 +4065,50 @@
                     </node>
                   </node>
                 </node>
+                <node concept="3clFbJ" id="7a9PB20Lxgy" role="3cqZAp">
+                  <node concept="3clFbS" id="7a9PB20Lxg$" role="3clFbx">
+                    <node concept="YS8fn" id="7a9PB20NhN1" role="3cqZAp">
+                      <node concept="2ShNRf" id="7a9PB20NoSo" role="YScLw">
+                        <node concept="1pGfFk" id="7a9PB20ODEb" role="2ShVmc">
+                          <property role="373rjd" value="true" />
+                          <ref role="37wK5l" to="sfyv:5nWn_qy_8M7" resolve="McpInvalidReferenceException" />
+                          <node concept="Xl_RD" id="7a9PB20ONLo" role="37wK5m">
+                            <property role="Xl_RC" value="Each child role entry must contain exactly 'role' and 'nodes'" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="22lmx$" id="7a9PB20MPG$" role="3clFbw">
+                    <node concept="3clFbC" id="7a9PB20N7ko" role="3uHU7w">
+                      <node concept="10Nm6u" id="7a9PB20N7mn" role="3uHU7w" />
+                      <node concept="37vLTw" id="7a9PB20MZUz" role="3uHU7B">
+                        <ref role="3cqZAo" node="5nWn_qyOeog" resolve="childNodes" />
+                      </node>
+                    </node>
+                    <node concept="22lmx$" id="7a9PB20MhXl" role="3uHU7B">
+                      <node concept="3y3z36" id="7a9PB20M9Yu" role="3uHU7B">
+                        <node concept="2OqwBi" id="7a9PB20LPJs" role="3uHU7B">
+                          <node concept="37vLTw" id="7a9PB20LEVV" role="2Oq$k0">
+                            <ref role="3cqZAo" node="5nWn_qyOeqv" resolve="childRoleObject" />
+                          </node>
+                          <node concept="liA8E" id="7a9PB20LYF9" role="2OqNvi">
+                            <ref role="37wK5l" to="x0b9:~JsonNode.size()" resolve="size" />
+                          </node>
+                        </node>
+                        <node concept="3cmrfG" id="7a9PB20M9Z7" role="3uHU7w">
+                          <property role="3cmrfH" value="2" />
+                        </node>
+                      </node>
+                      <node concept="3clFbC" id="7a9PB20M$bo" role="3uHU7w">
+                        <node concept="37vLTw" id="7a9PB20MsIi" role="3uHU7B">
+                          <ref role="3cqZAo" node="5nWn_qyOeoa" resolve="roleName" />
+                        </node>
+                        <node concept="10Nm6u" id="7a9PB20MFhX" role="3uHU7w" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
                 <node concept="3clFbJ" id="5nWn_qyOeoy" role="3cqZAp">
                   <node concept="1Wc70l" id="5nWn_qyOeoz" role="3clFbw">
                     <node concept="3y3z36" id="5nWn_qyOeo$" role="3uHU7B">
