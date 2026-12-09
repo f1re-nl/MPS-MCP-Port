@@ -3766,6 +3766,12 @@
         <property role="TrG5h" value="dryRun" />
         <node concept="10P_77" id="5nWn_qyNeHS" role="1tU5fm" />
       </node>
+      <node concept="37vLTG" id="6eqBO5COSKz" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5COXWS" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
       <node concept="3clFbS" id="5nWn_qyNeHT" role="3clF47">
         <node concept="3clFbJ" id="5nWn_qyNeHU" role="3cqZAp">
           <node concept="3clFbC" id="5nWn_qyNeHV" role="3clFbw">
@@ -4054,27 +4060,17 @@
             </node>
           </node>
           <node concept="3clFbS" id="5nWn_qyNeJr" role="1zxBo7">
-            <node concept="3clFbF" id="5nWn_qyNeJs" role="3cqZAp">
-              <node concept="37vLTI" id="5nWn_qyNeJt" role="3clFbG">
-                <node concept="37vLTw" id="5nWn_qyNeJu" role="37vLTJ">
-                  <ref role="3cqZAo" node="5nWn_qyNeJm" resolve="tempDir" />
+            <node concept="3clFbF" id="6eqBO5CPUWw" role="3cqZAp">
+              <node concept="37vLTI" id="6eqBO5CPWxi" role="3clFbG">
+                <node concept="2YIFZM" id="6eqBO5CPZfF" role="37vLTx">
+                  <ref role="37wK5l" node="6eqBO5CPlSN" resolve="getTemporaryDirectory" />
+                  <ref role="1Pybhc" node="1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                  <node concept="37vLTw" id="6eqBO5CQ12K" role="37wK5m">
+                    <ref role="3cqZAo" node="6eqBO5COSKz" resolve="project" />
+                  </node>
                 </node>
-                <node concept="2OqwBi" id="5nWn_qyNfAh" role="37vLTx">
-                  <node concept="2ShNRf" id="5nWn_qyNfc8" role="2Oq$k0">
-                    <node concept="1pGfFk" id="5nWn_qyNfcN" role="2ShVmc">
-                      <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
-                      <node concept="2YIFZM" id="5nWn_qyNfC2" role="37wK5m">
-                        <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
-                        <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
-                        <node concept="Xl_RD" id="5nWn_qyNfC3" role="37wK5m">
-                          <property role="Xl_RC" value="java.io.tmpdir" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="5nWn_qyNfAi" role="2OqNvi">
-                    <ref role="37wK5l" to="guwi:~File.getCanonicalFile()" resolve="getCanonicalFile" />
-                  </node>
+                <node concept="37vLTw" id="6eqBO5CPUWu" role="37vLTJ">
+                  <ref role="3cqZAo" node="5nWn_qyNeJm" resolve="tempDir" />
                 </node>
               </node>
             </node>
@@ -4341,6 +4337,12 @@
           <ref role="3uigEE" to="wyt6:~String" resolve="String" />
         </node>
       </node>
+      <node concept="37vLTG" id="6eqBO5E3lwU" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5E3mc1" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
       <node concept="3clFbS" id="5nWn_qyNeL3" role="3clF47">
         <node concept="3cpWs6" id="5nWn_qyNeL4" role="3cqZAp">
           <node concept="1rXfSq" id="5nWn_qyNeL5" role="3cqZAk">
@@ -4349,6 +4351,9 @@
               <ref role="3cqZAo" node="5nWn_qyNeL1" resolve="jsonOrPath" />
             </node>
             <node concept="3clFbT" id="5nWn_qyNeL7" role="37wK5m" />
+            <node concept="37vLTw" id="6eqBO5E3mZj" role="37wK5m">
+              <ref role="3cqZAo" node="6eqBO5E3lwU" resolve="project" />
+            </node>
           </node>
         </node>
       </node>
@@ -20943,6 +20948,72 @@
       <node concept="3Tm1VV" id="43YFjoP4z1S" role="1B3o_S" />
       <node concept="3uibUv" id="5nWn_qzt$fA" role="3clF45">
         <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
+      </node>
+    </node>
+    <node concept="2tJIrI" id="6eqBO5CPe7L" role="jymVt" />
+    <node concept="2YIFZL" id="6eqBO5CPlSN" role="jymVt">
+      <property role="TrG5h" value="getTemporaryDirectory" />
+      <node concept="3clFbS" id="6eqBO5CPlSQ" role="3clF47">
+        <node concept="3clFbJ" id="6eqBO5CP_rB" role="3cqZAp">
+          <node concept="10M0yZ" id="6eqBO5CPA40" role="3clFbw">
+            <ref role="3cqZAo" to="sfyv:6eqBO5CPr9t" resolve="MCP_USE_LOCAL_TMP_DIR" />
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          </node>
+          <node concept="3clFbS" id="6eqBO5CP_rD" role="3clFbx">
+            <node concept="3cpWs6" id="6eqBO5CPAqi" role="3cqZAp">
+              <node concept="2ShNRf" id="6eqBO5CPDBJ" role="3cqZAk">
+                <node concept="1pGfFk" id="6eqBO5CPDBg" role="2ShVmc">
+                  <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.io.File,java.lang.String)" resolve="File" />
+                  <node concept="2OqwBi" id="6eqBO5CPB9v" role="37wK5m">
+                    <node concept="37vLTw" id="6eqBO5CPALq" role="2Oq$k0">
+                      <ref role="3cqZAo" node="6eqBO5CPpBF" resolve="project" />
+                    </node>
+                    <node concept="liA8E" id="6eqBO5CPCAx" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~MPSProject.getProjectFile()" resolve="getProjectFile" />
+                    </node>
+                  </node>
+                  <node concept="10M0yZ" id="6eqBO5CPEYw" role="37wK5m">
+                    <ref role="3cqZAo" to="sfyv:6eqBO5CPrgK" resolve="MCP_TMP_DIR_NAME" />
+                    <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="6eqBO5CPG07" role="3cqZAp">
+          <node concept="2OqwBi" id="6eqBO5CPMmh" role="3cqZAk">
+            <node concept="2ShNRf" id="6eqBO5CPGn7" role="2Oq$k0">
+              <node concept="1pGfFk" id="6eqBO5CPK3E" role="2ShVmc">
+                <property role="373rjd" value="true" />
+                <ref role="37wK5l" to="guwi:~File.&lt;init&gt;(java.lang.String)" resolve="File" />
+                <node concept="2YIFZM" id="6eqBO5CPKun" role="37wK5m">
+                  <ref role="37wK5l" to="wyt6:~System.getProperty(java.lang.String)" resolve="getProperty" />
+                  <ref role="1Pybhc" to="wyt6:~System" resolve="System" />
+                  <node concept="Xl_RD" id="6eqBO5CPL80" role="37wK5m">
+                    <property role="Xl_RC" value="java.io.tmpdir" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="liA8E" id="6eqBO5CPNgc" role="2OqNvi">
+              <ref role="37wK5l" to="guwi:~File.getCanonicalFile()" resolve="getCanonicalFile" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="6eqBO5CPhDu" role="1B3o_S" />
+      <node concept="3uibUv" id="6eqBO5CPlfi" role="3clF45">
+        <ref role="3uigEE" to="guwi:~File" resolve="File" />
+      </node>
+      <node concept="37vLTG" id="6eqBO5CPpBF" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5CPpBE" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
+      <node concept="3uibUv" id="6eqBO5CPN_R" role="Sfmx6">
+        <ref role="3uigEE" to="guwi:~IOException" resolve="IOException" />
       </node>
     </node>
   </node>
