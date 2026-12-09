@@ -1167,6 +1167,12 @@
         <property role="TrG5h" value="dryRun" />
         <node concept="10P_77" id="5nWn_qyNFWB" role="1tU5fm" />
       </node>
+      <node concept="37vLTG" id="6eqBO5D0sOy" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5D0t8p" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
       <node concept="3clFbS" id="5nWn_qyNFWC" role="3clF47">
         <node concept="3cpWs8" id="5nWn_qyNFWE" role="3cqZAp">
           <node concept="3cpWsn" id="5nWn_qyNFWD" role="3cpWs9">
@@ -1182,6 +1188,9 @@
               </node>
               <node concept="37vLTw" id="5nWn_qyNG9d" role="37wK5m">
                 <ref role="3cqZAo" node="5nWn_qyNFWA" resolve="dryRun" />
+              </node>
+              <node concept="37vLTw" id="6eqBO5D0tKz" role="37wK5m">
+                <ref role="3cqZAo" node="6eqBO5D0sOy" resolve="project" />
               </node>
             </node>
           </node>
@@ -1218,6 +1227,12 @@
           <ref role="3uigEE" to="wyt6:~String" resolve="String" />
         </node>
       </node>
+      <node concept="37vLTG" id="6eqBO5Dlzxw" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5DlJV1" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
       <node concept="3clFbS" id="5nWn_qyNFWW" role="3clF47">
         <node concept="3cpWs6" id="5nWn_qyNFWX" role="3cqZAp">
           <node concept="1rXfSq" id="5nWn_qyNFWY" role="3cqZAk">
@@ -1226,6 +1241,9 @@
               <ref role="3cqZAo" node="5nWn_qyNFWU" resolve="jsonOrPath" />
             </node>
             <node concept="3clFbT" id="5nWn_qyNFX0" role="37wK5m" />
+            <node concept="37vLTw" id="6eqBO5DlKZ7" role="37wK5m">
+              <ref role="3cqZAo" node="6eqBO5Dlzxw" resolve="project" />
+            </node>
           </node>
         </node>
       </node>
@@ -1806,58 +1824,58 @@
                   <ref role="37wK5l" to="sfyv:5nWn_qy_8M7" resolve="McpInvalidReferenceException" />
                   <node concept="3cpWs3" id="5nWn_qyNKfr" role="37wK5m">
                     <node concept="3cpWs3" id="5nWn_qyNKfs" role="3uHU7B">
-                      <node concept="3cpWs3" id="5nWn_qyNKft" role="3uHU7B">
-                        <node concept="3cpWs3" id="5nWn_qyNKfu" role="3uHU7B">
-                          <node concept="3cpWs3" id="5nWn_qyNKfv" role="3uHU7B">
-                            <node concept="3cpWs3" id="5nWn_qyNKfw" role="3uHU7B">
-                              <node concept="3cpWs3" id="5nWn_qyNKfx" role="3uHU7B">
-                                <node concept="3cpWs3" id="5nWn_qyNKfy" role="3uHU7B">
-                                  <node concept="3cpWs3" id="5nWn_qyNKfz" role="3uHU7B">
-                                    <node concept="3cpWs3" id="5nWn_qyNKf$" role="3uHU7B">
-                                      <node concept="Xl_RD" id="5nWn_qyNKf_" role="3uHU7B">
-                                        <property role="Xl_RC" value="Invalid node reference at " />
+                      <node concept="3cpWs3" id="6fXRL5xxFXn" role="3uHU7B">
+                        <node concept="3cpWs3" id="4oTF0TGkMp6" role="3uHU7B">
+                          <node concept="3cpWs3" id="5nWn_qyNKft" role="3uHU7B">
+                            <node concept="3cpWs3" id="5nWn_qyNKfu" role="3uHU7B">
+                              <node concept="3cpWs3" id="5nWn_qyNKfv" role="3uHU7B">
+                                <node concept="3cpWs3" id="5nWn_qyNKfw" role="3uHU7B">
+                                  <node concept="3cpWs3" id="5nWn_qyNKfx" role="3uHU7B">
+                                    <node concept="3cpWs3" id="5nWn_qyNKfy" role="3uHU7B">
+                                      <node concept="3cpWs3" id="5nWn_qyNKfz" role="3uHU7B">
+                                        <node concept="3cpWs3" id="5nWn_qyNKf$" role="3uHU7B">
+                                          <node concept="Xl_RD" id="5nWn_qyNKf_" role="3uHU7B">
+                                            <property role="Xl_RC" value="Invalid node reference at " />
+                                          </node>
+                                          <node concept="37vLTw" id="5nWn_qyNKfA" role="3uHU7w">
+                                            <ref role="3cqZAo" node="5nWn_qyNK6N" resolve="jsonPath" />
+                                          </node>
+                                        </node>
+                                        <node concept="Xl_RD" id="5nWn_qyNKfB" role="3uHU7w">
+                                          <property role="Xl_RC" value=".references[" />
+                                        </node>
                                       </node>
-                                      <node concept="37vLTw" id="5nWn_qyNKfA" role="3uHU7w">
-                                        <ref role="3cqZAo" node="5nWn_qyNK6N" resolve="jsonPath" />
+                                      <node concept="37vLTw" id="5nWn_qyNKfC" role="3uHU7w">
+                                        <ref role="3cqZAo" node="5nWn_qyNK6P" resolve="index" />
                                       </node>
                                     </node>
-                                    <node concept="Xl_RD" id="5nWn_qyNKfB" role="3uHU7w">
-                                      <property role="Xl_RC" value=".references[" />
+                                    <node concept="Xl_RD" id="5nWn_qyNKfD" role="3uHU7w">
+                                      <property role="Xl_RC" value="]: '" />
                                     </node>
                                   </node>
-                                  <node concept="37vLTw" id="5nWn_qyNKfC" role="3uHU7w">
-                                    <ref role="3cqZAo" node="5nWn_qyNK6P" resolve="index" />
+                                  <node concept="37vLTw" id="5nWn_qyNKfE" role="3uHU7w">
+                                    <ref role="3cqZAo" node="5nWn_qyNK6L" resolve="targetRefStr" />
                                   </node>
                                 </node>
-                                <node concept="Xl_RD" id="5nWn_qyNKfD" role="3uHU7w">
-                                  <property role="Xl_RC" value="]: '" />
+                                <node concept="Xl_RD" id="5nWn_qyNKfF" role="3uHU7w">
+                                  <property role="Xl_RC" value="' looks like an MPS XML short ID (from a .mps file). " />
                                 </node>
                               </node>
-                              <node concept="37vLTw" id="5nWn_qyNKfE" role="3uHU7w">
-                                <ref role="3cqZAo" node="5nWn_qyNK6L" resolve="targetRefStr" />
+                              <node concept="Xl_RD" id="5nWn_qyNKfG" role="3uHU7w">
+                                <property role="Xl_RC" value="These cannot be used as target references — they are an internal encoding that differs from the persistent references used by the MCP API. " />
                               </node>
                             </node>
-                            <node concept="Xl_RD" id="5nWn_qyNKfF" role="3uHU7w">
-                              <property role="Xl_RC" value="' looks like an MPS XML short ID (from a .mps file). " />
-                            </node>
-                          </node>
-                          <node concept="Xl_RD" id="5nWn_qyNKfG" role="3uHU7w">
-                            <property role="Xl_RC" value="These cannot be used as target references — they are an internal encoding that differs from the persistent references used by the MCP API. " />
-                          </node>
-                        </node>
-                        <node concept="3cpWs3" id="6fXRL5xxFXn" role="3uHU7w">
-                          <node concept="3cpWs3" id="4oTF0TGkMp6" role="3uHU7B">
-                            <node concept="Xl_RD" id="5nWn_qyNKfH" role="3uHU7B">
+                            <node concept="Xl_RD" id="5nWn_qyNKfH" role="3uHU7w">
                               <property role="Xl_RC" value="Use the persistent reference from " />
                             </node>
-                            <node concept="10M0yZ" id="7SpRlNCvixj" role="3uHU7w">
-                              <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
-                              <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
-                            </node>
                           </node>
-                          <node concept="Xl_RD" id="4xhF5Ut1Pvq" role="3uHU7w">
-                            <property role="Xl_RC" value="print-node output instead (e.g. 'r:&lt;modelId&gt;/&lt;nodeId&gt;'). " />
+                          <node concept="10M0yZ" id="7SpRlNCvixj" role="3uHU7w">
+                            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
                           </node>
+                        </node>
+                        <node concept="Xl_RD" id="4xhF5Ut1Pvq" role="3uHU7w">
+                          <property role="Xl_RC" value="print-node output instead (e.g. 'r:&lt;modelId&gt;/&lt;nodeId&gt;'). " />
                         </node>
                       </node>
                       <node concept="Xl_RD" id="5nWn_qyNKfI" role="3uHU7w">
@@ -61269,6 +61287,9 @@
                                               <node concept="37vLTw" id="4ZsewfmhsOp" role="37wK5m">
                                                 <ref role="3cqZAo" node="4Zsewfmhr3K" resolve="dryRun" />
                                               </node>
+                                              <node concept="37vLTw" id="6eqBO5Dmr$2" role="37wK5m">
+                                                <ref role="3cqZAo" node="4Zsewfmhr3$" resolve="mpsProject" />
+                                              </node>
                                             </node>
                                           </node>
                                         </node>
@@ -73473,6 +73494,9 @@
                   <node concept="37vLTw" id="5nWn_qyTIWG" role="37wK5m">
                     <ref role="3cqZAo" node="5nWn_qyTIP5" resolve="dryRun" />
                   </node>
+                  <node concept="37vLTw" id="6eqBO5Dx8up" role="37wK5m">
+                    <ref role="3cqZAo" node="5nWn_qyTIOZ" resolve="mpsProject" />
+                  </node>
                 </node>
               </node>
             </node>
@@ -75560,6 +75584,9 @@
                   </node>
                   <node concept="37vLTw" id="5nWn_qyUEJI" role="37wK5m">
                     <ref role="3cqZAo" node="5nWn_qyUE$U" resolve="dryRun" />
+                  </node>
+                  <node concept="37vLTw" id="6eqBO5DwPT3" role="37wK5m">
+                    <ref role="3cqZAo" node="5nWn_qyUE$O" resolve="mpsProject" />
                   </node>
                 </node>
               </node>
@@ -88258,71 +88285,71 @@
                   <node concept="3cpWs6" id="3Kc_v6PIyCL" role="3cqZAp">
                     <node concept="1rXfSq" id="3Kc_v6PIyCM" role="3cqZAk">
                       <ref role="37wK5l" node="3Kc_v6PIysh" resolve="execError" />
-                      <node concept="3cpWs3" id="3Kc_v6PIyCN" role="37wK5m">
-                        <node concept="3cpWs3" id="3Kc_v6PIyCO" role="3uHU7B">
-                          <node concept="3cpWs3" id="3Kc_v6PIyCP" role="3uHU7B">
-                            <node concept="3cpWs3" id="3Kc_v6PIyCQ" role="3uHU7B">
-                              <node concept="Xl_RD" id="3Kc_v6PIyCR" role="3uHU7B">
-                                <property role="Xl_RC" value="Failed to execute intention '" />
-                              </node>
-                              <node concept="37vLTw" id="3Kc_v6PIyCS" role="3uHU7w">
-                                <ref role="3cqZAo" node="3Kc_v6PIyAz" resolve="intentionId" />
-                              </node>
-                            </node>
-                            <node concept="Xl_RD" id="3Kc_v6PIyCT" role="3uHU7w">
-                              <property role="Xl_RC" value="': " />
-                            </node>
+                      <node concept="3cpWs3" id="7bs_grWjVv2" role="37wK5m">
+                        <node concept="3cpWs3" id="6eqBO5D12FG" role="3uHU7B">
+                          <node concept="10M0yZ" id="6eqBO5D1g8P" role="3uHU7w">
+                            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
                           </node>
-                          <node concept="1eOMI4" id="3Kc_v6PIyD1" role="3uHU7w">
-                            <node concept="3K4zz7" id="3Kc_v6PIyD0" role="1eOMHV">
-                              <node concept="3clFbC" id="3Kc_v6PIyCU" role="3K4Cdx">
-                                <node concept="2OqwBi" id="3Kc_v6PI_mX" role="3uHU7B">
-                                  <node concept="37vLTw" id="3Kc_v6PIz4F" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
+                          <node concept="3cpWs3" id="3Kc_v6PIyCN" role="3uHU7B">
+                            <node concept="3cpWs3" id="3Kc_v6PIyCO" role="3uHU7B">
+                              <node concept="3cpWs3" id="3Kc_v6PIyCP" role="3uHU7B">
+                                <node concept="3cpWs3" id="3Kc_v6PIyCQ" role="3uHU7B">
+                                  <node concept="Xl_RD" id="3Kc_v6PIyCR" role="3uHU7B">
+                                    <property role="Xl_RC" value="Failed to execute intention '" />
                                   </node>
-                                  <node concept="liA8E" id="3Kc_v6PI_mY" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                                  </node>
-                                </node>
-                                <node concept="10Nm6u" id="3Kc_v6PIyCW" role="3uHU7w" />
-                              </node>
-                              <node concept="2OqwBi" id="3Kc_v6PIBJc" role="3K4E3e">
-                                <node concept="2OqwBi" id="3Kc_v6PI_nj" role="2Oq$k0">
-                                  <node concept="37vLTw" id="3Kc_v6PIz4R" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
-                                  </node>
-                                  <node concept="liA8E" id="3Kc_v6PI_nk" role="2OqNvi">
-                                    <ref role="37wK5l" to="wyt6:~Object.getClass()" resolve="getClass" />
+                                  <node concept="37vLTw" id="3Kc_v6PIyCS" role="3uHU7w">
+                                    <ref role="3cqZAo" node="3Kc_v6PIyAz" resolve="intentionId" />
                                   </node>
                                 </node>
-                                <node concept="liA8E" id="3Kc_v6PIBJd" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~Class.getName()" resolve="getName" />
+                                <node concept="Xl_RD" id="3Kc_v6PIyCT" role="3uHU7w">
+                                  <property role="Xl_RC" value="': " />
                                 </node>
                               </node>
-                              <node concept="2OqwBi" id="3Kc_v6PI_nx" role="3K4GZi">
-                                <node concept="37vLTw" id="3Kc_v6PIz4V" role="2Oq$k0">
-                                  <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
-                                </node>
-                                <node concept="liA8E" id="3Kc_v6PI_ny" role="2OqNvi">
-                                  <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                              <node concept="1eOMI4" id="3Kc_v6PIyD1" role="3uHU7w">
+                                <node concept="3K4zz7" id="3Kc_v6PIyD0" role="1eOMHV">
+                                  <node concept="3clFbC" id="3Kc_v6PIyCU" role="3K4Cdx">
+                                    <node concept="2OqwBi" id="3Kc_v6PI_mX" role="3uHU7B">
+                                      <node concept="37vLTw" id="3Kc_v6PIz4F" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
+                                      </node>
+                                      <node concept="liA8E" id="3Kc_v6PI_mY" role="2OqNvi">
+                                        <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                                      </node>
+                                    </node>
+                                    <node concept="10Nm6u" id="3Kc_v6PIyCW" role="3uHU7w" />
+                                  </node>
+                                  <node concept="2OqwBi" id="3Kc_v6PIBJc" role="3K4E3e">
+                                    <node concept="2OqwBi" id="3Kc_v6PI_nj" role="2Oq$k0">
+                                      <node concept="37vLTw" id="3Kc_v6PIz4R" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
+                                      </node>
+                                      <node concept="liA8E" id="3Kc_v6PI_nk" role="2OqNvi">
+                                        <ref role="37wK5l" to="wyt6:~Object.getClass()" resolve="getClass" />
+                                      </node>
+                                    </node>
+                                    <node concept="liA8E" id="3Kc_v6PIBJd" role="2OqNvi">
+                                      <ref role="37wK5l" to="wyt6:~Class.getName()" resolve="getName" />
+                                    </node>
+                                  </node>
+                                  <node concept="2OqwBi" id="3Kc_v6PI_nx" role="3K4GZi">
+                                    <node concept="37vLTw" id="3Kc_v6PIz4V" role="2Oq$k0">
+                                      <ref role="3cqZAo" node="3Kc_v6PIyCG" resolve="e" />
+                                    </node>
+                                    <node concept="liA8E" id="3Kc_v6PI_ny" role="2OqNvi">
+                                      <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                                    </node>
+                                  </node>
                                 </node>
                               </node>
+                            </node>
+                            <node concept="Xl_RD" id="3Kc_v6PIyD2" role="3uHU7w">
+                              <property role="Xl_RC" value=". This intention may require an open editor UI. The model may be partially modified; re-run " />
                             </node>
                           </node>
                         </node>
-                        <node concept="3cpWs3" id="7bs_grWjVv2" role="3uHU7w">
-                          <node concept="3cpWs3" id="5E9mr3O_gCh" role="3uHU7B">
-                            <node concept="Xl_RD" id="3Kc_v6PIyD2" role="3uHU7B">
-                              <property role="Xl_RC" value=". This intention may require an open editor UI. The model may be partially modified; re-run " />
-                            </node>
-                            <node concept="10M0yZ" id="5kpFXtUPMt6" role="3uHU7w">
-                              <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
-                              <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
-                            </node>
-                          </node>
-                          <node concept="Xl_RD" id="5vqVQ7NXSlG" role="3uHU7w">
-                            <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
-                          </node>
+                        <node concept="Xl_RD" id="5vqVQ7NXSlG" role="3uHU7w">
+                          <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
                         </node>
                       </node>
                     </node>
@@ -89120,71 +89147,71 @@
               <node concept="3cpWs6" id="3Kc_v6PIyHh" role="3cqZAp">
                 <node concept="1rXfSq" id="3Kc_v6PIyHi" role="3cqZAk">
                   <ref role="37wK5l" node="3Kc_v6PIysh" resolve="execError" />
-                  <node concept="3cpWs3" id="3Kc_v6PIyHj" role="37wK5m">
-                    <node concept="3cpWs3" id="3Kc_v6PIyHk" role="3uHU7B">
-                      <node concept="3cpWs3" id="3Kc_v6PIyHl" role="3uHU7B">
-                        <node concept="3cpWs3" id="3Kc_v6PIyHm" role="3uHU7B">
-                          <node concept="Xl_RD" id="3Kc_v6PIyHn" role="3uHU7B">
-                            <property role="Xl_RC" value="Failed to execute quick fix '" />
+                  <node concept="3cpWs3" id="7DCDyZY0ckr" role="37wK5m">
+                    <node concept="3cpWs3" id="52GHTSwyXfn" role="3uHU7B">
+                      <node concept="3cpWs3" id="3Kc_v6PIyHj" role="3uHU7B">
+                        <node concept="3cpWs3" id="3Kc_v6PIyHk" role="3uHU7B">
+                          <node concept="3cpWs3" id="3Kc_v6PIyHl" role="3uHU7B">
+                            <node concept="3cpWs3" id="3Kc_v6PIyHm" role="3uHU7B">
+                              <node concept="Xl_RD" id="3Kc_v6PIyHn" role="3uHU7B">
+                                <property role="Xl_RC" value="Failed to execute quick fix '" />
+                              </node>
+                              <node concept="37vLTw" id="3Kc_v6PIyHo" role="3uHU7w">
+                                <ref role="3cqZAo" node="3Kc_v6PIyDs" resolve="intentionId" />
+                              </node>
+                            </node>
+                            <node concept="Xl_RD" id="3Kc_v6PIyHp" role="3uHU7w">
+                              <property role="Xl_RC" value="': " />
+                            </node>
                           </node>
-                          <node concept="37vLTw" id="3Kc_v6PIyHo" role="3uHU7w">
-                            <ref role="3cqZAo" node="3Kc_v6PIyDs" resolve="intentionId" />
+                          <node concept="1eOMI4" id="3Kc_v6PIyHx" role="3uHU7w">
+                            <node concept="3K4zz7" id="3Kc_v6PIyHw" role="1eOMHV">
+                              <node concept="3clFbC" id="3Kc_v6PIyHq" role="3K4Cdx">
+                                <node concept="2OqwBi" id="3Kc_v6PIA2J" role="3uHU7B">
+                                  <node concept="37vLTw" id="3Kc_v6PIz7B" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
+                                  </node>
+                                  <node concept="liA8E" id="3Kc_v6PIA2K" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                                  </node>
+                                </node>
+                                <node concept="10Nm6u" id="3Kc_v6PIyHs" role="3uHU7w" />
+                              </node>
+                              <node concept="2OqwBi" id="3Kc_v6PIBLx" role="3K4E3e">
+                                <node concept="2OqwBi" id="3Kc_v6PIA35" role="2Oq$k0">
+                                  <node concept="37vLTw" id="3Kc_v6PIz7N" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
+                                  </node>
+                                  <node concept="liA8E" id="3Kc_v6PIA36" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~Object.getClass()" resolve="getClass" />
+                                  </node>
+                                </node>
+                                <node concept="liA8E" id="3Kc_v6PIBLy" role="2OqNvi">
+                                  <ref role="37wK5l" to="wyt6:~Class.getName()" resolve="getName" />
+                                </node>
+                              </node>
+                              <node concept="2OqwBi" id="3Kc_v6PIA3j" role="3K4GZi">
+                                <node concept="37vLTw" id="3Kc_v6PIz7R" role="2Oq$k0">
+                                  <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
+                                </node>
+                                <node concept="liA8E" id="3Kc_v6PIA3k" role="2OqNvi">
+                                  <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
+                                </node>
+                              </node>
+                            </node>
                           </node>
                         </node>
-                        <node concept="Xl_RD" id="3Kc_v6PIyHp" role="3uHU7w">
-                          <property role="Xl_RC" value="': " />
-                        </node>
-                      </node>
-                      <node concept="1eOMI4" id="3Kc_v6PIyHx" role="3uHU7w">
-                        <node concept="3K4zz7" id="3Kc_v6PIyHw" role="1eOMHV">
-                          <node concept="3clFbC" id="3Kc_v6PIyHq" role="3K4Cdx">
-                            <node concept="2OqwBi" id="3Kc_v6PIA2J" role="3uHU7B">
-                              <node concept="37vLTw" id="3Kc_v6PIz7B" role="2Oq$k0">
-                                <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
-                              </node>
-                              <node concept="liA8E" id="3Kc_v6PIA2K" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                              </node>
-                            </node>
-                            <node concept="10Nm6u" id="3Kc_v6PIyHs" role="3uHU7w" />
-                          </node>
-                          <node concept="2OqwBi" id="3Kc_v6PIBLx" role="3K4E3e">
-                            <node concept="2OqwBi" id="3Kc_v6PIA35" role="2Oq$k0">
-                              <node concept="37vLTw" id="3Kc_v6PIz7N" role="2Oq$k0">
-                                <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
-                              </node>
-                              <node concept="liA8E" id="3Kc_v6PIA36" role="2OqNvi">
-                                <ref role="37wK5l" to="wyt6:~Object.getClass()" resolve="getClass" />
-                              </node>
-                            </node>
-                            <node concept="liA8E" id="3Kc_v6PIBLy" role="2OqNvi">
-                              <ref role="37wK5l" to="wyt6:~Class.getName()" resolve="getName" />
-                            </node>
-                          </node>
-                          <node concept="2OqwBi" id="3Kc_v6PIA3j" role="3K4GZi">
-                            <node concept="37vLTw" id="3Kc_v6PIz7R" role="2Oq$k0">
-                              <ref role="3cqZAo" node="3Kc_v6PIyHc" resolve="e" />
-                            </node>
-                            <node concept="liA8E" id="3Kc_v6PIA3k" role="2OqNvi">
-                              <ref role="37wK5l" to="wyt6:~Throwable.getMessage()" resolve="getMessage" />
-                            </node>
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="3cpWs3" id="7DCDyZY0ckr" role="3uHU7w">
-                      <node concept="3cpWs3" id="52GHTSwyXfn" role="3uHU7B">
-                        <node concept="Xl_RD" id="3Kc_v6PIyHy" role="3uHU7B">
+                        <node concept="Xl_RD" id="3Kc_v6PIyHy" role="3uHU7w">
                           <property role="Xl_RC" value=". The model may be partially modified; re-run " />
                         </node>
-                        <node concept="10M0yZ" id="4r_jN0LY0OO" role="3uHU7w">
-                          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
-                          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
-                        </node>
                       </node>
-                      <node concept="Xl_RD" id="4zo6m8Zib2v" role="3uHU7w">
-                        <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
+                      <node concept="10M0yZ" id="4r_jN0LY0OO" role="3uHU7w">
+                        <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                        <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
                       </node>
+                    </node>
+                    <node concept="Xl_RD" id="4zo6m8Zib2v" role="3uHU7w">
+                      <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
                     </node>
                   </node>
                 </node>
@@ -89804,28 +89831,28 @@
                             <node concept="2YIFZM" id="6CwkNK26JD5" role="3cqZAk">
                               <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                               <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
-                              <node concept="3cpWs3" id="3Kc_v6PID2w" role="37wK5m">
-                                <node concept="3cpWs3" id="3Kc_v6PID2x" role="3uHU7B">
-                                  <node concept="Xl_RD" id="3Kc_v6PID2y" role="3uHU7B">
-                                    <property role="Xl_RC" value="intention or quick fix '" />
-                                  </node>
-                                  <node concept="37vLTw" id="3Kc_v6PID2z" role="3uHU7w">
-                                    <ref role="3cqZAo" node="3Kc_v6PIyHS" resolve="intentionId" />
-                                  </node>
-                                </node>
-                                <node concept="3cpWs3" id="5$xE9Al5tvV" role="3uHU7w">
-                                  <node concept="3cpWs3" id="5EcPsCiH9Rc" role="3uHU7B">
-                                    <node concept="Xl_RD" id="3Kc_v6PID2$" role="3uHU7B">
+                              <node concept="3cpWs3" id="5$xE9Al5tvV" role="37wK5m">
+                                <node concept="3cpWs3" id="5EcPsCiH9Rc" role="3uHU7B">
+                                  <node concept="3cpWs3" id="3Kc_v6PID2w" role="3uHU7B">
+                                    <node concept="3cpWs3" id="3Kc_v6PID2x" role="3uHU7B">
+                                      <node concept="Xl_RD" id="3Kc_v6PID2y" role="3uHU7B">
+                                        <property role="Xl_RC" value="intention or quick fix '" />
+                                      </node>
+                                      <node concept="37vLTw" id="3Kc_v6PID2z" role="3uHU7w">
+                                        <ref role="3cqZAo" node="3Kc_v6PIyHS" resolve="intentionId" />
+                                      </node>
+                                    </node>
+                                    <node concept="Xl_RD" id="3Kc_v6PID2$" role="3uHU7w">
                                       <property role="Xl_RC" value="' not available on this node - re-run " />
                                     </node>
-                                    <node concept="10M0yZ" id="4GwZ_AL9EJ7" role="3uHU7w">
-                                      <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
-                                      <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
-                                    </node>
                                   </node>
-                                  <node concept="Xl_RD" id="6GY27jA0iQL" role="3uHU7w">
-                                    <property role="Xl_RC" value="list-node-intentions; the model may have changed" />
+                                  <node concept="10M0yZ" id="4GwZ_AL9EJ7" role="3uHU7w">
+                                    <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                                    <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
                                   </node>
+                                </node>
+                                <node concept="Xl_RD" id="6GY27jA0iQL" role="3uHU7w">
+                                  <property role="Xl_RC" value="list-node-intentions; the model may have changed" />
                                 </node>
                               </node>
                               <node concept="Rm8GO" id="3Kc_v6PID2_" role="37wK5m">
@@ -96552,35 +96579,35 @@
                   <node concept="Xl_RD" id="2fbYT1BLgs" role="37wK5m">
                     <property role="Xl_RC" value="descriptorRecoveryAction" />
                   </node>
-                  <node concept="3cpWs3" id="2fbYT1BLgt" role="37wK5m">
-                    <node concept="3cpWs3" id="2fbYT1BLgu" role="3uHU7B">
-                      <node concept="Xl_RD" id="2fbYT1BLgv" role="3uHU7B">
-                        <property role="Xl_RC" value="These concepts' runtime descriptors are still hollow after a clean rebuild plus an automatic module rebuild: " />
-                      </node>
-                      <node concept="2YIFZM" id="2fbYT1BLot" role="3uHU7w">
-                        <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
-                        <ref role="37wK5l" to="wyt6:~String.join(java.lang.CharSequence,java.lang.Iterable)" resolve="join" />
-                        <node concept="Xl_RD" id="2fbYT1BLou" role="37wK5m">
-                          <property role="Xl_RC" value=", " />
+                  <node concept="3cpWs3" id="4I6xKpVIksm" role="37wK5m">
+                    <node concept="3cpWs3" id="5jFkvhpDo2R" role="3uHU7B">
+                      <node concept="3cpWs3" id="2fbYT1BLgt" role="3uHU7B">
+                        <node concept="3cpWs3" id="2fbYT1BLgu" role="3uHU7B">
+                          <node concept="Xl_RD" id="2fbYT1BLgv" role="3uHU7B">
+                            <property role="Xl_RC" value="These concepts' runtime descriptors are still hollow after a clean rebuild plus an automatic module rebuild: " />
+                          </node>
+                          <node concept="2YIFZM" id="2fbYT1BLot" role="3uHU7w">
+                            <ref role="1Pybhc" to="wyt6:~String" resolve="String" />
+                            <ref role="37wK5l" to="wyt6:~String.join(java.lang.CharSequence,java.lang.Iterable)" resolve="join" />
+                            <node concept="Xl_RD" id="2fbYT1BLou" role="37wK5m">
+                              <property role="Xl_RC" value=", " />
+                            </node>
+                            <node concept="37vLTw" id="2fbYT1BLov" role="37wK5m">
+                              <ref role="3cqZAo" node="2fbYT1BK_L" resolve="hollow" />
+                            </node>
+                          </node>
                         </node>
-                        <node concept="37vLTw" id="2fbYT1BLov" role="37wK5m">
-                          <ref role="3cqZAo" node="2fbYT1BK_L" resolve="hollow" />
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="3cpWs3" id="4I6xKpVIksm" role="3uHU7w">
-                      <node concept="3cpWs3" id="5jFkvhpDo2R" role="3uHU7B">
-                        <node concept="Xl_RD" id="2fbYT1BLgz" role="3uHU7B">
+                        <node concept="Xl_RD" id="2fbYT1BLgz" role="3uHU7w">
                           <property role="Xl_RC" value=". Run " />
                         </node>
-                        <node concept="10M0yZ" id="4ZVBOUlxM$k" role="3uHU7w">
-                          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
-                          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
-                        </node>
                       </node>
-                      <node concept="Xl_RD" id="51esrYjk6uB" role="3uHU7w">
-                        <property role="Xl_RC" value="alter-nodes with operation=MAKE, rebuild=true, and the language module (not just the structure model) as the target, then retry; restart MPS if it persists." />
+                      <node concept="10M0yZ" id="4ZVBOUlxM$k" role="3uHU7w">
+                        <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                        <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
                       </node>
+                    </node>
+                    <node concept="Xl_RD" id="51esrYjk6uB" role="3uHU7w">
+                      <property role="Xl_RC" value="alter-nodes with operation=MAKE, rebuild=true, and the language module (not just the structure model) as the target, then retry; restart MPS if it persists." />
                     </node>
                   </node>
                 </node>
@@ -98843,6 +98870,9 @@
                           <node concept="37vLTw" id="2fbYT1Ewhj" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXC" resolve="dryRun" />
                           </node>
+                          <node concept="37vLTw" id="6eqBO5DFcuo" role="37wK5m">
+                            <ref role="3cqZAo" node="2fbYT1EvXu" resolve="mpsProject" />
+                          </node>
                         </node>
                         <node concept="Xl_RD" id="2fbYT1EwgM" role="37wK5m">
                           <property role="Xl_RC" value="conceptsJson" />
@@ -98879,6 +98909,9 @@
                           </node>
                           <node concept="37vLTw" id="2fbYT1Ewho" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXC" resolve="dryRun" />
+                          </node>
+                          <node concept="37vLTw" id="6eqBO5DFe5d" role="37wK5m">
+                            <ref role="3cqZAo" node="2fbYT1EvXu" resolve="mpsProject" />
                           </node>
                         </node>
                         <node concept="Xl_RD" id="2fbYT1EwgT" role="37wK5m">
@@ -111830,6 +111863,9 @@
                     </node>
                     <node concept="37vLTw" id="2fbYT1InO3" role="37wK5m">
                       <ref role="3cqZAo" node="2fbYT1InAR" resolve="dryRun" />
+                    </node>
+                    <node concept="37vLTw" id="6eqBO5DEXFX" role="37wK5m">
+                      <ref role="3cqZAo" node="2fbYT1InAH" resolve="mpsProject" />
                     </node>
                   </node>
                   <node concept="Xl_RD" id="2fbYT1InJ0" role="37wK5m">
@@ -127001,6 +127037,12 @@
         <property role="TrG5h" value="dryRun" />
         <node concept="10P_77" id="2fbYT1C3X$" role="1tU5fm" />
       </node>
+      <node concept="37vLTG" id="6eqBO5DxkMx" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="6eqBO5DxkP3" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+      </node>
       <node concept="3clFbS" id="2fbYT1C3X_" role="3clF47">
         <node concept="3cpWs6" id="2fbYT1C3XA" role="3cqZAp">
           <node concept="2YIFZM" id="6CwkNK26JHg" role="3cqZAk">
@@ -127011,6 +127053,9 @@
             </node>
             <node concept="37vLTw" id="2fbYT1C3XR" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1C3Xz" resolve="dryRun" />
+            </node>
+            <node concept="37vLTw" id="6eqBO5Dxl2n" role="37wK5m">
+              <ref role="3cqZAo" node="6eqBO5DxkMx" resolve="project" />
             </node>
           </node>
         </node>
