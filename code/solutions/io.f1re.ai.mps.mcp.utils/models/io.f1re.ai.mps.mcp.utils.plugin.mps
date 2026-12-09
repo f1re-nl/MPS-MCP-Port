@@ -22744,5 +22744,20 @@
       </node>
     </node>
   </node>
+  <node concept="312cEu" id="6eqBO5CFiTa">
+    <property role="TrG5h" value="McpConfigVars" />
+    <node concept="3Tm1VV" id="6eqBO5CFiTb" role="1B3o_S" />
+    <node concept="Wx3nA" id="6eqBO5CFiVk" role="jymVt">
+      <property role="TrG5h" value="MCP_TOOL_PREFIX" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3uibUv" id="6eqBO5CFiVn" role="1tU5fm">
+        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+      </node>
+      <node concept="Xl_RD" id="6eqBO5CFiVo" role="33vP2m">
+        <property role="Xl_RC" value="f1re-mcp-" />
+      </node>
+      <node concept="3Tm1VV" id="6eqBO5CFiVp" role="1B3o_S" />
+    </node>
+  </node>
 </model>
 

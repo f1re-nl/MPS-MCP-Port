@@ -1845,8 +1845,19 @@
                             <property role="Xl_RC" value="These cannot be used as target references — they are an internal encoding that differs from the persistent references used by the MCP API. " />
                           </node>
                         </node>
-                        <node concept="Xl_RD" id="5nWn_qyNKfH" role="3uHU7w">
-                          <property role="Xl_RC" value="Use the persistent reference from mps_mcp_print_node output instead (e.g. 'r:&lt;modelId&gt;/&lt;nodeId&gt;'). " />
+                        <node concept="3cpWs3" id="6fXRL5xxFXn" role="3uHU7w">
+                          <node concept="3cpWs3" id="4oTF0TGkMp6" role="3uHU7B">
+                            <node concept="Xl_RD" id="5nWn_qyNKfH" role="3uHU7B">
+                              <property role="Xl_RC" value="Use the persistent reference from " />
+                            </node>
+                            <node concept="10M0yZ" id="7SpRlNCvixj" role="3uHU7w">
+                              <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                              <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                            </node>
+                          </node>
+                          <node concept="Xl_RD" id="4xhF5Ut1Pvq" role="3uHU7w">
+                            <property role="Xl_RC" value="print-node output instead (e.g. 'r:&lt;modelId&gt;/&lt;nodeId&gt;'). " />
+                          </node>
                         </node>
                       </node>
                       <node concept="Xl_RD" id="5nWn_qyNKfI" role="3uHU7w">
@@ -17408,10 +17419,16 @@
       <node concept="3uibUv" id="5NJc6w6CKlG" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6CKlH" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-initialize-project-for-agents" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6CKlI" role="1B3o_S" />
+      <node concept="3cpWs3" id="74EbfP9Eg6A" role="33vP2m">
+        <node concept="10M0yZ" id="6Oec0j4I_1V" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5F4o7pvSDCf" role="3uHU7w">
+          <property role="Xl_RC" value="initialize-project-for-agents" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6CKlJ" role="jymVt">
       <property role="TrG5h" value="INITIALIZE_PROJECT_FOR_AGENTS_TOOL_SPEC_SHORT_DESCR" />
@@ -21260,10 +21277,16 @@
       <node concept="3uibUv" id="5NJc6w6GXiu" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6GXiv" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-model-dependency" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6GXiw" role="1B3o_S" />
+      <node concept="3cpWs3" id="7Ha6hvTJ4kv" role="33vP2m">
+        <node concept="10M0yZ" id="6XRMQ6aS6DX" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6zp4tT6xcHQ" role="3uHU7w">
+          <property role="Xl_RC" value="model-dependency" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6GXix" role="jymVt">
       <property role="TrG5h" value="MODEL_DEPENDENCY_TOOL_SPEC_SHORT_DESCR" />
@@ -21293,10 +21316,16 @@
       <node concept="3uibUv" id="5NJc6w6GXiE" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6GXiF" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-model-used-language" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6GXiG" role="1B3o_S" />
+      <node concept="3cpWs3" id="6t1FoyyeiMx" role="33vP2m">
+        <node concept="10M0yZ" id="7S5Y7b524oD" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6J81NXkM875" role="3uHU7w">
+          <property role="Xl_RC" value="model-used-language" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6GXiH" role="jymVt">
       <property role="TrG5h" value="MODEL_USED_LANGUAGE_TOOL_SPEC_SHORT_DESCR" />
@@ -21326,10 +21355,16 @@
       <node concept="3uibUv" id="5NJc6w6GXiQ" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6GXiR" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-create-model" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6GXiS" role="1B3o_S" />
+      <node concept="3cpWs3" id="46iIGBbwpON" role="33vP2m">
+        <node concept="10M0yZ" id="4Xw1CV5cQN1" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6YsJinoaZTL" role="3uHU7w">
+          <property role="Xl_RC" value="create-model" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6GXiT" role="jymVt">
       <property role="TrG5h" value="CREATE_MODEL_TOOL_SPEC_SHORT_DESCR" />
@@ -21359,10 +21394,16 @@
       <node concept="3uibUv" id="5NJc6w6GXj2" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6GXj3" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-update-model" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6GXj4" role="1B3o_S" />
+      <node concept="3cpWs3" id="6VP1$8LlQm5" role="33vP2m">
+        <node concept="10M0yZ" id="4UUiPWL63FX" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="4ZoIhzyo2Pq" role="3uHU7w">
+          <property role="Xl_RC" value="update-model" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6GXj5" role="jymVt">
       <property role="TrG5h" value="UPDATE_MODEL_TOOL_SPEC_SHORT_DESCR" />
@@ -28683,10 +28724,16 @@
       <node concept="3uibUv" id="5NJc6w6H$iB" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$iC" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-module-dependency" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$iD" role="1B3o_S" />
+      <node concept="3cpWs3" id="6eqBO5CFiWb" role="33vP2m">
+        <node concept="10M0yZ" id="6eqBO5CFiWe" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6eqBO5CFiWf" role="3uHU7w">
+          <property role="Xl_RC" value="module-dependency" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$iE" role="jymVt">
       <property role="TrG5h" value="MODULE_DEPENDENCY_TOOL_SPEC_SHORT_DESCR" />
@@ -28716,10 +28763,16 @@
       <node concept="3uibUv" id="5NJc6w6H$iN" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$iO" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-get-module-facets" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$iP" role="1B3o_S" />
+      <node concept="3cpWs3" id="53p0X0Cu3Pc" role="33vP2m">
+        <node concept="10M0yZ" id="4I_zGRBO7um" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="7nkA7eWdoGm" role="3uHU7w">
+          <property role="Xl_RC" value="get-module-facets" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$iQ" role="jymVt">
       <property role="TrG5h" value="GET_MODULE_FACETS_TOOL_SPEC_SHORT_DESCR" />
@@ -28749,10 +28802,16 @@
       <node concept="3uibUv" id="5NJc6w6H$iZ" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$j0" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-list-facet-types" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$j1" role="1B3o_S" />
+      <node concept="3cpWs3" id="6OPGz1HU4HD" role="33vP2m">
+        <node concept="10M0yZ" id="4bgD3awM9uv" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6D5fxx6vxvy" role="3uHU7w">
+          <property role="Xl_RC" value="list-facet-types" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$j2" role="jymVt">
       <property role="TrG5h" value="LIST_FACET_TYPES_TOOL_SPEC_SHORT_DESCR" />
@@ -28782,10 +28841,16 @@
       <node concept="3uibUv" id="5NJc6w6H$jb" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$jc" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-search-concepts" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$jd" role="1B3o_S" />
+      <node concept="3cpWs3" id="5_eVWmgCzQ9" role="33vP2m">
+        <node concept="10M0yZ" id="7jRLz1JPb16" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5DvYfp0fuVm" role="3uHU7w">
+          <property role="Xl_RC" value="search-concepts" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$je" role="jymVt">
       <property role="TrG5h" value="SEARCH_CONCEPTS_TOOL_SPEC_SHORT_DESCR" />
@@ -28815,10 +28880,16 @@
       <node concept="3uibUv" id="5NJc6w6H$jn" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$jo" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-get-concept-details" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$jp" role="1B3o_S" />
+      <node concept="3cpWs3" id="7GFtc558cCp" role="33vP2m">
+        <node concept="10M0yZ" id="5G2E7oX4QPZ" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6w2EQFfxuOZ" role="3uHU7w">
+          <property role="Xl_RC" value="get-concept-details" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$jq" role="jymVt">
       <property role="TrG5h" value="GET_CONCEPT_DETAILS_TOOL_SPEC_SHORT_DESCR" />
@@ -28848,10 +28919,16 @@
       <node concept="3uibUv" id="5NJc6w6H$jz" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$j$" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-query-structure" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$j_" role="1B3o_S" />
+      <node concept="3cpWs3" id="5M1YIWABeG$" role="33vP2m">
+        <node concept="10M0yZ" id="7KMn5f1coRi" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6g_RMijwvmH" role="3uHU7w">
+          <property role="Xl_RC" value="query-structure" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$jA" role="jymVt">
       <property role="TrG5h" value="QUERY_STRUCTURE_TOOL_SPEC_SHORT_DESCR" />
@@ -28881,10 +28958,16 @@
       <node concept="3uibUv" id="5NJc6w6H$jJ" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$jK" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-update-module" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$jL" role="1B3o_S" />
+      <node concept="3cpWs3" id="4s_yNMmY9i8" role="33vP2m">
+        <node concept="10M0yZ" id="4pK8Yr$Rbt5" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="4Q1VmR_xXYc" role="3uHU7w">
+          <property role="Xl_RC" value="update-module" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$jM" role="jymVt">
       <property role="TrG5h" value="UPDATE_MODULE_TOOL_SPEC_SHORT_DESCR" />
@@ -28914,10 +28997,16 @@
       <node concept="3uibUv" id="5NJc6w6H$jV" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$jW" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-create-module" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$jX" role="1B3o_S" />
+      <node concept="3cpWs3" id="5eMFbXwBXS4" role="33vP2m">
+        <node concept="10M0yZ" id="4eVcM49kopG" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="4GiNDyjMrvC" role="3uHU7w">
+          <property role="Xl_RC" value="create-module" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$jY" role="jymVt">
       <property role="TrG5h" value="CREATE_MODULE_TOOL_SPEC_SHORT_DESCR" />
@@ -28947,10 +29036,16 @@
       <node concept="3uibUv" id="5NJc6w6H$k7" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6H$k8" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-update-module-facet" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6H$k9" role="1B3o_S" />
+      <node concept="3cpWs3" id="420AN3bsVqP" role="33vP2m">
+        <node concept="10M0yZ" id="4rdOI60$dty" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6Qc7BQmlEQP" role="3uHU7w">
+          <property role="Xl_RC" value="update-module-facet" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6H$ka" role="jymVt">
       <property role="TrG5h" value="UPDATE_MODULE_FACET_TOOL_SPEC_SHORT_DESCR" />
@@ -47724,10 +47819,16 @@
       <node concept="3uibUv" id="5NJc6w6DSgF" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DSgG" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_query_nodes" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DSgH" role="1B3o_S" />
+      <node concept="3cpWs3" id="6aEkioKgWjS" role="33vP2m">
+        <node concept="10M0yZ" id="61UUhDnc74H" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5uCXf4KyCX8" role="3uHU7w">
+          <property role="Xl_RC" value="query-nodes" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w8dcVJ" role="jymVt">
       <property role="TrG5h" value="QUERY_NODES_TOOL_SPEC_SHORT_DESCR" />
@@ -47757,10 +47858,16 @@
       <node concept="3uibUv" id="5NJc6w6DSgN" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DSgO" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_alter_nodes" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DSgP" role="1B3o_S" />
+      <node concept="3cpWs3" id="7RRhVyl1igO" role="33vP2m">
+        <node concept="10M0yZ" id="59sXJOkXgVd" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6aFDmV0s9Pk" role="3uHU7w">
+          <property role="Xl_RC" value="alter-nodes" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w8epM4" role="jymVt">
       <property role="TrG5h" value="ALTER_NODES_TOOL_SPEC_SHORT_DESCR" />
@@ -47790,10 +47897,16 @@
       <node concept="3uibUv" id="5NJc6w6DSgV" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DSgW" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_check_root_node_problems" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DSgX" role="1B3o_S" />
+      <node concept="3cpWs3" id="6MVVFP$rMqM" role="33vP2m">
+        <node concept="10M0yZ" id="7sY2O3GYc_1" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="7$9s0vDmxTJ" role="3uHU7w">
+          <property role="Xl_RC" value="check-root-node-problems" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w8fCwT" role="jymVt">
       <property role="TrG5h" value="CHECK_ROOT_NODE_PROBLEMS_TOOL_SPEC_SHORT_DESCR" />
@@ -47823,10 +47936,16 @@
       <node concept="3uibUv" id="5NJc6w6DSh3" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DSh4" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_print_node" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DSh5" role="1B3o_S" />
+      <node concept="3cpWs3" id="7BlUVWxhP3N" role="33vP2m">
+        <node concept="10M0yZ" id="4EVar2Q20Q8" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6nXyMbI3I32" role="3uHU7w">
+          <property role="Xl_RC" value="print-node" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w8gPrD" role="jymVt">
       <property role="TrG5h" value="PRINT_NODE_TOOL_SPEC_SHORT_DESCR" />
@@ -47856,10 +47975,16 @@
       <node concept="3uibUv" id="5NJc6w6DShb" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DShc" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_update_node" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DShd" role="1B3o_S" />
+      <node concept="3cpWs3" id="57v40LZ1ZVL" role="33vP2m">
+        <node concept="10M0yZ" id="7s9VcmxJbfV" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="7sNZIZV5VLA" role="3uHU7w">
+          <property role="Xl_RC" value="update-node" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w8i2iU" role="jymVt">
       <property role="TrG5h" value="UPDATE_NODE_TOOL_SPEC_SHORT_DESCR" />
@@ -63895,10 +64020,16 @@
       <node concept="3uibUv" id="5NJc6w6J9g_" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6J9gA" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-list-open-projects" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6J9gB" role="1B3o_S" />
+      <node concept="3cpWs3" id="6YNBhj9sr3i" role="33vP2m">
+        <node concept="10M0yZ" id="6Mw8lOrSD8C" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="53OSSSLFJQ_" role="3uHU7w">
+          <property role="Xl_RC" value="list-open-projects" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6J9gC" role="jymVt">
       <property role="TrG5h" value="LIST_OPEN_PROJECTS_TOOL_SPEC_SHORT_DESCR" />
@@ -63928,10 +64059,16 @@
       <node concept="3uibUv" id="5NJc6w6J9gL" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6J9gM" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-reload-all" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6J9gN" role="1B3o_S" />
+      <node concept="3cpWs3" id="4DFEpdyzXQl" role="33vP2m">
+        <node concept="10M0yZ" id="6zsE6V6JhVU" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="76pqjOa4XkU" role="3uHU7w">
+          <property role="Xl_RC" value="reload-all" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6J9gO" role="jymVt">
       <property role="TrG5h" value="RELOAD_ALL_TOOL_SPEC_SHORT_DESCR" />
@@ -63961,10 +64098,16 @@
       <node concept="3uibUv" id="5NJc6w6J9gX" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6J9gY" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-get-project-structure" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6J9gZ" role="1B3o_S" />
+      <node concept="3cpWs3" id="4$fzCN5t0r5" role="33vP2m">
+        <node concept="10M0yZ" id="6gLiUhrDsCV" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="61yBV1p7Bld" role="3uHU7w">
+          <property role="Xl_RC" value="get-project-structure" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6J9h0" role="jymVt">
       <property role="TrG5h" value="GET_PROJECT_STRUCTURE_TOOL_SPEC_SHORT_DESCR" />
@@ -70707,10 +70850,16 @@
       <node concept="3uibUv" id="5NJc6w6JZfU" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZfV" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-open-node" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZfW" role="1B3o_S" />
+      <node concept="3cpWs3" id="5ROaKZtK$PT" role="33vP2m">
+        <node concept="10M0yZ" id="5caPNowD1BS" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="70ATRAU6Ea8" role="3uHU7w">
+          <property role="Xl_RC" value="open-node" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZfX" role="jymVt">
       <property role="TrG5h" value="OPEN_NODE_TOOL_SPEC_SHORT_DESCR" />
@@ -70740,10 +70889,16 @@
       <node concept="3uibUv" id="5NJc6w6JZg6" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZg7" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-create-root-node" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZg8" role="1B3o_S" />
+      <node concept="3cpWs3" id="6eBVmetGMXe" role="33vP2m">
+        <node concept="10M0yZ" id="4Nd4LYk47SN" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="663DfD7jc4N" role="3uHU7w">
+          <property role="Xl_RC" value="create-root-node" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZg9" role="jymVt">
       <property role="TrG5h" value="CREATE_ROOT_NODE_TOOL_SPEC_SHORT_DESCR" />
@@ -70773,10 +70928,16 @@
       <node concept="3uibUv" id="5NJc6w6JZgi" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZgj" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-insert-root-node-from-json" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZgk" role="1B3o_S" />
+      <node concept="3cpWs3" id="6ytaiBOgH1Q" role="33vP2m">
+        <node concept="10M0yZ" id="73xpEpPGZUD" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6dbjh2ELVSD" role="3uHU7w">
+          <property role="Xl_RC" value="insert-root-node-from-json" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZgl" role="jymVt">
       <property role="TrG5h" value="INSERT_ROOT_NODE_FROM_JSON_TOOL_SPEC_SHORT_DESCR" />
@@ -70806,10 +70967,16 @@
       <node concept="3uibUv" id="5NJc6w6JZgu" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZgv" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-update-root-node-from-json" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZgw" role="1B3o_S" />
+      <node concept="3cpWs3" id="5khf4HhmSs7" role="33vP2m">
+        <node concept="10M0yZ" id="54l5S0dN884" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="7HCP2ggZEDx" role="3uHU7w">
+          <property role="Xl_RC" value="update-root-node-from-json" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZgx" role="jymVt">
       <property role="TrG5h" value="UPDATE_ROOT_NODE_FROM_JSON_TOOL_SPEC_SHORT_DESCR" />
@@ -70839,10 +71006,16 @@
       <node concept="3uibUv" id="5NJc6w6JZgE" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZgF" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-search-root-node-by-name" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZgG" role="1B3o_S" />
+      <node concept="3cpWs3" id="4uNiAP0JBuh" role="33vP2m">
+        <node concept="10M0yZ" id="7rozGEwa$S3" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="4XhsSsDtoty" role="3uHU7w">
+          <property role="Xl_RC" value="search-root-node-by-name" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZgH" role="jymVt">
       <property role="TrG5h" value="SEARCH_ROOT_NODE_BY_NAME_TOOL_SPEC_SHORT_DESCR" />
@@ -70872,10 +71045,16 @@
       <node concept="3uibUv" id="5NJc6w6JZgQ" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6JZgR" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-get-current-editor-root-node" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6JZgS" role="1B3o_S" />
+      <node concept="3cpWs3" id="4OCrgsS$e19" role="33vP2m">
+        <node concept="10M0yZ" id="4qO$gPPIV20" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6KqzkcNG7N4" role="3uHU7w">
+          <property role="Xl_RC" value="get-current-editor-root-node" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6JZgT" role="jymVt">
       <property role="TrG5h" value="GET_CURRENT_EDITOR_ROOT_NODE_TOOL_SPEC_SHORT_DESCR" />
@@ -72544,7 +72723,7 @@
                         <node concept="3SKdUt" id="5nWn_qyTbQv" role="3cqZAp">
                           <node concept="1PaTwC" id="5nWn_qyTbQw" role="1aUNEU">
                             <node concept="3oM_SD" id="5nWn_qyTbQx" role="1PaTwD">
-                              <property role="3oM_SC" value="mps_mcp_insert_root_node_from_json" />
+                              <property role="3oM_SC" value="f1re-mcp-insert-root-node-from-json" />
                             </node>
                             <node concept="3oM_SD" id="5nWn_qyTbQy" role="1PaTwD">
                               <property role="3oM_SC" value="/" />
@@ -76990,8 +77169,19 @@
                   <node concept="2YIFZM" id="6CwkNK26JCQ" role="37wK5m">
                     <ref role="37wK5l" to="sfyv:5nWn_qy_8QW" resolve="errJson" />
                     <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
-                    <node concept="Xl_RD" id="5nWn_qyVeEq" role="37wK5m">
-                      <property role="Xl_RC" value="Scope 'roots' is not supported by f1re-mcp-search-root-node-by-name; use 'all', 'editable', 'models', or 'modules'." />
+                    <node concept="3cpWs3" id="457pYLCwZhh" role="37wK5m">
+                      <node concept="3cpWs3" id="4nJCM8LNohK" role="3uHU7B">
+                        <node concept="Xl_RD" id="5nWn_qyVeEq" role="3uHU7B">
+                          <property role="Xl_RC" value="Scope 'roots' is not supported by " />
+                        </node>
+                        <node concept="10M0yZ" id="7K8NToiASvg" role="3uHU7w">
+                          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="7JF2NOv6CDT" role="3uHU7w">
+                        <property role="Xl_RC" value="search-root-node-by-name; use 'all', 'editable', 'models', or 'modules'." />
+                      </node>
                     </node>
                     <node concept="Rm8GO" id="5nWn_qyVf49" role="37wK5m">
                       <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="AbstractOps.McpErrorCode" />
@@ -78463,10 +78653,16 @@
       <node concept="3uibUv" id="5NJc6w6KDOT" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6KDOU" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-create-run-configuration" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6KDOV" role="1B3o_S" />
+      <node concept="3cpWs3" id="4hwlHDGldnd" role="33vP2m">
+        <node concept="10M0yZ" id="5yezW6Ci4aC" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="7zLX3pzYssS" role="3uHU7w">
+          <property role="Xl_RC" value="create-run-configuration" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6KDOW" role="jymVt">
       <property role="TrG5h" value="CREATE_RUN_CONFIGURATION_TOOL_SPEC_SHORT_DESCR" />
@@ -85209,10 +85405,16 @@
       <node concept="3uibUv" id="5NJc6w6FRAP" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6FRAQ" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-list-node-intentions" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6FRAR" role="1B3o_S" />
+      <node concept="3cpWs3" id="4ky7hSPB$zb" role="33vP2m">
+        <node concept="10M0yZ" id="4SfzNh5losm" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6wMtutmxw$B" role="3uHU7w">
+          <property role="Xl_RC" value="list-node-intentions" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6FRAS" role="jymVt">
       <property role="TrG5h" value="LIST_NODE_INTENTIONS_TOOL_SPEC_SHORT_DESCR" />
@@ -85231,10 +85433,32 @@
       <node concept="3uibUv" id="5NJc6w6FRAX" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6FRAY" role="33vP2m">
-        <property role="Xl_RC" value="[generic] lists the intentions and quick-fixes available on an MPS node - the headless equivalent of the editor's Alt+Enter menu, so an agent can discover and then apply a context action without opening an editor. Returns a temp-file path whose JSON is an array of entries; each has type (intention or quickFix), id (pass to f1re-mcp-apply-intention), kind (ERROR, QUICKFIX, MIGRATION or NORMAL), description (the row text), targetNode (the node the entry applies to - pass THIS as nodeReference to apply), and declarationNode (inspect with mps_mcp_print_node). parameterized entries need description on apply; enabled:false marks user-disabled intentions, omitted when enabled. quickFix entries also carry problemMessage and autoApplicable. includeAncestors (default true) mirrors the editor by also listing ancestor-node actions; includeDisabled lists disabled intentions; includeQuickFixes (default true) merges checker quick-fixes. Surround-with intentions are not listed." />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6FRAZ" role="1B3o_S" />
+      <node concept="3cpWs3" id="7HfPW0Xvwy4" role="33vP2m">
+        <node concept="3cpWs3" id="6$WBIpVEnU0" role="3uHU7B">
+          <node concept="3cpWs3" id="5bWD3m0gXzM" role="3uHU7B">
+            <node concept="3cpWs3" id="59gsA4bfKMw" role="3uHU7B">
+              <node concept="Xl_RD" id="5NJc6w6FRAY" role="3uHU7B">
+                <property role="Xl_RC" value="[generic] lists the intentions and quick-fixes available on an MPS node - the headless equivalent of the editor's Alt+Enter menu, so an agent can discover and then apply a context action without opening an editor. Returns a temp-file path whose JSON is an array of entries; each has type (intention or quickFix), id (pass to " />
+              </node>
+              <node concept="10M0yZ" id="4iQSP1VOCQz" role="3uHU7w">
+                <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="6CeQ4zn4X9a" role="3uHU7w">
+              <property role="Xl_RC" value="apply-intention), kind (ERROR, QUICKFIX, MIGRATION or NORMAL), description (the row text), targetNode (the node the entry applies to - pass THIS as nodeReference to apply), and declarationNode (inspect with " />
+            </node>
+          </node>
+          <node concept="10M0yZ" id="5jdkH5euey5" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="5PcCtTljSeO" role="3uHU7w">
+          <property role="Xl_RC" value="print-node). parameterized entries need description on apply; enabled:false marks user-disabled intentions, omitted when enabled. quickFix entries also carry problemMessage and autoApplicable. includeAncestors (default true) mirrors the editor by also listing ancestor-node actions; includeDisabled lists disabled intentions; includeQuickFixes (default true) merges checker quick-fixes. Surround-with intentions are not listed." />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6FRB0" role="jymVt">
       <property role="TrG5h" value="APPLY_INTENTION_TOOL_SPEC_NAME" />
@@ -85242,10 +85466,16 @@
       <node concept="3uibUv" id="5NJc6w6FRB1" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6FRB2" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-apply-intention" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6FRB3" role="1B3o_S" />
+      <node concept="3cpWs3" id="7uXg8PxdG7b" role="33vP2m">
+        <node concept="10M0yZ" id="63xS787ThbK" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5vFKrYMqd9D" role="3uHU7w">
+          <property role="Xl_RC" value="apply-intention" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6FRB4" role="jymVt">
       <property role="TrG5h" value="APPLY_INTENTION_TOOL_SPEC_SHORT_DESCR" />
@@ -85264,10 +85494,32 @@
       <node concept="3uibUv" id="5NJc6w6FRB9" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6FRBa" role="33vP2m">
-        <property role="Xl_RC" value="[generic] applies one intention or quick-fix - an entry from f1re-mcp-list-node-intentions, or a quickFixes entry from mps_mcp_check_root_node_problems - on a node, headlessly. Pass nodeReference = the entry's targetNode (for quick-fixes from the check report, the problem node's reference) and intentionId = the entry's id. description disambiguates when several instances share the id; problemMessage pins a quick-fix to a specific problem. The intention path is tried first, then the quick-fix path. On success returns applied, type, description, targetNode and problems.before/after error and warning counts; an unknown id yields NOT_FOUND with a hint to re-list. port note: the apply runs in a write action rather than an undoable command, so it does not form a single undo step in the IDE; the applied intention may also write outside the target model, and only the target model is saved automatically." />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6FRBb" role="1B3o_S" />
+      <node concept="3cpWs3" id="5rBnWOB8zv2" role="33vP2m">
+        <node concept="3cpWs3" id="6HxPeEtOyrd" role="3uHU7B">
+          <node concept="3cpWs3" id="7jVeVU_hK36" role="3uHU7B">
+            <node concept="3cpWs3" id="5GpwpwTuJ3n" role="3uHU7B">
+              <node concept="Xl_RD" id="5NJc6w6FRBa" role="3uHU7B">
+                <property role="Xl_RC" value="[generic] applies one intention or quick-fix - an entry from " />
+              </node>
+              <node concept="10M0yZ" id="49NF0Dkx_rv" role="3uHU7w">
+                <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="6TTMY26viac" role="3uHU7w">
+              <property role="Xl_RC" value="list-node-intentions, or a quickFixes entry from " />
+            </node>
+          </node>
+          <node concept="10M0yZ" id="7DOVfWzwUkE" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="5ks6kTVZ2WM" role="3uHU7w">
+          <property role="Xl_RC" value="check-root-node-problems - on a node, headlessly. Pass nodeReference = the entry's targetNode (for quick-fixes from the check report, the problem node's reference) and intentionId = the entry's id. description disambiguates when several instances share the id; problemMessage pins a quick-fix to a specific problem. The intention path is tried first, then the quick-fix path. On success returns applied, type, description, targetNode and problems.before/after error and warning counts; an unknown id yields NOT_FOUND with a hint to re-list. port note: the apply runs in a write action rather than an undoable command, so it does not form a single undo step in the IDE; the applied intention may also write outside the target model, and only the target model is saved automatically." />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="3Kc_v6PIyrk" role="jymVt">
       <property role="TrG5h" value="OUTCOME_APPLIED" />
@@ -88058,8 +88310,19 @@
                             </node>
                           </node>
                         </node>
-                        <node concept="Xl_RD" id="3Kc_v6PIyD2" role="3uHU7w">
-                          <property role="Xl_RC" value=". This intention may require an open editor UI. The model may be partially modified; re-run mps_mcp_check_root_node_problems or undo in the IDE." />
+                        <node concept="3cpWs3" id="7bs_grWjVv2" role="3uHU7w">
+                          <node concept="3cpWs3" id="5E9mr3O_gCh" role="3uHU7B">
+                            <node concept="Xl_RD" id="3Kc_v6PIyD2" role="3uHU7B">
+                              <property role="Xl_RC" value=". This intention may require an open editor UI. The model may be partially modified; re-run " />
+                            </node>
+                            <node concept="10M0yZ" id="5kpFXtUPMt6" role="3uHU7w">
+                              <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                              <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                            </node>
+                          </node>
+                          <node concept="Xl_RD" id="5vqVQ7NXSlG" role="3uHU7w">
+                            <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
+                          </node>
                         </node>
                       </node>
                     </node>
@@ -88909,8 +89172,19 @@
                         </node>
                       </node>
                     </node>
-                    <node concept="Xl_RD" id="3Kc_v6PIyHy" role="3uHU7w">
-                      <property role="Xl_RC" value=". The model may be partially modified; re-run mps_mcp_check_root_node_problems or undo in the IDE." />
+                    <node concept="3cpWs3" id="7DCDyZY0ckr" role="3uHU7w">
+                      <node concept="3cpWs3" id="52GHTSwyXfn" role="3uHU7B">
+                        <node concept="Xl_RD" id="3Kc_v6PIyHy" role="3uHU7B">
+                          <property role="Xl_RC" value=". The model may be partially modified; re-run " />
+                        </node>
+                        <node concept="10M0yZ" id="4r_jN0LY0OO" role="3uHU7w">
+                          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="4zo6m8Zib2v" role="3uHU7w">
+                        <property role="Xl_RC" value="check-root-node-problems or undo in the IDE." />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -89539,8 +89813,19 @@
                                     <ref role="3cqZAo" node="3Kc_v6PIyHS" resolve="intentionId" />
                                   </node>
                                 </node>
-                                <node concept="Xl_RD" id="3Kc_v6PID2$" role="3uHU7w">
-                                  <property role="Xl_RC" value="' not available on this node - re-run f1re-mcp-list-node-intentions; the model may have changed" />
+                                <node concept="3cpWs3" id="5$xE9Al5tvV" role="3uHU7w">
+                                  <node concept="3cpWs3" id="5EcPsCiH9Rc" role="3uHU7B">
+                                    <node concept="Xl_RD" id="3Kc_v6PID2$" role="3uHU7B">
+                                      <property role="Xl_RC" value="' not available on this node - re-run " />
+                                    </node>
+                                    <node concept="10M0yZ" id="4GwZ_AL9EJ7" role="3uHU7w">
+                                      <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                                      <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                                    </node>
+                                  </node>
+                                  <node concept="Xl_RD" id="6GY27jA0iQL" role="3uHU7w">
+                                    <property role="Xl_RC" value="list-node-intentions; the model may have changed" />
+                                  </node>
                                 </node>
                               </node>
                               <node concept="Rm8GO" id="3Kc_v6PID2_" role="37wK5m">
@@ -96283,8 +96568,19 @@
                         </node>
                       </node>
                     </node>
-                    <node concept="Xl_RD" id="2fbYT1BLgz" role="3uHU7w">
-                      <property role="Xl_RC" value=". Run mps_mcp_alter_nodes with operation=MAKE, rebuild=true, and the language module (not just the structure model) as the target, then retry; restart MPS if it persists." />
+                    <node concept="3cpWs3" id="4I6xKpVIksm" role="3uHU7w">
+                      <node concept="3cpWs3" id="5jFkvhpDo2R" role="3uHU7B">
+                        <node concept="Xl_RD" id="2fbYT1BLgz" role="3uHU7B">
+                          <property role="Xl_RC" value=". Run " />
+                        </node>
+                        <node concept="10M0yZ" id="4ZVBOUlxM$k" role="3uHU7w">
+                          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="51esrYjk6uB" role="3uHU7w">
+                        <property role="Xl_RC" value="alter-nodes with operation=MAKE, rebuild=true, and the language module (not just the structure model) as the target, then retry; restart MPS if it persists." />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -96544,9 +96840,6 @@
       <node concept="3uibUv" id="68XnLXH65vn" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="68XnLXH65vo" role="33vP2m">
-        <property role="Xl_RC" value="Run mps_mcp_alter_nodes with operation=MAKE on the language's structure model, then retry." />
-      </node>
       <node concept="3Tm1VV" id="68XnLXH65vp" role="1B3o_S" />
       <node concept="z59LJ" id="68XnLXH65vq" role="lGtFl">
         <node concept="TZ5HA" id="68XnLXH65$W" role="TZ5H$">
@@ -96560,15 +96853,26 @@
           </node>
         </node>
       </node>
+      <node concept="3cpWs3" id="4Q3v2YlZncr" role="33vP2m">
+        <node concept="3cpWs3" id="7j6bbD5aqht" role="3uHU7B">
+          <node concept="Xl_RD" id="68XnLXH65vo" role="3uHU7B">
+            <property role="Xl_RC" value="Run " />
+          </node>
+          <node concept="10M0yZ" id="5ClXfnSsfkq" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="5ljFpEoqvTD" role="3uHU7w">
+          <property role="Xl_RC" value="alter-nodes with operation=MAKE on the language's structure model, then retry." />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="68XnLXH65vr" role="jymVt">
       <property role="TrG5h" value="DESCRIPTOR_REBUILD_INSTRUCTION_HOLLOW" />
       <property role="3TUv4t" value="true" />
       <node concept="3uibUv" id="68XnLXH65vs" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
-      <node concept="Xl_RD" id="68XnLXH65vt" role="33vP2m">
-        <property role="Xl_RC" value="Run mps_mcp_alter_nodes with operation=MAKE and rebuild=true targeting the language module (a model-scoped make can leave a never-deployed language's runtime hollow), then retry. (f1re-mcp-reload-all alone is not sufficient - the language-aspect descriptor classes on disk are still stale until a clean rebuild.)" />
       </node>
       <node concept="3Tm1VV" id="68XnLXH65vu" role="1B3o_S" />
       <node concept="z59LJ" id="68XnLXH65vv" role="lGtFl">
@@ -96591,6 +96895,31 @@
           <node concept="1dT_AC" id="68XnLXH65_7" role="1dT_Ay">
             <property role="1dT_AB" value="are still stale." />
           </node>
+        </node>
+      </node>
+      <node concept="3cpWs3" id="6qM08O7wPYV" role="33vP2m">
+        <node concept="3cpWs3" id="5KpoHLU9rCn" role="3uHU7B">
+          <node concept="3cpWs3" id="66Qjc2ANXAw" role="3uHU7B">
+            <node concept="3cpWs3" id="7QlFSXUIhy$" role="3uHU7B">
+              <node concept="Xl_RD" id="68XnLXH65vt" role="3uHU7B">
+                <property role="Xl_RC" value="Run " />
+              </node>
+              <node concept="10M0yZ" id="5_4hFnjc4Qo" role="3uHU7w">
+                <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="6t72OqGniB5" role="3uHU7w">
+              <property role="Xl_RC" value="alter-nodes with operation=MAKE and rebuild=true targeting the language module (a model-scoped make can leave a never-deployed language's runtime hollow), then retry. (" />
+            </node>
+          </node>
+          <node concept="10M0yZ" id="5i1gr9uiIal" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="6iLiDIBiUAJ" role="3uHU7w">
+          <property role="Xl_RC" value="reload-all alone is not sufficient - the language-aspect descriptor classes on disk are still stale until a clean rebuild.)" />
         </node>
       </node>
     </node>
@@ -104921,7 +105250,7 @@
     <node concept="3UR2Jj" id="2fbYT1IY65" role="lGtFl">
       <node concept="TZ5HA" id="2fbYT1IY6f" role="TZ5H$">
         <node concept="1dT_AC" id="2fbYT1IY6g" role="1dT_Ay">
-          <property role="1dT_AB" value=" mps_mcp_alter_structure: creates concepts and enums and manages/renames properties, children and" />
+          <property role="1dT_AB" value=" f1re-mcp-alter-structure: creates concepts and enums and manages/renames properties, children and" />
         </node>
       </node>
       <node concept="TZ5HA" id="2fbYT1IY6h" role="TZ5H$">
@@ -104956,7 +105285,7 @@
       </node>
       <node concept="TZ5HA" id="2fbYT1IY6t" role="TZ5H$">
         <node concept="1dT_AC" id="2fbYT1IY6u" role="1dT_Ay">
-          <property role="1dT_AB" value=" - the query half of the upstream toolset (mps_mcp_query_structure) is not ported here; the" />
+          <property role="1dT_AB" value=" - the query half of the upstream toolset (f1re-mcp-query-structure) is not ported here; the" />
         </node>
       </node>
       <node concept="TZ5HA" id="2fbYT1IY6v" role="TZ5H$">
@@ -104986,10 +105315,16 @@
       <node concept="3uibUv" id="5NJc6w6F60z" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6F60$" role="33vP2m">
-        <property role="Xl_RC" value="mps_mcp_alter_structure" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6F60_" role="1B3o_S" />
+      <node concept="3cpWs3" id="7T7Iex2yNSS" role="33vP2m">
+        <node concept="10M0yZ" id="79U28LC_2Ue" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5Waoi_PiVWL" role="3uHU7w">
+          <property role="Xl_RC" value="alter-structure" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6F60A" role="jymVt">
       <property role="TrG5h" value="ALTER_STRUCTURE_TOOL_SPEC_SHORT_DESCR" />
@@ -117683,10 +118018,16 @@
       <node concept="3uibUv" id="5NJc6w6GrTo" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6GrTp" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-parse-java-and-insert" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6GrTq" role="1B3o_S" />
+      <node concept="3cpWs3" id="7IXTYa794eU" role="33vP2m">
+        <node concept="10M0yZ" id="4WS5cRg8ZY1" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6paw54c9hyy" role="3uHU7w">
+          <property role="Xl_RC" value="parse-java-and-insert" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6GrTr" role="jymVt">
       <property role="TrG5h" value="PARSE_JAVA_AND_INSERT_TOOL_SPEC_SHORT_DESCR" />
@@ -135782,10 +136123,16 @@
       <node concept="3uibUv" id="5NJc6w6DLJx" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6DLJy" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-scaffold-editor" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6DLJz" role="1B3o_S" />
+      <node concept="3cpWs3" id="7d_sRbV1aw9" role="33vP2m">
+        <node concept="10M0yZ" id="6njZd3WWuaR" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="5EBQy6xxgbg" role="3uHU7w">
+          <property role="Xl_RC" value="scaffold-editor" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6DLJ$" role="jymVt">
       <property role="TrG5h" value="SCAFFOLD_EDITOR_TOOL_SPEC_SHORT_DESCR" />
@@ -137585,10 +137932,16 @@
       <node concept="3uibUv" id="5NJc6w6Fd_6" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6Fd_7" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-get-run-configurations" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6Fd_8" role="1B3o_S" />
+      <node concept="3cpWs3" id="7jvts$tWtzR" role="33vP2m">
+        <node concept="10M0yZ" id="5lJEgEB8s2J" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="6_e_8Squ$K2" role="3uHU7w">
+          <property role="Xl_RC" value="get-run-configurations" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6Fd_9" role="jymVt">
       <property role="TrG5h" value="GET_RUN_CONFIGURATIONS_TOOL_SPEC_SHORT_DESCR" />
@@ -137607,10 +137960,32 @@
       <node concept="3uibUv" id="5NJc6w6Fd_e" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6Fd_f" role="33vP2m">
-        <property role="Xl_RC" value="[generic] lists the project's existing run configurations with their names and, when available, launch details (program arguments, working directory, environment variables) and `supportsDynamicLaunchOverrides`. Pass a returned `name` as `configurationName` to `f1re-mcp-execute-run-configuration`. `supportsDynamicLaunchOverrides` is the source-of-truth flag for the one-time launch overrides (`programArguments`, `workingDirectory`, `envs`) of `f1re-mcp-execute-run-configuration`." />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6Fd_g" role="1B3o_S" />
+      <node concept="3cpWs3" id="5h8JFHTvzu6" role="33vP2m">
+        <node concept="3cpWs3" id="58fzUxk9I_w" role="3uHU7B">
+          <node concept="3cpWs3" id="5zoYfsdw39W" role="3uHU7B">
+            <node concept="3cpWs3" id="57YHY251PvG" role="3uHU7B">
+              <node concept="Xl_RD" id="5NJc6w6Fd_f" role="3uHU7B">
+                <property role="Xl_RC" value="[generic] lists the project's existing run configurations with their names and, when available, launch details (program arguments, working directory, environment variables) and `supportsDynamicLaunchOverrides`. Pass a returned `name` as `configurationName` to `" />
+              </node>
+              <node concept="10M0yZ" id="5mEOUYjZr6y" role="3uHU7w">
+                <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="6xdSQFj4prs" role="3uHU7w">
+              <property role="Xl_RC" value="execute-run-configuration`. `supportsDynamicLaunchOverrides` is the source-of-truth flag for the one-time launch overrides (`programArguments`, `workingDirectory`, `envs`) of `" />
+            </node>
+          </node>
+          <node concept="10M0yZ" id="5f4RVEYZCFs" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="5yRCCpTDm$f" role="3uHU7w">
+          <property role="Xl_RC" value="execute-run-configuration`." />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6Fd_h" role="jymVt">
       <property role="TrG5h" value="EXECUTE_RUN_CONFIGURATION_TOOL_SPEC_NAME" />
@@ -137618,10 +137993,16 @@
       <node concept="3uibUv" id="5NJc6w6Fd_i" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6Fd_j" role="33vP2m">
-        <property role="Xl_RC" value="f1re-mcp-execute-run-configuration" />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6Fd_k" role="1B3o_S" />
+      <node concept="3cpWs3" id="5MnNAY_ctN6" role="33vP2m">
+        <node concept="10M0yZ" id="68tSi1wvn6N" role="3uHU7B">
+          <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+          <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+        </node>
+        <node concept="Xl_RD" id="63WAF66Tukr" role="3uHU7w">
+          <property role="Xl_RC" value="execute-run-configuration" />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="5NJc6w6Fd_l" role="jymVt">
       <property role="TrG5h" value="EXECUTE_RUN_CONFIGURATION_TOOL_SPEC_SHORT_DESCR" />
@@ -137640,10 +138021,32 @@
       <node concept="3uibUv" id="5NJc6w6Fd_q" role="1tU5fm">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
       </node>
-      <node concept="Xl_RD" id="5NJc6w6Fd_r" role="33vP2m">
-        <property role="Xl_RC" value="[generic] runs an existing run configuration by name (see `f1re-mcp-get-run-configurations`, or create one with `f1re-mcp-create-run-configuration`) and waits up to `timeout` milliseconds for it to finish. With waitForExit=false it returns as soon as the process has started. If the timeout expires, the process keeps running in the background and `exitCode` is omitted. Before-launch tasks (e.g. make) run first and do not count against `timeout`. Optional launch overrides (`programArguments`, `workingDirectory`, `envs`) apply to this run only, are not persisted, and are only accepted by configurations whose `supportsDynamicLaunchOverrides` is true. Returns the output snapshot, the exit code when terminated, and `fullOutputPath` when the output is truncated or the process is still running." />
-      </node>
       <node concept="3Tm6S6" id="5NJc6w6Fd_s" role="1B3o_S" />
+      <node concept="3cpWs3" id="4x6SVoCTDMW" role="33vP2m">
+        <node concept="3cpWs3" id="4$wermg9zSd" role="3uHU7B">
+          <node concept="3cpWs3" id="4CrEpbyepvy" role="3uHU7B">
+            <node concept="3cpWs3" id="5ZvSNSlkJoB" role="3uHU7B">
+              <node concept="Xl_RD" id="5NJc6w6Fd_r" role="3uHU7B">
+                <property role="Xl_RC" value="[generic] runs an existing run configuration by name (see `" />
+              </node>
+              <node concept="10M0yZ" id="43BQJgxvgyn" role="3uHU7w">
+                <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="6ot1EwqsM4H" role="3uHU7w">
+              <property role="Xl_RC" value="get-run-configurations`, or create one with `" />
+            </node>
+          </node>
+          <node concept="10M0yZ" id="6e6hvZ32OpQ" role="3uHU7w">
+            <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+            <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+          </node>
+        </node>
+        <node concept="Xl_RD" id="4LN05pePyn_" role="3uHU7w">
+          <property role="Xl_RC" value="create-run-configuration`) and waits up to `timeout` milliseconds for it to finish. With waitForExit=false it returns as soon as the process has started. If the timeout expires, the process keeps running in the background and `exitCode` is omitted. Before-launch tasks (e.g. make) run first and do not count against `timeout`. Optional launch overrides (`programArguments`, `workingDirectory`, `envs`) apply to this run only, are not persisted, and are only accepted by configurations whose `supportsDynamicLaunchOverrides` is true. Returns the output snapshot, the exit code when terminated, and `fullOutputPath` when the output is truncated or the process is still running." />
+        </node>
+      </node>
     </node>
     <node concept="Wx3nA" id="AdckQJ3CJ_" role="jymVt">
       <property role="TrG5h" value="OUTPUT_PREVIEW_LIMIT" />
@@ -138351,8 +138754,19 @@
                 <node concept="Xl_RD" id="AdckQJ3HXl" role="37wK5m">
                   <property role="Xl_RC" value="string" />
                 </node>
-                <node concept="Xl_RD" id="AdckQJ3HXm" role="37wK5m">
-                  <property role="Xl_RC" value="Run configuration name. Pass this value as `configurationName` to `f1re-mcp-execute-run-configuration`." />
+                <node concept="3cpWs3" id="6KHgvZ8OAxN" role="37wK5m">
+                  <node concept="3cpWs3" id="7U27QSrMwRY" role="3uHU7B">
+                    <node concept="Xl_RD" id="AdckQJ3HXm" role="3uHU7B">
+                      <property role="Xl_RC" value="Run configuration name. Pass this value as `configurationName` to `" />
+                    </node>
+                    <node concept="10M0yZ" id="6NhLzFtmMxX" role="3uHU7w">
+                      <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                      <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="5C4WdbrWpli" role="3uHU7w">
+                    <property role="Xl_RC" value="execute-run-configuration`." />
+                  </node>
                 </node>
               </node>
             </node>
@@ -138397,8 +138811,19 @@
                 <node concept="Xl_RD" id="AdckQJ3HXv" role="37wK5m">
                   <property role="Xl_RC" value="boolean" />
                 </node>
-                <node concept="Xl_RD" id="AdckQJ3HXw" role="37wK5m">
-                  <property role="Xl_RC" value="Whether this run configuration supports one-time launch overrides for `programArguments`, `workingDirectory`, and `envs`. Only pass those override parameters to `f1re-mcp-execute-run-configuration` when this is true." />
+                <node concept="3cpWs3" id="4O3JJ4iajwf" role="37wK5m">
+                  <node concept="3cpWs3" id="6SfqBLewHxR" role="3uHU7B">
+                    <node concept="Xl_RD" id="AdckQJ3HXw" role="3uHU7B">
+                      <property role="Xl_RC" value="Whether this run configuration supports one-time launch overrides for `programArguments`, `workingDirectory`, and `envs`. Only pass those override parameters to `" />
+                    </node>
+                    <node concept="10M0yZ" id="68Vd56vidA9" role="3uHU7w">
+                      <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                      <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="71_I3K1cFg5" role="3uHU7w">
+                    <property role="Xl_RC" value="execute-run-configuration` when this is true." />
+                  </node>
                 </node>
               </node>
             </node>
@@ -139169,8 +139594,19 @@
                 <node concept="Xl_RD" id="AdckQJ3I4X" role="37wK5m">
                   <property role="Xl_RC" value="string" />
                 </node>
-                <node concept="Xl_RD" id="AdckQJ3I4Y" role="37wK5m">
-                  <property role="Xl_RC" value="Name of the existing run configuration to execute, as returned by `f1re-mcp-get-run-configurations`." />
+                <node concept="3cpWs3" id="5zEm4v24prt" role="37wK5m">
+                  <node concept="3cpWs3" id="5mSqZFMM1AL" role="3uHU7B">
+                    <node concept="Xl_RD" id="AdckQJ3I4Y" role="3uHU7B">
+                      <property role="Xl_RC" value="Name of the existing run configuration to execute, as returned by `" />
+                    </node>
+                    <node concept="10M0yZ" id="7U$O72rySZD" role="3uHU7w">
+                      <ref role="1PxDUh" to="sfyv:6eqBO5CFiTa" resolve="McpConfigVars" />
+                      <ref role="3cqZAo" to="sfyv:6eqBO5CFiVk" resolve="MCP_TOOL_PREFIX" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="5B57IuKmH2_" role="3uHU7w">
+                    <property role="Xl_RC" value="get-run-configurations`." />
+                  </node>
                 </node>
               </node>
             </node>
