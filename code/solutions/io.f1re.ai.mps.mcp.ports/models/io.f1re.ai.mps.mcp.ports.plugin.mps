@@ -83408,18 +83408,18 @@
             <node concept="3uibUv" id="2fbYT1yIUK" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
             </node>
-            <node concept="2YIFZM" id="2fbYT1yK3m" role="33vP2m">
-              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-              <ref role="37wK5l" node="2fbYT1xRtt" resolve="resolveModelOf" />
-              <node concept="2OqwBi" id="2fbYT1yKTo" role="37wK5m">
-                <node concept="37vLTw" id="2fbYT1yKHC" role="2Oq$k0">
+            <node concept="2YIFZM" id="32mnXk$tMSb" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyGr2Q" resolve="resolveModel" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="2OqwBi" id="32mnXk$tMSc" role="37wK5m">
+                <node concept="37vLTw" id="32mnXk$tMSd" role="2Oq$k0">
                   <ref role="3cqZAo" node="2fbYT1yIUD" resolve="mpsProject" />
                 </node>
-                <node concept="liA8E" id="2fbYT1yKTp" role="2OqNvi">
+                <node concept="liA8E" id="32mnXk$tMSe" role="2OqNvi">
                   <ref role="37wK5l" to="z1c4:~Project.getRepository()" resolve="getRepository" />
                 </node>
               </node>
-              <node concept="37vLTw" id="2fbYT1T0hC" role="37wK5m">
+              <node concept="37vLTw" id="32mnXk$tMSf" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1yIRP" resolve="CORE_STRUCTURE_MODEL" />
               </node>
             </node>
@@ -84340,13 +84340,13 @@
           </node>
         </node>
         <node concept="3cpWs6" id="2fbYT1yIZf" role="3cqZAp">
-          <node concept="2YIFZM" id="2fbYT1yKj2" role="3cqZAk">
-            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-            <ref role="37wK5l" node="2fbYT1xRtE" resolve="resolveConceptNodePreferringProjectOf" />
-            <node concept="37vLTw" id="2fbYT1yKj3" role="37wK5m">
+          <node concept="2YIFZM" id="32mnXk$ubNA" role="3cqZAk">
+            <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+            <node concept="37vLTw" id="32mnXk$ubNB" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1yIYT" resolve="mpsProject" />
             </node>
-            <node concept="37vLTw" id="2fbYT1yKj4" role="37wK5m">
+            <node concept="37vLTw" id="32mnXk$ubNC" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1yIYR" resolve="targetRef" />
             </node>
           </node>
@@ -85263,10 +85263,10 @@
           </node>
           <node concept="3clFbS" id="2fbYT1yJ2Y" role="1zxBo7">
             <node concept="3clFbF" id="2fbYT1yJ2Z" role="3cqZAp">
-              <node concept="2YIFZM" id="2fbYT1yKpi" role="3clFbG">
-                <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                <ref role="37wK5l" node="3Kc_v6PKLh8" resolve="saveModelAndModuleOf" />
-                <node concept="37vLTw" id="2fbYT1yKpj" role="37wK5m">
+              <node concept="2YIFZM" id="6eqBO5EndiK" role="3clFbG">
+                <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
+                <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                <node concept="37vLTw" id="6eqBO5EndiL" role="37wK5m">
                   <ref role="3cqZAo" node="2fbYT1yJ2P" resolve="model" />
                 </node>
               </node>
@@ -94951,10 +94951,10 @@
           </node>
         </node>
         <node concept="3clFbF" id="2fbYT1$1$U" role="3cqZAp">
-          <node concept="2YIFZM" id="2fbYT1$1Jy" role="3clFbG">
-            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-            <ref role="37wK5l" node="2fbYT1yTpA" resolve="refreshRegistriesOf" />
-            <node concept="37vLTw" id="2fbYT1$1Jz" role="37wK5m">
+          <node concept="2YIFZM" id="32mnXk$uxzG" role="3clFbG">
+            <ref role="37wK5l" to="sfyv:5nWn_qyEkSF" resolve="refreshRegistries" />
+            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+            <node concept="37vLTw" id="32mnXk$uxzH" role="37wK5m">
               <ref role="3cqZAo" node="2fbYT1$1$C" resolve="repository" />
             </node>
           </node>
@@ -95520,13 +95520,13 @@
                       <property role="TrG5h" value="get" />
                       <node concept="3clFbS" id="2fbYT1BKG6" role="3clF47">
                         <node concept="3cpWs6" id="2fbYT1BKG7" role="3cqZAp">
-                          <node concept="2YIFZM" id="2fbYT1BKIt" role="3cqZAk">
-                            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                            <ref role="37wK5l" node="2fbYT1$0UU" resolve="resolveModelOf" />
-                            <node concept="37vLTw" id="2fbYT1BKIu" role="37wK5m">
+                          <node concept="2YIFZM" id="32mnXk$uFHV" role="3cqZAk">
+                            <ref role="37wK5l" to="sfyv:5nWn_qyGFki" resolve="resolveModel" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                            <node concept="37vLTw" id="32mnXk$uFHW" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1BK$Q" resolve="mpsProject" />
                             </node>
-                            <node concept="37vLTw" id="2fbYT1BKIv" role="37wK5m">
+                            <node concept="37vLTw" id="32mnXk$uFHX" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1BK$S" resolve="structureModelRef" />
                             </node>
                           </node>
@@ -98861,16 +98861,16 @@
                       <node concept="2YIFZM" id="2fbYT1EwgI" role="37wK5m">
                         <ref role="1Pybhc" node="2fbYT1ytAA" resolve="StructureSpecs" />
                         <ref role="37wK5l" node="2fbYT1ytPF" resolve="parseStructureConceptSpecs" />
-                        <node concept="2YIFZM" id="2fbYT1Ewhh" role="37wK5m">
-                          <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                          <ref role="37wK5l" node="2fbYT1C3Xw" resolve="readJsonOrFileOf" />
-                          <node concept="37vLTw" id="2fbYT1Ewhi" role="37wK5m">
+                        <node concept="2YIFZM" id="32mnXk$v4iS" role="37wK5m">
+                          <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
+                          <node concept="37vLTw" id="32mnXk$v4iT" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXw" resolve="conceptsJsonPath" />
                           </node>
-                          <node concept="37vLTw" id="2fbYT1Ewhj" role="37wK5m">
+                          <node concept="37vLTw" id="32mnXk$v4iU" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXC" resolve="dryRun" />
                           </node>
-                          <node concept="37vLTw" id="6eqBO5DFcuo" role="37wK5m">
+                          <node concept="37vLTw" id="32mnXk$v4iV" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXu" resolve="mpsProject" />
                           </node>
                         </node>
@@ -98901,16 +98901,16 @@
                       <node concept="2YIFZM" id="2fbYT1EwgP" role="37wK5m">
                         <ref role="1Pybhc" node="2fbYT1ytAA" resolve="StructureSpecs" />
                         <ref role="37wK5l" node="2fbYT1ytR$" resolve="parseStructureInterfaceConceptSpecs" />
-                        <node concept="2YIFZM" id="2fbYT1Ewhm" role="37wK5m">
-                          <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                          <ref role="37wK5l" node="2fbYT1C3Xw" resolve="readJsonOrFileOf" />
-                          <node concept="37vLTw" id="2fbYT1Ewhn" role="37wK5m">
+                        <node concept="2YIFZM" id="32mnXk$v6sc" role="37wK5m">
+                          <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
+                          <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
+                          <node concept="37vLTw" id="32mnXk$v6sd" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXy" resolve="interfaceConceptsJsonPath" />
                           </node>
-                          <node concept="37vLTw" id="2fbYT1Ewho" role="37wK5m">
+                          <node concept="37vLTw" id="32mnXk$v6se" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXC" resolve="dryRun" />
                           </node>
-                          <node concept="37vLTw" id="6eqBO5DFe5d" role="37wK5m">
+                          <node concept="37vLTw" id="32mnXk$v6sf" role="37wK5m">
                             <ref role="3cqZAo" node="2fbYT1EvXu" resolve="mpsProject" />
                           </node>
                         </node>
@@ -99311,13 +99311,13 @@
             <node concept="3uibUv" id="2fbYT1C7z6" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
             </node>
-            <node concept="2YIFZM" id="2fbYT1C7S3" role="33vP2m">
-              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-              <ref role="37wK5l" node="3Kc_v6PKLgi" resolve="resolveEditableModelOf" />
-              <node concept="37vLTw" id="2fbYT1C7S4" role="37wK5m">
+            <node concept="2YIFZM" id="6eqBO5ElIyN" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="37vLTw" id="6eqBO5ElLVp" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1C7yP" resolve="mpsProject" />
               </node>
-              <node concept="37vLTw" id="2fbYT1C7S5" role="37wK5m">
+              <node concept="37vLTw" id="6eqBO5ElRb4" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1C7yR" resolve="structureModelRef" />
               </node>
             </node>
@@ -101998,13 +101998,13 @@
                             <node concept="3uibUv" id="2fbYT1EZu8" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="2fbYT1EZxj" role="33vP2m">
-                              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                              <ref role="37wK5l" node="3Kc_v6PKLgi" resolve="resolveEditableModelOf" />
-                              <node concept="37vLTw" id="2fbYT1EZxk" role="37wK5m">
+                            <node concept="2YIFZM" id="6eqBO5Em6eB" role="33vP2m">
+                              <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                              <node concept="37vLTw" id="6eqBO5Em6eC" role="37wK5m">
                                 <ref role="3cqZAo" node="2fbYT1EZpz" resolve="mpsProject" />
                               </node>
-                              <node concept="37vLTw" id="2fbYT1EZxl" role="37wK5m">
+                              <node concept="37vLTw" id="6eqBO5Em6eD" role="37wK5m">
                                 <ref role="3cqZAo" node="2fbYT1EZpC" resolve="structureModelRef" />
                               </node>
                             </node>
@@ -111855,16 +111855,16 @@
                 <node concept="2YIFZM" id="2fbYT1InIW" role="37vLTx">
                   <ref role="1Pybhc" node="2fbYT1ytAA" resolve="StructureSpecs" />
                   <ref role="37wK5l" node="2fbYT1ytSV" resolve="parseEnumValueSpecs" />
-                  <node concept="2YIFZM" id="2fbYT1InO1" role="37wK5m">
-                    <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                    <ref role="37wK5l" node="2fbYT1C3Xw" resolve="readJsonOrFileOf" />
-                    <node concept="37vLTw" id="2fbYT1InO2" role="37wK5m">
+                  <node concept="2YIFZM" id="32mnXk$uOZt" role="37wK5m">
+                    <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
+                    <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
+                    <node concept="37vLTw" id="32mnXk$uOZu" role="37wK5m">
                       <ref role="3cqZAo" node="2fbYT1InAN" resolve="valuesJson" />
                     </node>
-                    <node concept="37vLTw" id="2fbYT1InO3" role="37wK5m">
+                    <node concept="37vLTw" id="32mnXk$uOZv" role="37wK5m">
                       <ref role="3cqZAo" node="2fbYT1InAR" resolve="dryRun" />
                     </node>
-                    <node concept="37vLTw" id="6eqBO5DEXFX" role="37wK5m">
+                    <node concept="37vLTw" id="32mnXk$uOZw" role="37wK5m">
                       <ref role="3cqZAo" node="2fbYT1InAH" resolve="mpsProject" />
                     </node>
                   </node>
@@ -111916,13 +111916,13 @@
                             <node concept="3uibUv" id="2fbYT1InJg" role="1tU5fm">
                               <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
                             </node>
-                            <node concept="2YIFZM" id="2fbYT1InO9" role="33vP2m">
-                              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                              <ref role="37wK5l" node="3Kc_v6PKLgi" resolve="resolveEditableModelOf" />
-                              <node concept="37vLTw" id="2fbYT1InOa" role="37wK5m">
+                            <node concept="2YIFZM" id="6eqBO5El6Ys" role="33vP2m">
+                              <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
+                              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                              <node concept="37vLTw" id="6eqBO5El8TD" role="37wK5m">
                                 <ref role="3cqZAo" node="2fbYT1InAH" resolve="mpsProject" />
                               </node>
-                              <node concept="37vLTw" id="2fbYT1InOb" role="37wK5m">
+                              <node concept="37vLTw" id="6eqBO5ElcCD" role="37wK5m">
                                 <ref role="3cqZAo" node="2fbYT1InAJ" resolve="structureModelRef" />
                               </node>
                             </node>
@@ -113157,10 +113157,10 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="2fbYT1GZs2" role="3cqZAp">
-                          <node concept="2YIFZM" id="2fbYT1GZPx" role="3clFbG">
-                            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                            <ref role="37wK5l" node="3Kc_v6PKLh8" resolve="saveModelAndModuleOf" />
-                            <node concept="37vLTw" id="2fbYT1GZPy" role="37wK5m">
+                          <node concept="2YIFZM" id="6eqBO5Eng_V" role="3clFbG">
+                            <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                            <node concept="37vLTw" id="6eqBO5Eng_W" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1GZqK" resolve="model" />
                             </node>
                           </node>
@@ -113763,10 +113763,10 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="2fbYT1GZwj" role="3cqZAp">
-                          <node concept="2YIFZM" id="2fbYT1GZR8" role="3clFbG">
-                            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                            <ref role="37wK5l" node="3Kc_v6PKLh8" resolve="saveModelAndModuleOf" />
-                            <node concept="37vLTw" id="2fbYT1GZR9" role="37wK5m">
+                          <node concept="2YIFZM" id="6eqBO5EnhkI" role="3clFbG">
+                            <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                            <node concept="37vLTw" id="6eqBO5EnhkJ" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1GZtS" resolve="model" />
                             </node>
                           </node>
@@ -114034,10 +114034,10 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="2fbYT1GZz4" role="3cqZAp">
-                          <node concept="2YIFZM" id="2fbYT1GZRN" role="3clFbG">
-                            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                            <ref role="37wK5l" node="3Kc_v6PKLh8" resolve="saveModelAndModuleOf" />
-                            <node concept="37vLTw" id="2fbYT1GZRO" role="37wK5m">
+                          <node concept="2YIFZM" id="6eqBO5EnhZo" role="3clFbG">
+                            <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                            <node concept="37vLTw" id="6eqBO5EnhZp" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1GZyx" resolve="model" />
                             </node>
                           </node>
@@ -114320,10 +114320,10 @@
                           </node>
                         </node>
                         <node concept="3clFbF" id="2fbYT1GZ_o" role="3cqZAp">
-                          <node concept="2YIFZM" id="2fbYT1GZSu" role="3clFbG">
-                            <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                            <ref role="37wK5l" node="3Kc_v6PKLh8" resolve="saveModelAndModuleOf" />
-                            <node concept="37vLTw" id="2fbYT1GZSv" role="37wK5m">
+                          <node concept="2YIFZM" id="6eqBO5EnixK" role="3clFbG">
+                            <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
+                            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                            <node concept="37vLTw" id="6eqBO5EnixL" role="37wK5m">
                               <ref role="3cqZAo" node="2fbYT1GZ$I" resolve="model" />
                             </node>
                           </node>
@@ -121341,17 +121341,17 @@
                                 <node concept="3uibUv" id="3Kc_v6PLKOf" role="1tU5fm">
                                   <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
                                 </node>
-                                <node concept="2YIFZM" id="3Kc_v6PLKOg" role="33vP2m">
-                                  <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                                  <ref role="37wK5l" node="3Kc_v6PKLgW" resolve="resolveNodeReferenceOf" />
-                                  <node concept="37vLTw" id="3Kc_v6PLKOh" role="37wK5m">
+                                <node concept="2YIFZM" id="6eqBO5EmYYf" role="33vP2m">
+                                  <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
+                                  <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+                                  <node concept="37vLTw" id="6eqBO5EmYYg" role="37wK5m">
                                     <ref role="3cqZAo" node="3Kc_v6PLGve" resolve="mpsProject" />
                                   </node>
-                                  <node concept="2OqwBi" id="3Kc_v6PLKOi" role="37wK5m">
-                                    <node concept="37vLTw" id="3Kc_v6PLKOj" role="2Oq$k0">
+                                  <node concept="2OqwBi" id="6eqBO5EmYYh" role="37wK5m">
+                                    <node concept="37vLTw" id="6eqBO5EmYYi" role="2Oq$k0">
                                       <ref role="3cqZAo" node="3Kc_v6PLGvg" resolve="request" />
                                     </node>
-                                    <node concept="2OwXpG" id="3Kc_v6PLKOk" role="2OqNvi">
+                                    <node concept="2OwXpG" id="6eqBO5EmYYj" role="2OqNvi">
                                       <ref role="2Oxat5" node="3Kc_v6PLGfd" resolve="contextNodeRef" />
                                     </node>
                                   </node>
@@ -122756,28 +122756,28 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="3Kc_v6PLG_V" role="3cqZAp">
-          <node concept="3cpWsn" id="3Kc_v6PLG_U" role="3cpWs9">
+        <node concept="3cpWs8" id="6eqBO5EjPSf" role="3cqZAp">
+          <node concept="3cpWsn" id="6eqBO5EjPSg" role="3cpWs9">
             <property role="TrG5h" value="resolution" />
-            <node concept="3uibUv" id="3Kc_v6PLG_W" role="1tU5fm">
-              <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
+            <node concept="3uibUv" id="6eqBO5EjPSh" role="1tU5fm">
+              <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="EditableModelResolution" />
             </node>
-            <node concept="2YIFZM" id="3Kc_v6PLHX$" role="33vP2m">
-              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-              <ref role="37wK5l" node="3Kc_v6PKLgi" resolve="resolveEditableModelOf" />
-              <node concept="37vLTw" id="3Kc_v6PLHX_" role="37wK5m">
+            <node concept="2YIFZM" id="6eqBO5Ek9MV" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="37vLTw" id="6eqBO5EkcET" role="37wK5m">
                 <ref role="3cqZAo" node="3Kc_v6PLG_G" resolve="mpsProject" />
               </node>
-              <node concept="2OqwBi" id="3Kc_v6PLIM0" role="37wK5m">
-                <node concept="2OqwBi" id="3Kc_v6PLILY" role="2Oq$k0">
-                  <node concept="37vLTw" id="3Kc_v6PLILX" role="2Oq$k0">
+              <node concept="2OqwBi" id="6eqBO5EkttI" role="37wK5m">
+                <node concept="2OqwBi" id="6eqBO5Ekld1" role="2Oq$k0">
+                  <node concept="37vLTw" id="6eqBO5Ekipm" role="2Oq$k0">
                     <ref role="3cqZAo" node="3Kc_v6PLG_N" resolve="request" />
                   </node>
-                  <node concept="2OwXpG" id="3Kc_v6PLILZ" role="2OqNvi">
+                  <node concept="2OwXpG" id="6eqBO5Ekpcu" role="2OqNvi">
                     <ref role="2Oxat5" node="3Kc_v6PLGfh" resolve="insert" />
                   </node>
                 </node>
-                <node concept="2OwXpG" id="3Kc_v6PLIM1" role="2OqNvi">
+                <node concept="2OwXpG" id="6eqBO5Ekyfi" role="2OqNvi">
                   <ref role="2Oxat5" node="3Kc_v6PLGeu" resolve="modelRef" />
                 </node>
               </node>
@@ -122787,7 +122787,7 @@
         <node concept="3clFbJ" id="3Kc_v6PLGA0" role="3cqZAp">
           <node concept="2ZW3vV" id="3Kc_v6PLGA3" role="3clFbw">
             <node concept="37vLTw" id="3Kc_v6PLGA1" role="2ZW6bz">
-              <ref role="3cqZAo" node="3Kc_v6PLG_U" resolve="resolution" />
+              <ref role="3cqZAo" node="6eqBO5EjPSg" resolve="resolution" />
             </node>
             <node concept="3uibUv" id="3Kc_v6PLGA2" role="2ZW6by">
               <ref role="3uigEE" to="sfyv:5nWn_qyIl9R" resolve="AbstractOps.EditableModelResolution.Err" />
@@ -122801,7 +122801,7 @@
                   <node concept="1eOMI4" id="3Kc_v6PLGAc" role="2Oq$k0">
                     <node concept="10QFUN" id="3Kc_v6PLGA9" role="1eOMHV">
                       <node concept="37vLTw" id="3Kc_v6PLGAa" role="10QFUP">
-                        <ref role="3cqZAo" node="3Kc_v6PLG_U" resolve="resolution" />
+                        <ref role="3cqZAo" node="6eqBO5EjPSg" resolve="resolution" />
                       </node>
                       <node concept="3uibUv" id="3Kc_v6PLGAb" role="10QFUM">
                         <ref role="3uigEE" to="sfyv:5nWn_qyIl9R" resolve="AbstractOps.EditableModelResolution.Err" />
@@ -122826,7 +122826,7 @@
               <node concept="1eOMI4" id="3Kc_v6PLGAl" role="2Oq$k0">
                 <node concept="10QFUN" id="3Kc_v6PLGAi" role="1eOMHV">
                   <node concept="37vLTw" id="3Kc_v6PLGAj" role="10QFUP">
-                    <ref role="3cqZAo" node="3Kc_v6PLG_U" resolve="resolution" />
+                    <ref role="3cqZAo" node="6eqBO5EjPSg" resolve="resolution" />
                   </node>
                   <node concept="3uibUv" id="3Kc_v6PLGAk" role="10QFUM">
                     <ref role="3uigEE" to="sfyv:5nWn_qyIl9$" resolve="AbstractOps.EditableModelResolution.Ok" />
@@ -123064,22 +123064,22 @@
             <node concept="3uibUv" id="3Kc_v6PLGBp" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="3Kc_v6PLHYq" role="33vP2m">
-              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-              <ref role="37wK5l" node="3Kc_v6PKLgu" resolve="resolveEditableNodeOf" />
-              <node concept="37vLTw" id="3Kc_v6PLHYr" role="37wK5m">
+            <node concept="2YIFZM" id="6eqBO5Emrlr" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="37vLTw" id="6eqBO5Emrls" role="37wK5m">
                 <ref role="3cqZAo" node="3Kc_v6PLGB9" resolve="mpsProject" />
               </node>
-              <node concept="2OqwBi" id="3Kc_v6PLIP4" role="37wK5m">
-                <node concept="2OqwBi" id="3Kc_v6PLIP2" role="2Oq$k0">
-                  <node concept="37vLTw" id="3Kc_v6PLIP1" role="2Oq$k0">
+              <node concept="2OqwBi" id="6eqBO5Emrlt" role="37wK5m">
+                <node concept="2OqwBi" id="6eqBO5Emrlu" role="2Oq$k0">
+                  <node concept="37vLTw" id="6eqBO5Emrlv" role="2Oq$k0">
                     <ref role="3cqZAo" node="3Kc_v6PLGBg" resolve="request" />
                   </node>
-                  <node concept="2OwXpG" id="3Kc_v6PLIP3" role="2OqNvi">
+                  <node concept="2OwXpG" id="6eqBO5Emrlw" role="2OqNvi">
                     <ref role="2Oxat5" node="3Kc_v6PLGfh" resolve="insert" />
                   </node>
                 </node>
-                <node concept="2OwXpG" id="3Kc_v6PLIP5" role="2OqNvi">
+                <node concept="2OwXpG" id="6eqBO5Emrlx" role="2OqNvi">
                   <ref role="2Oxat5" node="3Kc_v6PLGey" resolve="parentRef" />
                 </node>
               </node>
@@ -124218,22 +124218,22 @@
             <node concept="3uibUv" id="3Kc_v6PLGHd" role="1tU5fm">
               <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
             </node>
-            <node concept="2YIFZM" id="3Kc_v6PLI2$" role="33vP2m">
-              <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-              <ref role="37wK5l" node="3Kc_v6PKLgu" resolve="resolveEditableNodeOf" />
-              <node concept="37vLTw" id="3Kc_v6PLI2_" role="37wK5m">
+            <node concept="2YIFZM" id="6eqBO5EmwNx" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="37vLTw" id="6eqBO5EmwNy" role="37wK5m">
                 <ref role="3cqZAo" node="3Kc_v6PLGGX" resolve="mpsProject" />
               </node>
-              <node concept="2OqwBi" id="3Kc_v6PLJds" role="37wK5m">
-                <node concept="2OqwBi" id="3Kc_v6PLJdq" role="2Oq$k0">
-                  <node concept="37vLTw" id="3Kc_v6PLJdp" role="2Oq$k0">
+              <node concept="2OqwBi" id="6eqBO5EmwNz" role="37wK5m">
+                <node concept="2OqwBi" id="6eqBO5EmwN$" role="2Oq$k0">
+                  <node concept="37vLTw" id="6eqBO5EmwN_" role="2Oq$k0">
                     <ref role="3cqZAo" node="3Kc_v6PLGH4" resolve="request" />
                   </node>
-                  <node concept="2OwXpG" id="3Kc_v6PLJdr" role="2OqNvi">
+                  <node concept="2OwXpG" id="6eqBO5EmwNA" role="2OqNvi">
                     <ref role="2Oxat5" node="3Kc_v6PLGfh" resolve="insert" />
                   </node>
                 </node>
-                <node concept="2OwXpG" id="3Kc_v6PLJdt" role="2OqNvi">
+                <node concept="2OwXpG" id="6eqBO5EmwNB" role="2OqNvi">
                   <ref role="2Oxat5" node="3Kc_v6PLGeA" resolve="targetRef" />
                 </node>
               </node>
@@ -125020,17 +125020,14 @@
                         <node concept="37vLTw" id="3Kc_v6PLGKX" role="37vLTJ">
                           <ref role="3cqZAo" node="3Kc_v6PLGKH" resolve="problems" />
                         </node>
-                        <node concept="2YIFZM" id="3Kc_v6PLI4N" role="37vLTx">
-                          <ref role="1Pybhc" node="3Kc_v6PKLgf" resolve="OpsBridge" />
-                          <ref role="37wK5l" node="3Kc_v6PKLgE" resolve="runRootCheckersOf" />
-                          <node concept="37vLTw" id="3Kc_v6PLI4O" role="37wK5m">
+                        <node concept="2YIFZM" id="6eqBO5EmKuY" role="37vLTx">
+                          <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
+                          <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
+                          <node concept="37vLTw" id="6eqBO5EmKuZ" role="37wK5m">
                             <ref role="3cqZAo" node="3Kc_v6PLGK4" resolve="mpsProject" />
                           </node>
-                          <node concept="37vLTw" id="3Kc_v6PLI4P" role="37wK5m">
+                          <node concept="37vLTw" id="6eqBO5EmKv0" role="37wK5m">
                             <ref role="3cqZAo" node="3Kc_v6PLGKD" resolve="root" />
-                          </node>
-                          <node concept="37vLTw" id="3Kc_v6PLI4Q" role="37wK5m">
-                            <ref role="3cqZAo" node="3Kc_v6PLGK6" resolve="repo" />
                           </node>
                         </node>
                       </node>
@@ -126443,307 +126440,6 @@
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="AdckQImeti" role="jymVt" />
-    <node concept="2YIFZL" id="3Kc_v6PKLgi" role="jymVt">
-      <property role="TrG5h" value="resolveEditableModelOf" />
-      <node concept="37vLTG" id="3Kc_v6PKLgj" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="3Kc_v6PKLgk" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3Kc_v6PKLgl" role="3clF46">
-        <property role="TrG5h" value="modelReference" />
-        <node concept="3uibUv" id="3Kc_v6PKLgm" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="3Kc_v6PKLgn" role="3clF47">
-        <node concept="3cpWs6" id="3Kc_v6PKLgo" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nXHFo" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyJvJl" resolve="resolveEditableModel" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="3Kc_v6PKLhI" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgj" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="3Kc_v6PKLhJ" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgl" resolve="modelReference" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="3Kc_v6PKLgs" role="1B3o_S" />
-      <node concept="3uibUv" id="3Kc_v6PKLgt" role="3clF45">
-        <ref role="3uigEE" to="sfyv:5nWn_qyIl9y" resolve="AbstractOps.EditableModelResolution" />
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImetj" role="jymVt" />
-    <node concept="2YIFZL" id="3Kc_v6PKLgu" role="jymVt">
-      <property role="TrG5h" value="resolveEditableNodeOf" />
-      <node concept="37vLTG" id="3Kc_v6PKLgv" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="3Kc_v6PKLgw" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3Kc_v6PKLgx" role="3clF46">
-        <property role="TrG5h" value="nodeReference" />
-        <node concept="3uibUv" id="3Kc_v6PKLgy" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="3Kc_v6PKLgz" role="3clF47">
-        <node concept="3cpWs6" id="3Kc_v6PKLg$" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nXHF_" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyJNIN" resolve="resolveEditableNodeAndModel" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="3Kc_v6PKLhN" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgv" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="3Kc_v6PKLhO" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgx" resolve="nodeReference" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="3Kc_v6PKLgC" role="1B3o_S" />
-      <node concept="3uibUv" id="3Kc_v6PKLgD" role="3clF45">
-        <ref role="3uigEE" to="sfyv:5nWn_qyIBEv" resolve="AbstractOps.EditableNodeResolution" />
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImetk" role="jymVt" />
-    <node concept="2YIFZL" id="3Kc_v6PKLgE" role="jymVt">
-      <property role="TrG5h" value="runRootCheckersOf" />
-      <node concept="37vLTG" id="3Kc_v6PKLgF" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="3Kc_v6PKLgG" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3Kc_v6PKLgH" role="3clF46">
-        <property role="TrG5h" value="root" />
-        <node concept="3uibUv" id="3Kc_v6PKLgI" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3Kc_v6PKLgJ" role="3clF46">
-        <property role="TrG5h" value="repo" />
-        <node concept="3uibUv" id="3Kc_v6PKLgK" role="1tU5fm">
-          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="3Kc_v6PKLgL" role="3clF47">
-        <node concept="3cpWs6" id="3Kc_v6PKLgM" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nZ0ww" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:3tXBFDLxccH" resolve="runRootChecks" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Q$" resolve="McpDiagnosticOps" />
-            <node concept="37vLTw" id="2fbYT36IbS" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgF" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="2fbYT36IbT" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgH" resolve="root" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="3Kc_v6PKLgR" role="1B3o_S" />
-      <node concept="3uibUv" id="3Kc_v6PKLgS" role="3clF45">
-        <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
-        <node concept="3uibUv" id="3Kc_v6PKLgT" role="11_B2D">
-          <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-        </node>
-        <node concept="3uibUv" id="3Kc_v6PKLgU" role="11_B2D">
-          <ref role="3uigEE" to="33ny:~List" resolve="List" />
-          <node concept="3uibUv" id="3Kc_v6PKLgV" role="11_B2D">
-            <ref role="3uigEE" to="d6hs:~NodeReportItem" resolve="NodeReportItem" />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImetl" role="jymVt" />
-    <node concept="2YIFZL" id="3Kc_v6PKLgW" role="jymVt">
-      <property role="TrG5h" value="resolveNodeReferenceOf" />
-      <node concept="37vLTG" id="3Kc_v6PKLgX" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="3Kc_v6PKLgY" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="3Kc_v6PKLgZ" role="3clF46">
-        <property role="TrG5h" value="nodeReference" />
-        <node concept="3uibUv" id="3Kc_v6PKLh0" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="3Kc_v6PKLh1" role="3clF47">
-        <node concept="3cpWs6" id="3Kc_v6PKLh2" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp7r" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyCYdF" resolve="resolveNodeReferencePreferringProject" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="3Kc_v6PKLhY" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgX" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="3Kc_v6PKLhZ" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLgZ" resolve="nodeReference" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="3Kc_v6PKLh6" role="1B3o_S" />
-      <node concept="3uibUv" id="3Kc_v6PKLh7" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SNodeReference" resolve="SNodeReference" />
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImetm" role="jymVt" />
-    <node concept="2YIFZL" id="3Kc_v6PKLh8" role="jymVt">
-      <property role="TrG5h" value="saveModelAndModuleOf" />
-      <node concept="37vLTG" id="3Kc_v6PKLh9" role="3clF46">
-        <property role="TrG5h" value="model" />
-        <node concept="3uibUv" id="3Kc_v6PKLha" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~EditableSModel" resolve="EditableSModel" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="3Kc_v6PKLhb" role="3clF47">
-        <node concept="3clFbF" id="3Kc_v6PKLhc" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp8q" role="3clFbG">
-            <ref role="37wK5l" to="sfyv:5nWn_qyFUZj" resolve="saveModelAndModule" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="3Kc_v6PKLi3" role="37wK5m">
-              <ref role="3cqZAo" node="3Kc_v6PKLh9" resolve="model" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="3Kc_v6PKLhf" role="1B3o_S" />
-      <node concept="3cqZAl" id="3Kc_v6PKLhg" role="3clF45" />
-    </node>
-    <node concept="2tJIrI" id="AdckQImetn" role="jymVt" />
-    <node concept="2YIFZL" id="2fbYT1xRtt" role="jymVt">
-      <property role="TrG5h" value="resolveModelOf" />
-      <node concept="37vLTG" id="2fbYT1xRtu" role="3clF46">
-        <property role="TrG5h" value="repository" />
-        <node concept="3uibUv" id="2fbYT1xRtv" role="1tU5fm">
-          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="2fbYT1xRtw" role="3clF46">
-        <property role="TrG5h" value="modelReference" />
-        <node concept="3uibUv" id="2fbYT1xRtx" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="2fbYT1xRty" role="3clF47">
-        <node concept="3cpWs6" id="2fbYT1xRtz" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp8v" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyGr2Q" resolve="resolveModel" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="2fbYT1xRuk" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1xRtu" resolve="repository" />
-            </node>
-            <node concept="37vLTw" id="2fbYT1xRul" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1xRtw" resolve="modelReference" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="2fbYT1xRtB" role="1B3o_S" />
-      <node concept="3uibUv" id="2fbYT1xRtC" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-      </node>
-      <node concept="P$JXv" id="2fbYT1xRtD" role="lGtFl">
-        <node concept="TZ5HA" id="2fbYT1xRtR" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1xRtS" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes McpResolutionOps.resolveModel(SRepository, String) to the structure toolset, which is not" />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="2fbYT1xRtT" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1xRtU" role="1dT_Ay">
-            <property role="1dT_AB" value="a McpUtilOps subclass. Same bridging rationale as saveModelAndModuleOf above." />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImeto" role="jymVt" />
-    <node concept="2YIFZL" id="2fbYT1xRtE" role="jymVt">
-      <property role="TrG5h" value="resolveConceptNodePreferringProjectOf" />
-      <node concept="37vLTG" id="2fbYT1xRtF" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="2fbYT1xRtG" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="2fbYT1xRtH" role="3clF46">
-        <property role="TrG5h" value="conceptRef" />
-        <node concept="3uibUv" id="2fbYT1xRtI" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="2fbYT1xRtJ" role="3clF47">
-        <node concept="3cpWs6" id="2fbYT1xRtK" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp7B" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="2fbYT1xRun" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1xRtF" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="2fbYT1xRuo" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1xRtH" resolve="conceptRef" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="2fbYT1xRtO" role="1B3o_S" />
-      <node concept="3uibUv" id="2fbYT1xRtP" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
-      </node>
-      <node concept="P$JXv" id="2fbYT1xRtQ" role="lGtFl">
-        <node concept="TZ5HA" id="2fbYT1xRtV" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1xRtW" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes McpResolutionOps.resolveConceptNodePreferringProject to the structure toolset: a target" />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="2fbYT1xRtX" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1xRtY" role="1dT_Ay">
-            <property role="1dT_AB" value="concept named in a CREATE_CONCEPTS request is resolved against the selected project first, so" />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="2fbYT1xRtZ" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1xRu0" role="1dT_Ay">
-            <property role="1dT_AB" value="a same-named concept in an unrelated open project cannot shadow it." />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImetp" role="jymVt" />
-    <node concept="2YIFZL" id="2fbYT1yTpA" role="jymVt">
-      <property role="TrG5h" value="refreshRegistriesOf" />
-      <node concept="37vLTG" id="2fbYT1yTpB" role="3clF46">
-        <property role="TrG5h" value="repository" />
-        <node concept="3uibUv" id="2fbYT1yTpC" role="1tU5fm">
-          <ref role="3uigEE" to="lui2:~SRepository" resolve="SRepository" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="2fbYT1yTpD" role="3clF47">
-        <node concept="3clFbF" id="2fbYT1yTpE" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp7u" role="3clFbG">
-            <ref role="37wK5l" to="sfyv:5nWn_qyEkSF" resolve="refreshRegistries" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="2fbYT1yTqz" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1yTpB" resolve="repository" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="2fbYT1yTpH" role="1B3o_S" />
-      <node concept="3cqZAl" id="2fbYT1yTpI" role="3clF45" />
-      <node concept="P$JXv" id="2fbYT1yTpJ" role="lGtFl">
-        <node concept="TZ5HA" id="2fbYT1yTqb" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1yTqc" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes McpResolutionOps.refreshRegistries, needed before reading back runtime concept descriptors. " />
-          </node>
-        </node>
-      </node>
-    </node>
     <node concept="2tJIrI" id="AdckQImetq" role="jymVt" />
     <node concept="2YIFZL" id="2fbYT1$QDH" role="jymVt">
       <property role="TrG5h" value="performMakeOf" />
@@ -126983,100 +126679,6 @@
         </node>
       </node>
     </node>
-    <node concept="2tJIrI" id="AdckQImetr" role="jymVt" />
-    <node concept="2YIFZL" id="2fbYT1$0UU" role="jymVt">
-      <property role="TrG5h" value="resolveModelOf" />
-      <node concept="37vLTG" id="2fbYT1$0UV" role="3clF46">
-        <property role="TrG5h" value="mpsProject" />
-        <node concept="3uibUv" id="2fbYT1$0UW" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="2fbYT1$0UX" role="3clF46">
-        <property role="TrG5h" value="modelReference" />
-        <node concept="3uibUv" id="2fbYT1$0UY" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="2fbYT1$0UZ" role="3clF47">
-        <node concept="3cpWs6" id="2fbYT1$0V0" role="3cqZAp">
-          <node concept="2YIFZM" id="1nDQJ8nWp8B" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyGFki" resolve="resolveModel" />
-            <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
-            <node concept="37vLTw" id="2fbYT1$0Vo" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1$0UV" resolve="mpsProject" />
-            </node>
-            <node concept="37vLTw" id="2fbYT1$0Vp" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1$0UX" resolve="modelReference" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="2fbYT1$0V4" role="1B3o_S" />
-      <node concept="3uibUv" id="2fbYT1$0V5" role="3clF45">
-        <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-      </node>
-      <node concept="P$JXv" id="2fbYT1$0V6" role="lGtFl">
-        <node concept="TZ5HA" id="2fbYT1$0V7" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1$0V8" role="1dT_Ay">
-            <property role="1dT_AB" value="Project-scoped overload of resolveModelOf, used by the CREATE_CONCEPTS make path. " />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="2tJIrI" id="AdckQImets" role="jymVt" />
-    <node concept="2YIFZL" id="2fbYT1C3Xw" role="jymVt">
-      <property role="TrG5h" value="readJsonOrFileOf" />
-      <node concept="37vLTG" id="2fbYT1C3Xx" role="3clF46">
-        <property role="TrG5h" value="jsonOrPath" />
-        <node concept="3uibUv" id="2fbYT1C3Xy" role="1tU5fm">
-          <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-        </node>
-      </node>
-      <node concept="37vLTG" id="2fbYT1C3Xz" role="3clF46">
-        <property role="TrG5h" value="dryRun" />
-        <node concept="10P_77" id="2fbYT1C3X$" role="1tU5fm" />
-      </node>
-      <node concept="37vLTG" id="6eqBO5DxkMx" role="3clF46">
-        <property role="TrG5h" value="project" />
-        <node concept="3uibUv" id="6eqBO5DxkP3" role="1tU5fm">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-      </node>
-      <node concept="3clFbS" id="2fbYT1C3X_" role="3clF47">
-        <node concept="3cpWs6" id="2fbYT1C3XA" role="3cqZAp">
-          <node concept="2YIFZM" id="6CwkNK26JHg" role="3cqZAk">
-            <ref role="37wK5l" to="sfyv:5nWn_qyNeHO" resolve="readJsonOrFile" />
-            <ref role="1Pybhc" to="sfyv:5nWn_qy_8KG" resolve="McpUtilOps" />
-            <node concept="37vLTw" id="2fbYT1C3XQ" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1C3Xx" resolve="jsonOrPath" />
-            </node>
-            <node concept="37vLTw" id="2fbYT1C3XR" role="37wK5m">
-              <ref role="3cqZAo" node="2fbYT1C3Xz" resolve="dryRun" />
-            </node>
-            <node concept="37vLTw" id="6eqBO5Dxl2n" role="37wK5m">
-              <ref role="3cqZAo" node="6eqBO5DxkMx" resolve="project" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="2fbYT1C3XE" role="1B3o_S" />
-      <node concept="3uibUv" id="2fbYT1C3XF" role="3clF45">
-        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
-      </node>
-      <node concept="P$JXv" id="2fbYT1C3XG" role="lGtFl">
-        <node concept="TZ5HA" id="2fbYT1C3XH" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1C3XI" role="1dT_Ay">
-            <property role="1dT_AB" value="Exposes McpUtilOps.readJsonOrFile: a structure request passes its concept blueprints either" />
-          </node>
-        </node>
-        <node concept="TZ5HA" id="2fbYT1C3XJ" role="TZ5H$">
-          <node concept="1dT_AC" id="2fbYT1C3XK" role="1dT_Ay">
-            <property role="1dT_AB" value="inline or as a path to a JSON file, and this is the shared reader that accepts both." />
-          </node>
-        </node>
-      </node>
-    </node>
     <node concept="2tJIrI" id="AdckQImett" role="jymVt" />
     <node concept="2YIFZL" id="2fbYT1G6$P" role="jymVt">
       <property role="TrG5h" value="resolveEditableConceptNodeOf" />
@@ -127099,12 +126701,13 @@
             <node concept="3uibUv" id="2fbYT1G6$X" role="1tU5fm">
               <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
             </node>
-            <node concept="1rXfSq" id="2fbYT1G6$Y" role="33vP2m">
-              <ref role="37wK5l" node="2fbYT1xRtE" resolve="resolveConceptNodePreferringProjectOf" />
-              <node concept="37vLTw" id="2fbYT1G6$Z" role="37wK5m">
+            <node concept="2YIFZM" id="32mnXk$tRD_" role="33vP2m">
+              <ref role="37wK5l" to="sfyv:5nWn_qyFclR" resolve="resolveConceptNodePreferringProject" />
+              <ref role="1Pybhc" to="sfyv:1nDQJ8nU4Qb" resolve="McpResolutionOps" />
+              <node concept="37vLTw" id="32mnXk$u9Dl" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1G6$Q" resolve="mpsProject" />
               </node>
-              <node concept="37vLTw" id="2fbYT1G6_0" role="37wK5m">
+              <node concept="37vLTw" id="32mnXk$uaH4" role="37wK5m">
                 <ref role="3cqZAo" node="2fbYT1G6$S" resolve="conceptRef" />
               </node>
             </node>
