@@ -4187,6 +4187,78 @@
                     </node>
                   </node>
                 </node>
+                <node concept="3SKdUt" id="32mnXk$K$$i" role="3cqZAp">
+                  <node concept="1PaTwC" id="32mnXk$K$$j" role="1aUNEU">
+                    <node concept="3oM_SD" id="32mnXk$K$Bf" role="1PaTwD">
+                      <property role="3oM_SC" value="validate" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$K$Bh" role="1PaTwD">
+                      <property role="3oM_SC" value="structure" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIPF" role="1PaTwD">
+                      <property role="3oM_SC" value="to" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIPJ" role="1PaTwD">
+                      <property role="3oM_SC" value="avoid" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIPO" role="1PaTwD">
+                      <property role="3oM_SC" value="the" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIPU" role="1PaTwD">
+                      <property role="3oM_SC" value="agent" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIQ1" role="1PaTwD">
+                      <property role="3oM_SC" value="getting" />
+                    </node>
+                    <node concept="3oM_SD" id="32mnXk$KIQ9" role="1PaTwD">
+                      <property role="3oM_SC" value="trapped" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3clFbJ" id="32mnXk$IFep" role="3cqZAp">
+                  <node concept="3clFbS" id="32mnXk$IFer" role="3clFbx">
+                    <node concept="YS8fn" id="32mnXk$KJM1" role="3cqZAp">
+                      <node concept="2ShNRf" id="32mnXk$KJO0" role="YScLw">
+                        <node concept="1pGfFk" id="32mnXk$LAac" role="2ShVmc">
+                          <property role="373rjd" value="true" />
+                          <ref role="37wK5l" to="sfyv:5nWn_qy_8M7" resolve="McpInvalidReferenceException" />
+                          <node concept="Xl_RD" id="32mnXk$LKs_" role="37wK5m">
+                            <property role="Xl_RC" value="Eah child entry must contain exactly 'role' and 'nodes'" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="22lmx$" id="32mnXk$JQjO" role="3clFbw">
+                    <node concept="3clFbC" id="32mnXk$K6Yj" role="3uHU7w">
+                      <node concept="10Nm6u" id="32mnXk$KhKp" role="3uHU7w" />
+                      <node concept="37vLTw" id="32mnXk$JZkt" role="3uHU7B">
+                        <ref role="3cqZAo" node="5nWn_qyOeog" resolve="childNodes" />
+                      </node>
+                    </node>
+                    <node concept="22lmx$" id="32mnXk$Jsld" role="3uHU7B">
+                      <node concept="3y3z36" id="32mnXk$JhbM" role="3uHU7B">
+                        <node concept="2OqwBi" id="32mnXk$IUz9" role="3uHU7B">
+                          <node concept="37vLTw" id="32mnXk$IMRD" role="2Oq$k0">
+                            <ref role="3cqZAo" node="5nWn_qyOeqv" resolve="childRoleObject" />
+                          </node>
+                          <node concept="liA8E" id="32mnXk$J5KL" role="2OqNvi">
+                            <ref role="37wK5l" to="x0b9:~JsonNode.size()" resolve="size" />
+                          </node>
+                        </node>
+                        <node concept="3cmrfG" id="32mnXk$Jhcr" role="3uHU7w">
+                          <property role="3cmrfH" value="2" />
+                        </node>
+                      </node>
+                      <node concept="3clFbC" id="32mnXk$JJ2k" role="3uHU7w">
+                        <node concept="37vLTw" id="32mnXk$JAS$" role="3uHU7B">
+                          <ref role="3cqZAo" node="5nWn_qyOeoa" resolve="roleName" />
+                        </node>
+                        <node concept="10Nm6u" id="32mnXk$JJ4j" role="3uHU7w" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
                 <node concept="3clFbJ" id="5nWn_qyOeoy" role="3cqZAp">
                   <node concept="1Wc70l" id="5nWn_qyOeoz" role="3clFbw">
                     <node concept="3y3z36" id="5nWn_qyOeo$" role="3uHU7B">
@@ -15777,6 +15849,34 @@
               <node concept="37vLTw" id="4Zsewfm5Np6" role="37wK5m">
                 <ref role="3cqZAo" node="4Zsewfm5MPR" resolve="conceptRef" />
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="32mnXk$MJ$n" role="3cqZAp">
+          <node concept="1PaTwC" id="32mnXk$MJ$o" role="1aUNEU">
+            <node concept="3oM_SD" id="32mnXk$MQP4" role="1PaTwD">
+              <property role="3oM_SC" value="TODO" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MQP6" role="1PaTwD">
+              <property role="3oM_SC" value="Is" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU4y" role="1PaTwD">
+              <property role="3oM_SC" value="whitelisting" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU4A" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU4F" role="1PaTwD">
+              <property role="3oM_SC" value="find" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU4L" role="1PaTwD">
+              <property role="3oM_SC" value="instances" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU4S" role="1PaTwD">
+              <property role="3oM_SC" value="useful" />
+            </node>
+            <node concept="3oM_SD" id="32mnXk$MU50" role="1PaTwD">
+              <property role="3oM_SC" value="here?" />
             </node>
           </node>
         </node>
