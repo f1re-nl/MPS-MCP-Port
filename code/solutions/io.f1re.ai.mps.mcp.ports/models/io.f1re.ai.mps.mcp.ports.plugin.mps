@@ -103,9 +103,9 @@
     <import index="gp7a" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project.dependency(MPS.Core/)" />
     <import index="tq99" ref="r:2ff63e4e-d3c5-4094-b4e7-70a41cc7df53(io.f1re.ai.mps.mcp.plugin)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
-    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.support.plugin)" />
+    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.utils.plugin)" />
     <import index="upz5" ref="r:33366a6f-09e8-45e7-ae7f-cb8cf0c7ed05(jetbrains.mps.baseLanguage.tuples.runtime)" />
-    <import index="bjip" ref="r:b5a325e8-f7ce-4808-900d-5b4c3ad4983d(io.f1re.ai.mps.mcp.ports.support.filter.plugin)" />
+    <import index="bjip" ref="r:b5a325e8-f7ce-4808-900d-5b4c3ad4983d(io.f1re.ai.mps.mcp.ports.support.plugin)" />
     <import index="j33o" ref="r:507c3384-3162-4bb8-b549-2aa3702471eb(io.f1re.ai.mps.mcp.ports.support.plugin)" />
     <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" implicit="true" />
   </imports>
@@ -16547,6 +16547,9 @@
               <node concept="liA8E" id="4Zsewfm5NSu" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
               </node>
+            </node>
+            <node concept="37vLTw" id="7USy7pNGW$V" role="37wK5m">
+              <ref role="3cqZAo" node="4Zsewfm5MPM" resolve="mpsProject" />
             </node>
           </node>
         </node>
@@ -49405,12 +49408,21 @@
                 <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
               </node>
             </node>
+            <node concept="37vLTw" id="7USy7pNHojO" role="37wK5m">
+              <ref role="3cqZAo" node="32mnXk_3fH8" resolve="project" />
+            </node>
           </node>
         </node>
       </node>
       <node concept="3Tm6S6" id="4Zsewfm8oQg" role="1B3o_S" />
       <node concept="3uibUv" id="4Zsewfm8oQh" role="3clF45">
         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
+      </node>
+      <node concept="37vLTG" id="32mnXk_3fH8" role="3clF46">
+        <property role="TrG5h" value="project" />
+        <node concept="3uibUv" id="32mnXk_3qpn" role="1tU5fm">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
       </node>
     </node>
     <node concept="2tJIrI" id="AdckQImepN" role="jymVt" />
@@ -50044,6 +50056,9 @@
                         <ref role="37wK5l" node="4Zsewfm8oOS" resolve="opSiblings" />
                         <node concept="37vLTw" id="4Zsewfm8KEF" role="37wK5m">
                           <ref role="3cqZAo" node="4Zsewfm8KD2" resolve="node" />
+                        </node>
+                        <node concept="37vLTw" id="32mnXk_hAp8" role="37wK5m">
+                          <ref role="3cqZAo" node="4Zsewfm8KCv" resolve="mpsProject" />
                         </node>
                       </node>
                     </node>
@@ -50800,6 +50815,9 @@
               <node concept="liA8E" id="4Zsewfm8L5J" role="2OqNvi">
                 <ref role="37wK5l" to="wyt6:~StringBuilder.toString()" resolve="toString" />
               </node>
+            </node>
+            <node concept="37vLTw" id="7USy7pNIFLK" role="37wK5m">
+              <ref role="3cqZAo" node="4Zsewfm8KF3" resolve="mpsProject" />
             </node>
           </node>
         </node>
@@ -57149,6 +57167,9 @@
             <node concept="37vLTw" id="4ZsewfmacuV" role="37wK5m">
               <ref role="3cqZAo" node="4ZsewfmaciG" resolve="resultJson" />
             </node>
+            <node concept="37vLTw" id="7USy7pNJiHx" role="37wK5m">
+              <ref role="3cqZAo" node="4ZsewfmacbB" resolve="mpsProject" />
+            </node>
           </node>
         </node>
       </node>
@@ -58803,6 +58824,9 @@
                                             <node concept="37vLTw" id="4Zsewfmc50D" role="37wK5m">
                                               <ref role="3cqZAo" node="4Zsewfmc50a" resolve="json" />
                                             </node>
+                                            <node concept="37vLTw" id="7USy7pNJ4MR" role="37wK5m">
+                                              <ref role="3cqZAo" node="4Zsewfmc3uS" resolve="mpsProject" />
+                                            </node>
                                           </node>
                                         </node>
                                       </node>
@@ -59010,6 +59034,9 @@
                                       <ref role="1Pybhc" to="j33o:5nWn_qy_8KG" resolve="McpUtilOps" />
                                       <node concept="37vLTw" id="4Zsewfmc51Q" role="37wK5m">
                                         <ref role="3cqZAo" node="4Zsewfmc517" resolve="json" />
+                                      </node>
+                                      <node concept="37vLTw" id="7USy7pNIX5y" role="37wK5m">
+                                        <ref role="3cqZAo" node="4Zsewfmc3uS" resolve="mpsProject" />
                                       </node>
                                     </node>
                                   </node>
@@ -59775,6 +59802,9 @@
                                     <node concept="37vLTw" id="4Zsewfmde94" role="37wK5m">
                                       <ref role="3cqZAo" node="4Zsewfmde8B" resolve="jsonText" />
                                     </node>
+                                    <node concept="37vLTw" id="7USy7pNJb4_" role="37wK5m">
+                                      <ref role="3cqZAo" node="4Zsewfmd9F$" resolve="mpsProject" />
+                                    </node>
                                   </node>
                                 </node>
                               </node>
@@ -60128,6 +60158,9 @@
                               <node concept="37vLTw" id="4Zsewfmelf_" role="37wK5m">
                                 <ref role="3cqZAo" node="4ZsewfmekY7" resolve="deep" />
                               </node>
+                            </node>
+                            <node concept="37vLTw" id="7USy7pNJiCE" role="37wK5m">
+                              <ref role="3cqZAo" node="4ZsewfmekY1" resolve="mpsProject" />
                             </node>
                           </node>
                         </node>
@@ -70878,6 +70911,9 @@
                                         <ref role="3cqZAo" node="5nWn_qz5105" resolve="data" />
                                       </node>
                                     </node>
+                                  </node>
+                                  <node concept="37vLTw" id="7USy7pNKa8N" role="37wK5m">
+                                    <ref role="3cqZAo" node="5nWn_qz50VU" resolve="project" />
                                   </node>
                                 </node>
                               </node>
@@ -87938,6 +87974,9 @@
                           <ref role="1Pybhc" to="j33o:5nWn_qy_8KG" resolve="McpUtilOps" />
                           <node concept="37vLTw" id="3Kc_v6PICzH" role="37wK5m">
                             <ref role="3cqZAo" node="3Kc_v6PICzg" resolve="json" />
+                          </node>
+                          <node concept="37vLTw" id="7USy7pNG8TS" role="37wK5m">
+                            <ref role="3cqZAo" node="3Kc_v6PIy$n" resolve="mpsProject" />
                           </node>
                         </node>
                       </node>
