@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="io.f1re.ai.mps.build.allScripts" uuid="a3b10a0f-fc94-46fc-87aa-8c7e1ff5200b" moduleVersion="0" compileInMPS="false">
+<solution name="io.f1re.ai.mps.build.allScripts" uuid="a3b10a0f-fc94-46fc-87aa-8c7e1ff5200b" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot location="models" />
@@ -10,7 +10,6 @@
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
   </facets>
-  <sourcePath />
   <dependencies>
     <dependency reexport="false">422c2909-59d6-41a9-b318-40e6256b250f(jetbrains.mps.ide.build)</dependency>
   </dependencies>
