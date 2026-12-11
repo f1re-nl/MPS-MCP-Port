@@ -11,8 +11,8 @@ The core workflow for mutating MPS nodes through MCP tools. JSON blueprints desc
 ## Critical Directives
 
 - **Always use the fully qualified concept name** in the `concept` field — it is unambiguous and does not require a `conceptReference`.
-- **Resolve before editing** — call `mps_mcp_get_current_editor_root_node` (for the user's focus) or `mps_mcp_search_root_node_by_name` (by name) to lock onto the target. Don't guess refs.
-- **Prefer surgical edits** — `mps_mcp_update_node` (`ADD`/`CHILD` or `SET`/`CHILD`) preserves persistent IDs. `mps_mcp_update_root_node_from_json` rewrites the entire root and is wasteful when only one subtree changed.
+- **Resolve before editing** — call `f1re-mcp-get-current-editor-root-node` (for the user's focus) or `f1re-mcp-search-root-node-by-name` (by name) to lock onto the target. Don't guess refs.
+- **Prefer surgical edits** — `mps_mcp_update_node` (`ADD`/`CHILD` or `SET`/`CHILD`) preserves persistent IDs. `f1re-mcp-update-root-node-from-json` rewrites the entire root and is wasteful when only one subtree changed.
 - **Don't delete-and-reinsert** to make a small change — deletion destroys persistent IDs and breaks incoming references.
 - **Cloning an existing node? Use `mps_mcp_alter_nodes` `COPY_NODE`, not a JSON blueprint.** It clones the subtree natively — correct concept, properties, refs, nested structure — as the next sibling (multi-child role) or new root, then tweak with `mps_mcp_update_node`. Reserve JSON blueprints for nodes with no close match to copy from.
 - **Validate frequently** — call `mps_mcp_check_root_node_problems` immediately after inserting or modifying a complex node. `"ok": true` from insert does not mean the AST is semantically valid.
@@ -41,20 +41,20 @@ All child, property, and reference operations on existing nodes go through `mps_
 
 - Load the `mps-language-analysis` skill if you do not yet know what concepts the model uses.
 - Resolve the target node (unless creating a brand-new root):
-    - `mps_mcp_get_current_editor_root_node` for the user's focus.
-    - `mps_mcp_search_root_node_by_name` for a known name.
+    - `f1re-mcp-get-current-editor-root-node` for the user's focus.
+    - `f1re-mcp-search-root-node-by-name` for a known name.
 - Resolve required languages and concepts:
-    - Check used languages of the current model via `mps_mcp_get_project_structure`.
-    - Get concept details using `mps_mcp_get_concept_details` for specific languages.
-    - Use `mps_mcp_search_concepts` for discovery.
+    - Check used languages of the current model via `f1re-mcp-get-project-structure`.
+    - Get concept details using `f1re-mcp-get-concept-details` for specific languages.
+    - Use `f1re-mcp-search-concepts` for discovery.
 
 ## Common Workflow
 
 1. **Identify** the target node (existing) or parent model (new root).
-2. **Choose the right tool**: `mps_mcp_create_root_node` / `mps_mcp_insert_root_node_from_json` for new roots; `mps_mcp_update_node` (`ADD`/`SET`/`DELETE` × `CHILD`/`PROPERTY`/`REFERENCE`) for surgical edits; `mps_mcp_update_root_node_from_json` only for full-root rewrites.
+2. **Choose the right tool**: `f1re-mcp-create-root-node` / `f1re-mcp-insert-root-node-from-json` for new roots; `mps_mcp_update_node` (`ADD`/`SET`/`DELETE` × `CHILD`/`PROPERTY`/`REFERENCE`) for surgical edits; `f1re-mcp-update-root-node-from-json` only for full-root rewrites.
 3. **Author the JSON** following the unified blueprint format.
 4. **Insert** with `dryRun: true` first if the blueprint is large. Check the response: an empty `warnings` array means staging was clean; a non-empty list means the production write will produce dynamic (unresolved) references for the listed targets — resolve those first or expect broken refs.
-5. **Validate** with `mps_mcp_check_root_node_problems`. Reported problems may carry a `quickFixes` array; apply one with `mps_mcp_apply_intention`, or pass `autoApplyQuickFixes=true` for one-shot repair of the auto-applicable ones.
+5. **Validate** with `mps_mcp_check_root_node_problems`. Reported problems may carry a `quickFixes` array; apply one with `f1re-mcp-apply-intention`, or pass `autoApplyQuickFixes=true` for one-shot repair of the auto-applicable ones.
 6. **Repair** broken refs with `mps_mcp_alter_nodes FIX_REFERENCES` if validation surfaces resolvable-but-unresolved targets.
 
 ## Related Skills
@@ -67,7 +67,7 @@ All child, property, and reference operations on existing nodes go through `mps_
 
 ## JSON Input — File-Path Semantics
 
-The tools that accept a node JSON blueprint (`mps_mcp_update_node` for `ADD`/`SET` × `CHILD`, `mps_mcp_insert_root_node_from_json`, `mps_mcp_update_root_node_from_json`) all use the same `childJson` / `json` parameter convention:
+The tools that accept a node JSON blueprint (`mps_mcp_update_node` for `ADD`/`SET` × `CHILD`, `f1re-mcp-insert-root-node-from-json`, `f1re-mcp-update-root-node-from-json`) all use the same `childJson` / `json` parameter convention:
 
 - The parameter can be **either** a JSON string (max 4 KB) **or** an absolute path to a local file containing the JSON.
 - Files may contain either a **raw node blueprint** or the **full MCP response envelope** produced by `mps_mcp_print_node`; in the latter case the `data` field is used.
