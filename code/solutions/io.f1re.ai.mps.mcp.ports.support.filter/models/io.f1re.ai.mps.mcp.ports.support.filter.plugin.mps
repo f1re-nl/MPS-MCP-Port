@@ -14,22 +14,13 @@
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" />
-    <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
+    <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="4836112446988635817" name="jetbrains.mps.baseLanguage.structure.UndefinedType" flags="in" index="2jxLKc" />
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="1465982738277781862" name="jetbrains.mps.baseLanguage.structure.PlaceholderMember" flags="nn" index="2tJIrI" />
-      <concept id="1188207840427" name="jetbrains.mps.baseLanguage.structure.AnnotationInstance" flags="nn" index="2AHcQZ">
-        <reference id="1188208074048" name="annotation" index="2AI5Lk" />
-      </concept>
-      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ng" index="2AJDlI">
-        <child id="1188208488637" name="annotation" index="2AJF6D" />
-      </concept>
-      <concept id="2820489544401957797" name="jetbrains.mps.baseLanguage.structure.DefaultClassCreator" flags="nn" index="HV5vD">
-        <reference id="2820489544401957798" name="classifier" index="HV5vE" />
-      </concept>
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
@@ -41,15 +32,8 @@
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
-      <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
       <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
-      <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu">
-        <property id="1075300953594" name="abstractClass" index="1sVAO0" />
-        <child id="1165602531693" name="superclass" index="1zkMxy" />
-      </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
-        <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
-      </concept>
+      <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu" />
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
@@ -62,9 +46,7 @@
         <child id="1068580123134" name="parameter" index="3clF46" />
         <child id="1068580123135" name="body" index="3clF47" />
       </concept>
-      <concept id="1068580123165" name="jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" flags="ig" index="3clFb_">
-        <property id="1178608670077" name="isAbstract" index="1EzhhJ" />
-      </concept>
+      <concept id="1068580123165" name="jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" flags="ig" index="3clFb_" />
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
         <child id="1068580123156" name="expression" index="3clFbG" />
       </concept>
@@ -74,18 +56,13 @@
       <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
         <property id="1068580123138" name="value" index="3clFbU" />
       </concept>
-      <concept id="1068580320020" name="jetbrains.mps.baseLanguage.structure.IntegerConstant" flags="nn" index="3cmrfG">
-        <property id="1068580320021" name="value" index="3cmrfH" />
-      </concept>
       <concept id="1068581242878" name="jetbrains.mps.baseLanguage.structure.ReturnStatement" flags="nn" index="3cpWs6">
         <child id="1068581517676" name="expression" index="3cqZAk" />
       </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
-        <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
       <concept id="1107461130800" name="jetbrains.mps.baseLanguage.structure.Classifier" flags="ng" index="3pOWGL">
-        <property id="521412098689998745" name="nonStatic" index="2bfB8j" />
         <child id="5375687026011219971" name="member" index="jymVt" unordered="true" />
       </concept>
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
@@ -93,6 +70,10 @@
       </concept>
       <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
+      </concept>
+      <concept id="1107796713796" name="jetbrains.mps.baseLanguage.structure.Interface" flags="ig" index="3HP615" />
+      <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
+        <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
       <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
@@ -105,9 +86,6 @@
         <reference id="6626851894249712469" name="extensionPoint" index="2O5UnU" />
       </concept>
       <concept id="3175313036448560967" name="jetbrains.mps.lang.extension.structure.GetExtensionObjectsOperation" flags="nn" index="SfwO_" />
-      <concept id="126958800891274162" name="jetbrains.mps.lang.extension.structure.Extension" flags="ig" index="1lYeZD">
-        <reference id="126958800891274597" name="extensionPoint" index="1lYe$Y" />
-      </concept>
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
       <concept id="1199569711397" name="jetbrains.mps.baseLanguage.closures.structure.ClosureLiteral" flags="nn" index="1bVj0M">
@@ -115,110 +93,48 @@
         <child id="1199569916463" name="body" index="1bW5cS" />
       </concept>
     </language>
-    <language id="c7d5b9dd-a05f-4be2-bc73-f2e16994cc67" name="jetbrains.mps.baseLanguage.lightweightdsl">
-      <concept id="3751132065236767083" name="jetbrains.mps.baseLanguage.lightweightdsl.structure.DependentTypeInstance" flags="ig" index="q3mfm">
-        <reference id="3751132065236767084" name="decl" index="q3mfh" />
-        <reference id="9097849371505568270" name="point" index="1QQUv3" />
-      </concept>
-      <concept id="3751132065236767060" name="jetbrains.mps.baseLanguage.lightweightdsl.structure.MethodInstance" flags="ig" index="q3mfD">
-        <reference id="19209059688387895" name="decl" index="2VtyIY" />
-      </concept>
-      <concept id="6478870542308703666" name="jetbrains.mps.baseLanguage.lightweightdsl.structure.MemberPlaceholder" flags="ng" index="3tTeZs">
-        <property id="6478870542308703667" name="caption" index="3tTeZt" />
-        <reference id="6478870542308703669" name="decl" index="3tTeZr" />
-      </concept>
-    </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="1204796164442" name="jetbrains.mps.baseLanguage.collections.structure.InternalSequenceOperation" flags="nn" index="23sCx2">
         <child id="1204796294226" name="closure" index="23t8la" />
       </concept>
-      <concept id="1203518072036" name="jetbrains.mps.baseLanguage.collections.structure.SmartClosureParameterDeclaration" flags="ig" index="Rh6nW" />
-      <concept id="1205679737078" name="jetbrains.mps.baseLanguage.collections.structure.SortOperation" flags="nn" index="2S7cBI">
-        <child id="1205679832066" name="ascending" index="2S7zOq" />
+      <concept id="540871147943773365" name="jetbrains.mps.baseLanguage.collections.structure.SingleArgumentSequenceOperation" flags="nn" index="25WWJ4">
+        <child id="540871147943773366" name="argument" index="25WWJ7" />
       </concept>
-      <concept id="1178286324487" name="jetbrains.mps.baseLanguage.collections.structure.SortDirection" flags="nn" index="1nlBCl" />
-      <concept id="1165525191778" name="jetbrains.mps.baseLanguage.collections.structure.GetFirstOperation" flags="nn" index="1uHKPH" />
+      <concept id="1151688443754" name="jetbrains.mps.baseLanguage.collections.structure.ListType" flags="in" index="_YKpA">
+        <child id="1151688676805" name="elementType" index="_ZDj9" />
+      </concept>
+      <concept id="1235566831861" name="jetbrains.mps.baseLanguage.collections.structure.AllOperation" flags="nn" index="2HxqBE" />
+      <concept id="1237721394592" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerCreator" flags="nn" index="HWqM0">
+        <child id="1237721435807" name="elementType" index="HW$YZ" />
+        <child id="1237731803878" name="copyFrom" index="I$8f6" />
+      </concept>
+      <concept id="1227008614712" name="jetbrains.mps.baseLanguage.collections.structure.LinkedListCreator" flags="nn" index="2Jqq0_" />
+      <concept id="1203518072036" name="jetbrains.mps.baseLanguage.collections.structure.SmartClosureParameterDeclaration" flags="ig" index="Rh6nW" />
+      <concept id="7125221305512719026" name="jetbrains.mps.baseLanguage.collections.structure.CollectionType" flags="in" index="3vKaQO" />
+      <concept id="1172254888721" name="jetbrains.mps.baseLanguage.collections.structure.ContainsOperation" flags="nn" index="3JPx81" />
+      <concept id="5686963296372573083" name="jetbrains.mps.baseLanguage.collections.structure.AbstractContainerType" flags="in" index="3O5elB">
+        <child id="5686963296372573084" name="elementType" index="3O5elw" />
+      </concept>
     </language>
   </registry>
   <node concept="vrV6u" id="6h7W$ML8XOS">
     <property role="TrG5h" value="McpFilterExtensionPoint" />
     <node concept="3uibUv" id="6h7W$ML8XQC" role="luc8K">
-      <ref role="3uigEE" node="6h7W$ML8XPg" resolve="McpFilter" />
+      <ref role="3uigEE" node="3EFH76TNnwd" resolve="McpFilter" />
     </node>
-  </node>
-  <node concept="312cEu" id="6h7W$ML8XPg">
-    <property role="TrG5h" value="McpFilter" />
-    <property role="1sVAO0" value="true" />
-    <node concept="3clFb_" id="6h7W$ML8Y2m" role="jymVt">
-      <property role="TrG5h" value="isAllowedModule" />
-      <property role="1EzhhJ" value="true" />
-      <node concept="3clFbS" id="6h7W$ML8Y2n" role="3clF47" />
-      <node concept="3Tm1VV" id="6h7W$ML8Y2o" role="1B3o_S" />
-      <node concept="10P_77" id="6h7W$ML8Y2p" role="3clF45" />
-      <node concept="37vLTG" id="6h7W$ML8Y2q" role="3clF46">
-        <property role="TrG5h" value="module" />
-        <node concept="3uibUv" id="6h7W$ML8Y7V" role="1tU5fm">
-          <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
-        </node>
-      </node>
-    </node>
-    <node concept="3clFb_" id="6h7W$ML8Ydw" role="jymVt">
-      <property role="TrG5h" value="isAllowedSLanguage" />
-      <property role="1EzhhJ" value="true" />
-      <node concept="3clFbS" id="6h7W$ML8Ydx" role="3clF47" />
-      <node concept="3Tm1VV" id="6h7W$ML8Ydy" role="1B3o_S" />
-      <node concept="10P_77" id="6h7W$ML8Ydz" role="3clF45" />
-      <node concept="37vLTG" id="6h7W$ML8Yd$" role="3clF46">
-        <property role="TrG5h" value="language" />
-        <node concept="3uibUv" id="6h7W$ML8Yd_" role="1tU5fm">
-          <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
-        </node>
-      </node>
-    </node>
-    <node concept="3clFb_" id="6h7W$ML8XRx" role="jymVt">
-      <property role="TrG5h" value="isAllowedModel" />
-      <property role="1EzhhJ" value="true" />
-      <node concept="3clFbS" id="6h7W$ML8XR$" role="3clF47" />
-      <node concept="3Tm1VV" id="6h7W$ML8XR7" role="1B3o_S" />
-      <node concept="10P_77" id="6h7W$ML8XRm" role="3clF45" />
-      <node concept="37vLTG" id="6h7W$ML8XS4" role="3clF46">
-        <property role="TrG5h" value="model" />
-        <node concept="3uibUv" id="6h7W$ML8Yp2" role="1tU5fm">
-          <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-        </node>
-      </node>
-    </node>
-    <node concept="3clFb_" id="6h7W$ML8XVF" role="jymVt">
-      <property role="TrG5h" value="isAllowedConcept" />
-      <property role="1EzhhJ" value="true" />
-      <node concept="3clFbS" id="6h7W$ML8XVG" role="3clF47" />
-      <node concept="3Tm1VV" id="6h7W$ML8XVH" role="1B3o_S" />
-      <node concept="10P_77" id="6h7W$ML8XVI" role="3clF45" />
-      <node concept="37vLTG" id="6h7W$ML8XVJ" role="3clF46">
-        <property role="TrG5h" value="concept" />
-        <node concept="3uibUv" id="6h7W$ML8Yw7" role="1tU5fm">
-          <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
-        </node>
-      </node>
-    </node>
-    <node concept="3clFb_" id="6h7W$ML9qRc" role="jymVt">
-      <property role="TrG5h" value="getPriority" />
-      <node concept="3clFbS" id="6h7W$ML9qRf" role="3clF47">
-        <node concept="3cpWs6" id="6h7W$ML9qTQ" role="3cqZAp">
-          <node concept="3cmrfG" id="6h7W$ML9qX8" role="3cqZAk">
-            <property role="3cmrfH" value="-1" />
-          </node>
-        </node>
-      </node>
-      <node concept="3Tm1VV" id="6h7W$ML9qPq" role="1B3o_S" />
-      <node concept="10Oyi0" id="6h7W$ML9qR1" role="3clF45" />
-    </node>
-    <node concept="3Tm1VV" id="6h7W$ML8XPh" role="1B3o_S" />
   </node>
   <node concept="312cEu" id="6h7W$ML9qCC">
     <property role="TrG5h" value="McpFilterManager" />
@@ -227,18 +143,16 @@
     <node concept="2YIFZL" id="6h7W$ML9qFr" role="jymVt">
       <property role="TrG5h" value="isAllowedModule" />
       <node concept="3clFbS" id="6h7W$ML9qFt" role="3clF47">
-        <node concept="3cpWs6" id="6h7W$ML9ym$" role="3cqZAp">
-          <node concept="2OqwBi" id="6h7W$ML9ywd" role="3cqZAk">
-            <node concept="2YIFZM" id="6h7W$ML9yqG" role="2Oq$k0">
-              <ref role="37wK5l" node="6h7W$ML9r0P" resolve="getMostRecentFilter" />
-              <ref role="1Pybhc" node="6h7W$ML9qCC" resolve="McpFilterManager" />
+        <node concept="3SKdUt" id="3EFH76TNENB" role="3cqZAp">
+          <node concept="1PaTwC" id="3EFH76TNENC" role="1aUNEU">
+            <node concept="3oM_SD" id="3EFH76TNER3" role="1PaTwD">
+              <property role="3oM_SC" value="TODO" />
             </node>
-            <node concept="liA8E" id="6h7W$ML9yKX" role="2OqNvi">
-              <ref role="37wK5l" node="6h7W$ML8Y2m" resolve="isAllowedModule" />
-              <node concept="37vLTw" id="6h7W$ML9yN3" role="37wK5m">
-                <ref role="3cqZAo" node="6h7W$ML9qFw" resolve="module" />
-              </node>
-            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="3EFH76TNEGa" role="3cqZAp">
+          <node concept="3clFbT" id="3EFH76TNEGS" role="3cqZAk">
+            <property role="3clFbU" value="true" />
           </node>
         </node>
       </node>
@@ -255,18 +169,16 @@
     <node concept="2YIFZL" id="6h7W$ML9qH8" role="jymVt">
       <property role="TrG5h" value="isAllowedSLanguage" />
       <node concept="3clFbS" id="6h7W$ML9qHa" role="3clF47">
-        <node concept="3cpWs6" id="6h7W$ML9yQB" role="3cqZAp">
-          <node concept="2OqwBi" id="6h7W$ML9yQC" role="3cqZAk">
-            <node concept="2YIFZM" id="6h7W$ML9yQD" role="2Oq$k0">
-              <ref role="37wK5l" node="6h7W$ML9r0P" resolve="getMostRecentFilter" />
-              <ref role="1Pybhc" node="6h7W$ML9qCC" resolve="McpFilterManager" />
+        <node concept="3SKdUt" id="3EFH76TNF1Y" role="3cqZAp">
+          <node concept="1PaTwC" id="3EFH76TNF1Z" role="1aUNEU">
+            <node concept="3oM_SD" id="3EFH76TNF20" role="1PaTwD">
+              <property role="3oM_SC" value="TODO" />
             </node>
-            <node concept="liA8E" id="6h7W$ML9z4t" role="2OqNvi">
-              <ref role="37wK5l" node="6h7W$ML8Ydw" resolve="isAllowedLanguage" />
-              <node concept="37vLTw" id="6h7W$ML9z6o" role="37wK5m">
-                <ref role="3cqZAo" node="6h7W$ML9qHd" resolve="language" />
-              </node>
-            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="3EFH76TNF21" role="3cqZAp">
+          <node concept="3clFbT" id="3EFH76TNF22" role="3cqZAk">
+            <property role="3clFbU" value="true" />
           </node>
         </node>
       </node>
@@ -283,18 +195,16 @@
     <node concept="2YIFZL" id="6h7W$ML9qI_" role="jymVt">
       <property role="TrG5h" value="isAllowedModel" />
       <node concept="3clFbS" id="6h7W$ML9qIB" role="3clF47">
-        <node concept="3cpWs6" id="6h7W$ML9z7G" role="3cqZAp">
-          <node concept="2OqwBi" id="6h7W$ML9z7H" role="3cqZAk">
-            <node concept="2YIFZM" id="6h7W$ML9z7I" role="2Oq$k0">
-              <ref role="37wK5l" node="6h7W$ML9r0P" resolve="getMostRecentFilter" />
-              <ref role="1Pybhc" node="6h7W$ML9qCC" resolve="McpFilterManager" />
+        <node concept="3SKdUt" id="3EFH76TNFea" role="3cqZAp">
+          <node concept="1PaTwC" id="3EFH76TNFeb" role="1aUNEU">
+            <node concept="3oM_SD" id="3EFH76TNFec" role="1PaTwD">
+              <property role="3oM_SC" value="TODO" />
             </node>
-            <node concept="liA8E" id="6h7W$ML9zmc" role="2OqNvi">
-              <ref role="37wK5l" node="6h7W$ML8XRx" resolve="isAllowedModel" />
-              <node concept="37vLTw" id="6h7W$ML9zok" role="37wK5m">
-                <ref role="3cqZAo" node="6h7W$ML9qIE" resolve="model" />
-              </node>
-            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="3EFH76TNFed" role="3cqZAp">
+          <node concept="3clFbT" id="3EFH76TNFee" role="3cqZAk">
+            <property role="3clFbU" value="true" />
           </node>
         </node>
       </node>
@@ -312,15 +222,36 @@
       <property role="TrG5h" value="isAllowedConcept" />
       <node concept="3clFbS" id="6h7W$ML9qJO" role="3clF47">
         <node concept="3cpWs6" id="6h7W$ML9zpE" role="3cqZAp">
-          <node concept="2OqwBi" id="6h7W$ML9zpF" role="3cqZAk">
+          <node concept="2OqwBi" id="3EFH76TNG2z" role="3cqZAk">
             <node concept="2YIFZM" id="6h7W$ML9zpG" role="2Oq$k0">
-              <ref role="37wK5l" node="6h7W$ML9r0P" resolve="getMostRecentFilter" />
+              <ref role="37wK5l" node="6h7W$ML9r0P" resolve="getFilters" />
               <ref role="1Pybhc" node="6h7W$ML9qCC" resolve="McpFilterManager" />
             </node>
-            <node concept="liA8E" id="6h7W$ML9zxs" role="2OqNvi">
-              <ref role="37wK5l" node="6h7W$ML8XVF" resolve="isAllowedConcept" />
-              <node concept="37vLTw" id="6h7W$ML9zzT" role="37wK5m">
-                <ref role="3cqZAo" node="6h7W$ML9qJR" resolve="concept" />
+            <node concept="2HxqBE" id="3EFH76TNGMN" role="2OqNvi">
+              <node concept="1bVj0M" id="3EFH76TNGMP" role="23t8la">
+                <node concept="3clFbS" id="3EFH76TNGMQ" role="1bW5cS">
+                  <node concept="3clFbF" id="3EFH76TNGTh" role="3cqZAp">
+                    <node concept="2OqwBi" id="3EFH76TNInt" role="3clFbG">
+                      <node concept="2OqwBi" id="3EFH76TNH2Z" role="2Oq$k0">
+                        <node concept="37vLTw" id="3EFH76TNGTg" role="2Oq$k0">
+                          <ref role="3cqZAo" node="3EFH76TNGMR" resolve="it" />
+                        </node>
+                        <node concept="liA8E" id="3EFH76TNHH6" role="2OqNvi">
+                          <ref role="37wK5l" node="3EFH76TNnya" resolve="getAllowedConcept" />
+                        </node>
+                      </node>
+                      <node concept="3JPx81" id="3EFH76TNL0m" role="2OqNvi">
+                        <node concept="37vLTw" id="3EFH76TNL8B" role="25WWJ7">
+                          <ref role="3cqZAo" node="6h7W$ML9qJR" resolve="concept" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="Rh6nW" id="3EFH76TNGMR" role="1bW2Oz">
+                  <property role="TrG5h" value="it" />
+                  <node concept="2jxLKc" id="3EFH76TNGMS" role="1tU5fm" />
+                </node>
               </node>
             </node>
           </node>
@@ -337,177 +268,46 @@
     </node>
     <node concept="2tJIrI" id="6h7W$MLicSp" role="jymVt" />
     <node concept="2YIFZL" id="6h7W$ML9r0P" role="jymVt">
-      <property role="TrG5h" value="getMostRecentFilter" />
+      <property role="TrG5h" value="getFilters" />
       <node concept="3clFbS" id="6h7W$ML9r0S" role="3clF47">
-        <node concept="3cpWs6" id="6h7W$ML9wjo" role="3cqZAp">
-          <node concept="2OqwBi" id="6h7W$ML9xRj" role="3cqZAk">
-            <node concept="2OqwBi" id="6h7W$ML9wSB" role="2Oq$k0">
-              <node concept="2OqwBi" id="6h7W$ML9w$2" role="2Oq$k0">
+        <node concept="3cpWs6" id="3EFH76TNCel" role="3cqZAp">
+          <node concept="2ShNRf" id="3EFH76TNCBw" role="3cqZAk">
+            <node concept="2Jqq0_" id="3EFH76TNCBm" role="2ShVmc">
+              <node concept="3uibUv" id="3EFH76TNCBn" role="HW$YZ">
+                <ref role="3uigEE" node="3EFH76TNnwd" resolve="McpFilter" />
+              </node>
+              <node concept="2OqwBi" id="6h7W$ML9w$2" role="I$8f6">
                 <node concept="2O5UvJ" id="6h7W$ML9wk4" role="2Oq$k0">
                   <ref role="2O5UnU" node="6h7W$ML8XOS" resolve="McpFilterExtensionPoint" />
                 </node>
                 <node concept="SfwO_" id="6h7W$ML9wF_" role="2OqNvi" />
               </node>
-              <node concept="2S7cBI" id="6h7W$ML9x8m" role="2OqNvi">
-                <node concept="1bVj0M" id="6h7W$ML9x8o" role="23t8la">
-                  <node concept="3clFbS" id="6h7W$ML9x8p" role="1bW5cS">
-                    <node concept="3clFbF" id="6h7W$ML9xfo" role="3cqZAp">
-                      <node concept="2OqwBi" id="6h7W$ML9xpI" role="3clFbG">
-                        <node concept="37vLTw" id="6h7W$ML9xfn" role="2Oq$k0">
-                          <ref role="3cqZAo" node="6h7W$ML9x8q" resolve="it" />
-                        </node>
-                        <node concept="liA8E" id="6h7W$ML9x_E" role="2OqNvi">
-                          <ref role="37wK5l" node="6h7W$ML9qRc" resolve="getPriority" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="Rh6nW" id="6h7W$ML9x8q" role="1bW2Oz">
-                    <property role="TrG5h" value="it" />
-                    <node concept="2jxLKc" id="6h7W$ML9x8r" role="1tU5fm" />
-                  </node>
-                </node>
-                <node concept="1nlBCl" id="6h7W$ML9x8s" role="2S7zOq">
-                  <property role="3clFbU" value="true" />
-                </node>
-              </node>
             </node>
-            <node concept="1uHKPH" id="6h7W$ML9yhL" role="2OqNvi" />
           </node>
         </node>
       </node>
       <node concept="3Tm6S6" id="6h7W$ML9r00" role="1B3o_S" />
-      <node concept="3uibUv" id="6h7W$ML9r1N" role="3clF45">
-        <ref role="3uigEE" node="6h7W$ML8XPg" resolve="McpFilter" />
+      <node concept="_YKpA" id="3EFH76TN$Vg" role="3clF45">
+        <node concept="3uibUv" id="3EFH76TN$Vh" role="_ZDj9">
+          <ref role="3uigEE" node="3EFH76TNnwd" resolve="McpFilter" />
+        </node>
       </node>
     </node>
   </node>
-  <node concept="1lYeZD" id="6eqBO5C12g5">
-    <property role="TrG5h" value="DefaultMcpFilterExtension" />
-    <ref role="1lYe$Y" node="6h7W$ML8XOS" resolve="McpFilterExtensionPoint" />
-    <node concept="3Tm1VV" id="6eqBO5C12g6" role="1B3o_S" />
-    <node concept="2tJIrI" id="6eqBO5C12g7" role="jymVt" />
-    <node concept="3tTeZs" id="6eqBO5C12g8" role="jymVt">
-      <property role="3tTeZt" value="activate" />
-      <ref role="3tTeZr" to="90d:3zLwYDe0CPy" resolve="activate" />
-    </node>
-    <node concept="3tTeZs" id="6eqBO5C12g9" role="jymVt">
-      <property role="3tTeZt" value="deactivate" />
-      <ref role="3tTeZr" to="90d:3zLwYDe0BDO" resolve="deactivate" />
-    </node>
-    <node concept="2tJIrI" id="6eqBO5C12ga" role="jymVt" />
-    <node concept="q3mfD" id="6eqBO5C12gb" role="jymVt">
-      <property role="TrG5h" value="get" />
-      <ref role="2VtyIY" to="90d:3zLwYDe0svr" resolve="get" />
-      <node concept="3Tm1VV" id="6eqBO5C12gd" role="1B3o_S" />
-      <node concept="3clFbS" id="6eqBO5C12gf" role="3clF47">
-        <node concept="3cpWs6" id="6eqBO5C12kL" role="3cqZAp">
-          <node concept="2ShNRf" id="6eqBO5C12lK" role="3cqZAk">
-            <node concept="HV5vD" id="6eqBO5C16Vf" role="2ShVmc">
-              <property role="373rjd" value="true" />
-              <ref role="HV5vE" node="6eqBO5C15lv" resolve="DefaultMcpFilter" />
-            </node>
-          </node>
-        </node>
-      </node>
-      <node concept="q3mfm" id="6eqBO5C12gg" role="3clF45">
-        <ref role="q3mfh" to="90d:3zLwYDe0sv$" />
-        <ref role="1QQUv3" node="6eqBO5C12gb" resolve="get" />
-      </node>
-    </node>
-    <node concept="2tJIrI" id="6eqBO5C14ZT" role="jymVt" />
-    <node concept="312cEu" id="6eqBO5C15lv" role="jymVt">
-      <property role="2bfB8j" value="true" />
-      <property role="TrG5h" value="DefaultMcpFilter" />
-      <node concept="3Tm6S6" id="6eqBO5C15eg" role="1B3o_S" />
-      <node concept="3uibUv" id="6eqBO5C15vo" role="1zkMxy">
-        <ref role="3uigEE" node="6h7W$ML8XPg" resolve="McpFilter" />
-      </node>
-      <node concept="3clFb_" id="6eqBO5C15$m" role="jymVt">
-        <property role="TrG5h" value="isAllowedModel" />
-        <node concept="3Tm1VV" id="6eqBO5C15$o" role="1B3o_S" />
-        <node concept="10P_77" id="6eqBO5C15$p" role="3clF45" />
-        <node concept="37vLTG" id="6eqBO5C15$q" role="3clF46">
-          <property role="TrG5h" value="model" />
-          <node concept="3uibUv" id="6eqBO5C15$r" role="1tU5fm">
-            <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
-          </node>
-        </node>
-        <node concept="3clFbS" id="6eqBO5C15$s" role="3clF47">
-          <node concept="3clFbF" id="6eqBO5C1641" role="3cqZAp">
-            <node concept="3clFbT" id="6eqBO5C1640" role="3clFbG">
-              <property role="3clFbU" value="true" />
-            </node>
-          </node>
-        </node>
-        <node concept="2AHcQZ" id="6eqBO5C15$t" role="2AJF6D">
-          <ref role="2AI5Lk" to="wyt6:~Override" />
-        </node>
-      </node>
-      <node concept="3clFb_" id="6eqBO5C15$w" role="jymVt">
-        <property role="TrG5h" value="isAllowedConcept" />
-        <node concept="3Tm1VV" id="6eqBO5C15$y" role="1B3o_S" />
-        <node concept="10P_77" id="6eqBO5C15$z" role="3clF45" />
-        <node concept="37vLTG" id="6eqBO5C15$$" role="3clF46">
-          <property role="TrG5h" value="concept" />
-          <node concept="3uibUv" id="6eqBO5C15$_" role="1tU5fm">
-            <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
-          </node>
-        </node>
-        <node concept="3clFbS" id="6eqBO5C15$A" role="3clF47">
-          <node concept="3clFbF" id="6eqBO5C16a$" role="3cqZAp">
-            <node concept="3clFbT" id="6eqBO5C16az" role="3clFbG">
-              <property role="3clFbU" value="true" />
-            </node>
-          </node>
-        </node>
-        <node concept="2AHcQZ" id="6eqBO5C15$B" role="2AJF6D">
-          <ref role="2AI5Lk" to="wyt6:~Override" />
-        </node>
-      </node>
-      <node concept="3clFb_" id="6eqBO5C15$E" role="jymVt">
-        <property role="TrG5h" value="isAllowedSLanguage" />
-        <node concept="3Tm1VV" id="6eqBO5C15$G" role="1B3o_S" />
-        <node concept="10P_77" id="6eqBO5C15$H" role="3clF45" />
-        <node concept="37vLTG" id="6eqBO5C15$I" role="3clF46">
-          <property role="TrG5h" value="language" />
-          <node concept="3uibUv" id="6eqBO5C15$J" role="1tU5fm">
-            <ref role="3uigEE" to="c17a:~SLanguage" resolve="SLanguage" />
-          </node>
-        </node>
-        <node concept="3clFbS" id="6eqBO5C15$K" role="3clF47">
-          <node concept="3clFbF" id="6eqBO5C16m_" role="3cqZAp">
-            <node concept="3clFbT" id="6eqBO5C16m$" role="3clFbG">
-              <property role="3clFbU" value="true" />
-            </node>
-          </node>
-        </node>
-        <node concept="2AHcQZ" id="6eqBO5C15$L" role="2AJF6D">
-          <ref role="2AI5Lk" to="wyt6:~Override" />
-        </node>
-      </node>
-      <node concept="3clFb_" id="6eqBO5C15$O" role="jymVt">
-        <property role="TrG5h" value="isAllowedModule" />
-        <node concept="3Tm1VV" id="6eqBO5C15$Q" role="1B3o_S" />
-        <node concept="10P_77" id="6eqBO5C15$R" role="3clF45" />
-        <node concept="37vLTG" id="6eqBO5C15$S" role="3clF46">
-          <property role="TrG5h" value="module" />
-          <node concept="3uibUv" id="6eqBO5C15$T" role="1tU5fm">
-            <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
-          </node>
-        </node>
-        <node concept="3clFbS" id="6eqBO5C15$U" role="3clF47">
-          <node concept="3clFbF" id="6eqBO5C16yA" role="3cqZAp">
-            <node concept="3clFbT" id="6eqBO5C16y_" role="3clFbG">
-              <property role="3clFbU" value="true" />
-            </node>
-          </node>
-        </node>
-        <node concept="2AHcQZ" id="6eqBO5C15$V" role="2AJF6D">
-          <ref role="2AI5Lk" to="wyt6:~Override" />
+  <node concept="3HP615" id="3EFH76TNnwd">
+    <property role="TrG5h" value="McpFilter" />
+    <node concept="2tJIrI" id="3EFH76TNnxx" role="jymVt" />
+    <node concept="3clFb_" id="3EFH76TNnya" role="jymVt">
+      <property role="TrG5h" value="getAllowedConcepts" />
+      <node concept="3clFbS" id="3EFH76TNnyd" role="3clF47" />
+      <node concept="3Tm1VV" id="3EFH76TNnye" role="1B3o_S" />
+      <node concept="3vKaQO" id="3EFH76TNoms" role="3clF45">
+        <node concept="3uibUv" id="3EFH76TNomu" role="3O5elw">
+          <ref role="3uigEE" to="c17a:~SConcept" resolve="SConcept" />
         </node>
       </node>
     </node>
+    <node concept="3Tm1VV" id="3EFH76TNnwe" role="1B3o_S" />
   </node>
 </model>
 

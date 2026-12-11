@@ -24,9 +24,8 @@
     <dependency reexport="false">d44dab97-aaac-44cb-9745-8a14db674c03(jetbrains.mps.baseLanguage.tuples.runtime)</dependency>
     <dependency reexport="false">efa15875-34f2-441b-8b63-48ada5190388(io.f1re.ai.mps.mcp)</dependency>
     <dependency reexport="false">ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)</dependency>
-    <dependency reexport="false">5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.utils)</dependency>
-    <dependency reexport="false">6ba2e6b5-65b6-40c9-9cd9-518e17c12e74(io.f1re.ai.mps.mcp.ports.support.filter)</dependency>
     <dependency reexport="false">5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.support)</dependency>
+    <dependency reexport="false">6ba2e6b5-65b6-40c9-9cd9-518e17c12e74(io.f1re.ai.mps.mcp.ports.support.filter)</dependency>
     <dependency reexport="false">7fd6e93f-3f2d-42b2-abd9-80713e794b96(io.f1re.ai.mps.mcp.ports.support)</dependency>
   </dependencies>
   <languageVersions>
@@ -55,9 +54,9 @@
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
     <module reference="efa15875-34f2-441b-8b63-48ada5190388(io.f1re.ai.mps.mcp)" version="0" />
     <module reference="d9c9f15b-8e97-4ffa-a275-2ad9c9093942(io.f1re.ai.mps.mcp.ports)" version="0" />
-    <module reference="6ba2e6b5-65b6-40c9-9cd9-518e17c12e74(io.f1re.ai.mps.mcp.ports.support.filter)" version="0" />
     <module reference="0de97110-98a4-4c3e-b1f6-a6586e3ba343(io.f1re.ai.mps.mcp.ports.support)" version="0" />
     <module reference="7fd6e93f-3f2d-42b2-abd9-80713e794b96(io.f1re.ai.mps.mcp.ports.support)" version="0" />
+    <module reference="6ba2e6b5-65b6-40c9-9cd9-518e17c12e74(io.f1re.ai.mps.mcp.ports.support.filter)" version="0" />
     <module reference="f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)" version="0" />
     <module reference="5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.support)" version="0" />
     <module reference="d9240d28-a784-48a5-ab3b-69ecc05610cb(io.f1re.ai.mps.mcp.tools)" version="0" />
