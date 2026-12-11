@@ -379,6 +379,12 @@
           <ref role="3Mxwex" node="61Y3j7OVKEx" resolve="version" />
         </node>
       </node>
+      <node concept="m$f5U" id="jhWD03YVs_" role="m$_yh">
+        <ref role="m$f5T" node="61Y3j7OVHJ7" resolve="MpsMcpBackportBuild" />
+      </node>
+      <node concept="m$_yC" id="jhWD03YVtK" role="m$_yJ">
+        <ref role="m$_y1" to="ffeo:5HVSRHdVm9a" resolve="jetbrains.mps.build" />
+      </node>
     </node>
     <node concept="2G$12M" id="3$9TOskHBZd" role="3989C9">
       <property role="TrG5h" value="MpsMcpBackportPlugin" />
