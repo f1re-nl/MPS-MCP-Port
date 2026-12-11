@@ -2,6 +2,7 @@
 <project version="4">
   <component name="MPSProject">
     <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/io.f1e.ai.mps.mcp.ports.filtering/io.f1e.ai.mps.mcp.ports.filtering.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.build.allScripts/io.f1re.ai.mps.build.allScripts.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.build/io.f1re.ai.mps.build.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.ports.support/io.f1re.ai.mps.mcp.ports.support.msd" folder="" />

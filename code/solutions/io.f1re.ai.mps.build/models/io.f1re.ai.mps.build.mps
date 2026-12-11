@@ -598,6 +598,11 @@
             </node>
           </node>
         </node>
+        <node concept="1SiIV0" id="3EFH76U3c_I" role="3bR37C">
+          <node concept="3bR9La" id="3EFH76U3c_J" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6KXW" resolve="jetbrains.mps.lang.core" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtA" id="1ooV1OtUs2D" role="2G$12L">
         <property role="TrG5h" value="io.f1re.ai.mps.mcp.stubs" />
