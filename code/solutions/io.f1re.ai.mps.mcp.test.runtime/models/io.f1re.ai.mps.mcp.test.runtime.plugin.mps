@@ -20,8 +20,6 @@
     <import index="1ctc" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.stream(JDK/)" />
     <import index="x0b9" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:tools.jackson.databind(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="qlbv" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:tools.jackson.databind.node(io.f1re.ai.mps.mcp.stubs/)" />
-    <import index="82uw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.function(JDK/)" />
-    <import index="9w4s" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.util(MPS.IDEA/)" />
     <import index="jtsr" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.project(MPS.OpenAPI/)" />
   </imports>
   <registry>
