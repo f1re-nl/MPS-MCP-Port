@@ -126,7 +126,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1092119917967" name="jetbrains.mps.baseLanguage.structure.MulExpression" flags="nn" index="17qRlL" />
@@ -184,7 +184,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -217,7 +217,7 @@
       <concept id="1184952934362" name="jetbrains.mps.baseLanguage.structure.DimensionExpression" flags="nn" index="3$GHV9">
         <child id="1184953288404" name="expression" index="3$I4v7" />
       </concept>
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1144226303539" name="jetbrains.mps.baseLanguage.structure.ForeachStatement" flags="nn" index="1DcWWT">
@@ -264,13 +264,13 @@
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
     </language>
     <language id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation">
-      <concept id="1196350785110" name="jetbrains.mps.lang.quotation.structure.AbstractAntiquotation" flags="ng" index="2c44t0">
+      <concept id="1196350785110" name="jetbrains.mps.lang.quotation.structure.AbstractAntiquotation" flags="ngI" index="2c44t0">
         <child id="1196350785111" name="expression" index="2c44t1" />
       </concept>
       <concept id="1196350785113" name="jetbrains.mps.lang.quotation.structure.Quotation" flags="nn" index="2c44tf">
         <child id="1196350785114" name="quotedNode" index="2c44tc" />
       </concept>
-      <concept id="4056363777117001481" name="jetbrains.mps.lang.quotation.structure.StringToTypedValueMigrationInfo" flags="ng" index="AAgTk">
+      <concept id="4056363777117001481" name="jetbrains.mps.lang.quotation.structure.StringToTypedValueMigrationInfo" flags="ngI" index="AAgTk">
         <property id="2173356959483005420" name="stringValueMigrated" index="3qcH_f" />
       </concept>
       <concept id="1196866233735" name="jetbrains.mps.lang.quotation.structure.PropertyAntiquotation" flags="ng" index="2EMmih" />
@@ -288,7 +288,7 @@
       <concept id="1172073500303" name="jetbrains.mps.baseLanguage.unitTest.structure.Message" flags="ng" index="3_1$Yv">
         <child id="1172073511101" name="message" index="3_1BAH" />
       </concept>
-      <concept id="1172075514136" name="jetbrains.mps.baseLanguage.unitTest.structure.MessageHolder" flags="ng" index="3_9gw8">
+      <concept id="1172075514136" name="jetbrains.mps.baseLanguage.unitTest.structure.MessageHolder" flags="ngI" index="3_9gw8">
         <child id="1172075534298" name="message" index="3_9lra" />
       </concept>
     </language>
@@ -345,7 +345,7 @@
         <property id="1757699476691236117" name="name_DebugInfo" index="2qtEX9" />
         <property id="1341860900487648621" name="propertyId" index="P4ACc" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -2164,8 +2164,8 @@
         </node>
         <node concept="3clFbF" id="4rq4fGh1jWp" role="3cqZAp">
           <node concept="2YIFZM" id="4rq4fGh1jWz" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assume" />
-            <ref role="37wK5l" to="rjhg:~Assume.assumeTrue(java.lang.String,boolean)" />
+            <ref role="1Pybhc" to="rjhg:~Assume" resolve="Assume" />
+            <ref role="37wK5l" to="rjhg:~Assume.assumeTrue(java.lang.String,boolean)" resolve="assumeTrue" />
             <node concept="Xl_RD" id="4rq4fGh1jWB" role="37wK5m">
               <property role="Xl_RC" value="no open MPS project" />
             </node>
@@ -2200,8 +2200,8 @@
         </node>
         <node concept="3clFbF" id="4rq4fGh1d5V" role="3cqZAp">
           <node concept="2YIFZM" id="4rq4fGh1f1f" role="3clFbG">
-            <ref role="1Pybhc" to="rjhg:~Assume" />
-            <ref role="37wK5l" to="rjhg:~Assume.assumeTrue(java.lang.String,boolean)" />
+            <ref role="1Pybhc" to="rjhg:~Assume" resolve="Assume" />
+            <ref role="37wK5l" to="rjhg:~Assume.assumeTrue(java.lang.String,boolean)" resolve="assumeTrue" />
             <node concept="3cpWs3" id="7eEcYdcdl9A" role="37wK5m">
               <node concept="3cpWs3" id="7eEcYdcdl9D" role="3uHU7B">
                 <node concept="2OqwBi" id="7eEcYdcdl9G" role="3uHU7B">
@@ -2411,7 +2411,7 @@
                       <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="3uibUv" id="7eEcYdcbti9" role="1ajl9A">
-                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
                     </node>
                   </node>
                 </node>
@@ -2513,7 +2513,7 @@
                   </node>
                 </node>
                 <node concept="liA8E" id="7V1xErq178n" role="2OqNvi">
-                  <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudgetUsd" />
+                  <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudget" />
                   <node concept="37vLTw" id="7eEcYdc7Zev" role="37wK5m">
                     <ref role="3cqZAo" node="7eEcYdc7RVu" resolve="budget" />
                   </node>
@@ -2639,7 +2639,7 @@
           <node concept="3cpWsn" id="6XJVZSzklAO" role="3cpWs9">
             <property role="TrG5h" value="mpsProject" />
             <node concept="3uibUv" id="6XJVZSzklAQ" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
             </node>
             <node concept="1rXfSq" id="6XJVZSzklAR" role="33vP2m">
               <ref role="37wK5l" node="4rq4fGh03ID" resolve="findOpenMpsProject" />
@@ -2668,7 +2668,7 @@
               <node concept="2OqwBi" id="4rq4fGh06Rm" role="37wK5m">
                 <node concept="2OqwBi" id="4rq4fGh061J" role="2Oq$k0">
                   <node concept="37vLTw" id="4rq4fGh05zf" role="2Oq$k0">
-                    <ref role="3cqZAo" node="6XJVZSzklAO" />
+                    <ref role="3cqZAo" node="6XJVZSzklAO" resolve="mpsProject" />
                   </node>
                   <node concept="liA8E" id="4rq4fGh061K" role="2OqNvi">
                     <ref role="37wK5l" to="z1c3:~MPSProject.getProjectFile()" resolve="getProjectFile" />
@@ -4218,7 +4218,7 @@
                                 </node>
                               </node>
                               <node concept="liA8E" id="4kvdkqGHCAy" role="2OqNvi">
-                                <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudgetUsd" />
+                                <ref role="37wK5l" to="m5uq:4rq4fGgY5ql" resolve="maxBudget" />
                                 <node concept="2YIFZM" id="7eEcYdc8quf" role="37wK5m">
                                   <ref role="1Pybhc" node="6xt2RfMZa1a" resolve="E2eTestSupport" />
                                   <ref role="37wK5l" node="7eEcYdc84Uq" resolve="scaledBudget" />
