@@ -1,62 +1,111 @@
 # Design of global MCP Filtering
 
-## Base Observations & Implementation Choices
+## Central Problem
 
-- Implementation Choice 1:
-  The filter is defined under a McpFilter extension point. Each filter implementation provides **only** a
-  getAllowedConcepts function that returns a collection of concepts that may be created by the MCP.
-- Implementation Choice 2:
-  A static `FilterManager` class ties the filters that exist under the extension point together.
-- Implementation Choice 3:
-  Allowed languages, models and modules are implicitly derived from the allowed concepts in the Filter manager
+An MCP server that exposes create/edit tools may be abused by an AI agent:
+1. The agent may create/edit model elements that have been superseeded by customized implementations
+2. The agent may create/edit model elements that pose a security risk to the user
 
-- Observation 1:
-  Language inheritance, extension and composition does not apply to global filtering.
-  The **global** filter applies **globally** to the MCP server base operations.
+Both cases mandate a configurable filter specific to the MCP use-case.
 
-## Design Decisions (question driven)
+Other projects included via dependency management may also define an MCP element filter.
+Further, a project may need to provide a certain use-case specific filter for security/implementation reasons.
+Therefore, at any point in time and with any combination of MCP filters, it must be clear which filter is in effect and what elements are forbidden and allowed to be created.
 
-### Question 1: How does the filter manager handle multiple filter definitions in the extension point
+For security and compatibility reasons, the MCP should never(!) be allowed to edit or create a filter on its own. Filters must be manually created by developers.
 
-- Example:
-  Module 1 defines filter F1 which allows concepts [A,B].
-  Module 2 defines filter F2 which allows concepts [C,D].
+### How do we express a filter?
 
-  If the MCP is asked to create an instance of C, should the filter manager approve or disapprove it?
+- List of forbidden elements
+  - forbid usage of deprecated or superseeded elements
+  - open world assumption: There may be stuff coming that the MCP should be allowed to create since it is not part of the project
+  - not useful in security setting as it cannot rule out abusing a non-blacklisted node coming from a separate dependency project
+- List of allowed elements
+  - forbid agent from performing harmful operations by creating wrong nodes
+  - valid in security setting: whitelisting is generally preferred over blacklisting to avoid unwanted escape hatches
+  - does not help in open-world settings, where a downstream project may extend or override a definition. If it is not whitelisted, it will not be possible to override.
 
-- Solution 1: The filter manager works additive (**union** semantics) and **approves** the request
-  - matches inheritance-based semantics that language designers work with
-  - goes against the need in common DSL projects: normally a DSL project with a possibly more relaxed MCP is used to build an RCP for a domain-model project with a more locked down MCP.
+### Conclusion
+We need two separate filter concepts for different needs:
+Setting 1 requires blacklisting for functionality-based filtering.
+Setting 2 requires whitelisting for security-based filtering.
 
-  --> Not a valid solution
+Both approaches must be able to be used together when mixed in dependency projects and DSL developments. This requires careful design of filter management. We explain with examples below.
 
-- Solution 2: The filter manager works selective (**intersection** semantics) and **denies** the request
-  - goes against inheritance-based semantics that language designers work with
-  - matches need in common DSL projects
+Example 1 and 2 are the "happy paths". They illustrate cases where only blacklisting or whitelisting filters (but not both) are used.
+Then we move to more complicated settings where conflicts arise from combining both filters.
 
-  --> Valid solution
+## Example 1: Multiple, blacklisting filters in dependencies
 
-#### Design Decision 1
+- Setup
+    - Dependency 1: Forbids usage of jetbrains.mps.baselanguage.collections.ListType
+    (e.g. because it provides a more efficient list type implementation)
+    - Dependency 2: Forbids usage of jetbrains.mps.baselanguage.smodel.NodeType
+    (e.g. because it provides a more efficient node type implementation)
 
-The global filter in the MCP must work under intersection semantics. If a concept is to be created by the MCP, every defined filter must allow for it to be defined. If any filter does not allow the concept, it is not allowed to be created by the MCP.
+**Expected Behavior**
+The MCP filter must respect both blacklists. The blacklist means that a better implementation exists, so it should be respected.
 
-### Question 2: How to prevent agent's overriding/abusing filter definitions?
 
-- Example:
-  With design decision 1, each project needs a separate agent configuration. The agent may edit this configuration itself to get rid of restrictions.
+## Example 2: Multiple, whitelisting filters in dependencies
 
-- Solution 1: Make the code in the filter depend on the open project.
-  - complex code, requires additional parameters for the getAllowedConcepts function
-  - hard to implement reliably in the presence of multiple projects
+- Setup
+    - Dependency 1: Allows usage of jetbrains.mps.baselanguage.collections nodes
+    - Dependency 2: Allows usage of jetbrains.mps.baselanguage.collections nodes and
+      jetbrains.mps.baselanguage.smodel nodes
 
-    --> Not a valid solution
+**Expected Behavior**
+The MCP filter must respect both whitelists. For security reasons both dependency projects allow only the nodes whitelisted to be created. Therefore only nodes from the baselanguage.collections language should be created by the MCP.
 
-- Solution 2: Lock down the filter by statically blocking it in the Manager.
-  - robust since the filter manager is already compiled when the filter is implemented
-  - no agent can influence this decision later
+## Example 3: Non-conflicting combination of whitelisting and blacklisting filters
 
-  --> Valid solution
+- Setup
+    - Dependency 1: Allows usage of jetbrains.mps.baselanguage.collections nodes
+    - Dependency 2: Forbids usage of jetbrains.mps.baselanguage.smodel.nodeType
 
-#### Design Decision 2
+**Expected Behavior**
+As is, the MCP first checks for a given node whether it is whitelisted.
+If the node is whitelisted, blacklists are checked.
+Dependency 2 disallows only nodeTpe from smodel which is not in the whitelist.
+Therefore nodeType would not have been considered anyway.
 
-The global filter manager in the MCP must exclude editing filter nodes statically to ensure no agent can mess with the filter autonomously.
+## Example 4: Conflicting combination of whitelisting and blacklisting filters
+
+- Setup
+    - Dependency 1: Allows usage of jetbrains.mps.baselanguage.collections nodes
+    - Dependency 2: Forbids usage of jetbrains.mps.baselanguage.collections.listType
+
+**Expected Behavior**
+As is, the MCP first checks for a given node whether it is whitelisted. In this case, collections.listType would still be fine.
+Then blacklists are checked. Since the dependency 2 disallows listType nodes, it should not be allowed to be created.
+
+This poses a problem: The better listType implementation from dependency 2 is not usable to the agent. In example 2, we described that whitelisting requires a node to be whitelisted in every whitelist.
+
+**Solution**
+The developer working with the project defines an **expanding** whitelist filter. The expansion makes it clear to the MCP filter implementation, that if the underlying filter does not allow for a node to be created, but the expanding filter does, the node may be created as **the developer explicitly allowed more**.
+
+Alternative solutions that push the definition burden to developers for dependency 1 or 2 are not viable.
+Developers of Dependency 1 cannot know what possible extensions someone may write in the future. They can only define the viable/safe set of nodes for the MCP at their current view of the world.
+Developers of Dependency 2 cannot possibly assess the risk that comes in arbitrary projects from using their custom implementation.
+
+## Example 5: Different security needs in upstream projects
+
+- Setup
+  Project 1 (downstream dsl project): MCP filter should not whitelist any operation, considers devs smart enough to understand what they are doing
+  Project 2 (upstream modelling project, uses project 1): MCP filter should disallow any baselanguage operation to prevent agents from performing malicious operations
+
+**Solution**
+
+Implement a whitelist filter in the upstream project, Project 2. The MCP prevents the agent from editing the filter.
+
+## Conclusion
+
+The MCP server should support two styles of filters: blacklist filters for functionality updates, whitelist filters for security lists.
+Both filters are combined in a central filter manager.
+Blacklist filters are additive. If **any** blacklist disallows a node/concept/language, it should not be allowed.
+Whitelist filters narrow down: If **all** whitelist definitions allow a node/concept/language, it should be allowed, if there is no blacklist preventing its creation.
+For efficiency, blacklists are checked first.
+Whitelists allow to extend an existing whitelist to make them compatible with the open-world assumption in language design.
+
+Both white- and blacklist filters provide only a base method `getAllowedConcepts`, resp. `getForbiddenConcepts` returning sets of concepts.
+Allowed/forbidden languages, models, and modules are implicitly derived from the concept sets.
