@@ -12,11 +12,9 @@
     <import index="tq99" ref="r:2ff63e4e-d3c5-4094-b4e7-70a41cc7df53(io.f1re.ai.mps.mcp.plugin)" />
     <import index="zbzf" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.server(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="ohr7" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.spec(io.f1re.ai.mps.mcp.stubs/)" />
-    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
-    <import index="z1c3" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.project(MPS.Core/)" />
     <import index="90d" ref="r:421d64ed-8024-497f-aeab-8bddeb389dd2(jetbrains.mps.lang.extension.methods)" />
-    <import index="z1c4" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.project(MPS.Platform/)" />
+    <import index="z1c3" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.project(MPS.Platform/)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -45,7 +43,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
@@ -81,7 +79,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -93,7 +91,7 @@
       <concept id="1107535904670" name="jetbrains.mps.baseLanguage.structure.ClassifierType" flags="in" index="3uibUv">
         <reference id="1107535924139" name="classifier" index="3uigEE" />
       </concept>
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1146644602865" name="jetbrains.mps.baseLanguage.structure.PublicVisibility" flags="nn" index="3Tm1VV" />
@@ -131,7 +129,7 @@
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -406,7 +404,7 @@
                 <node concept="2Jqq0_" id="1UKsNUU3san" role="2ShVmc">
                   <node concept="1ajhzC" id="1UKsNUU3sao" role="HW$YZ">
                     <node concept="3uibUv" id="1UKsNUU3saq" role="1ajw0F">
-                      <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                      <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="17QB3L" id="1UKsNUU3sar" role="1ajl9A" />
                   </node>
@@ -421,7 +419,7 @@
             <node concept="2Jqq0_" id="1UKsNUU3sb3" role="2ShVmc">
               <node concept="1ajhzC" id="1UKsNUU3sb4" role="HW$YZ">
                 <node concept="3uibUv" id="1UKsNUU3sb6" role="1ajw0F">
-                  <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                  <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                 </node>
                 <node concept="17QB3L" id="1UKsNUU3sb7" role="1ajl9A" />
               </node>
@@ -429,7 +427,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sba" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sbc" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sbd" role="1bW5cS">
@@ -445,7 +443,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sbj" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sbl" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sbm" role="1bW5cS">
@@ -461,7 +459,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sbs" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sbu" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sbv" role="1bW5cS">
@@ -477,7 +475,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sb_" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sbB" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sbC" role="1bW5cS">
@@ -532,7 +530,7 @@
                 <node concept="2Jqq0_" id="1UKsNUU3saC" role="2ShVmc">
                   <node concept="1ajhzC" id="1UKsNUU3saD" role="HW$YZ">
                     <node concept="3uibUv" id="1UKsNUU3saF" role="1ajw0F">
-                      <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                      <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="3uibUv" id="1UKsNUU3saG" role="1ajl9A">
                       <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
@@ -549,7 +547,7 @@
             <node concept="2Jqq0_" id="1UKsNUU3sbR" role="2ShVmc">
               <node concept="1ajhzC" id="1UKsNUU3sbS" role="HW$YZ">
                 <node concept="3uibUv" id="1UKsNUU3sbU" role="1ajw0F">
-                  <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                  <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                 </node>
                 <node concept="3uibUv" id="1UKsNUU3sbV" role="1ajl9A">
                   <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
@@ -559,7 +557,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sbY" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sc0" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sc1" role="1bW5cS">
@@ -575,7 +573,7 @@
                 <node concept="37vLTG" id="1UKsNUU3sc7" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sc9" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3sca" role="1bW5cS">
@@ -591,7 +589,7 @@
                 <node concept="37vLTG" id="1UKsNUU3scg" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3sci" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3scj" role="1bW5cS">
@@ -646,7 +644,7 @@
                 <node concept="2Jqq0_" id="1UKsNUU3saT" role="2ShVmc">
                   <node concept="1ajhzC" id="1UKsNUU3saU" role="HW$YZ">
                     <node concept="3uibUv" id="1UKsNUU3saW" role="1ajw0F">
-                      <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                      <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="3uibUv" id="1UKsNUU3saX" role="1ajl9A">
                       <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
@@ -663,7 +661,7 @@
             <node concept="2Jqq0_" id="1UKsNUU3scw" role="2ShVmc">
               <node concept="1ajhzC" id="1UKsNUU3scx" role="HW$YZ">
                 <node concept="3uibUv" id="1UKsNUU3scz" role="1ajw0F">
-                  <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                  <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                 </node>
                 <node concept="3uibUv" id="1UKsNUU3sc$" role="1ajl9A">
                   <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
@@ -673,7 +671,7 @@
                 <node concept="37vLTG" id="1UKsNUU3scB" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3scD" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3scE" role="1bW5cS">
@@ -689,7 +687,7 @@
                 <node concept="37vLTG" id="1UKsNUU3scK" role="1bW2Oz">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="1UKsNUU3scM" role="1tU5fm">
-                    <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="1UKsNUU3scN" role="1bW5cS">
