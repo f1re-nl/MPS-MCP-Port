@@ -595,6 +595,46 @@
             </node>
           </node>
         </node>
+        <node concept="1SiIV0" id="7f1reJar1a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJar1b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJar1c" role="1BurEY">
+              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <node concept="2Ry0Ak" id="7f1reJar1d" role="iGT6I">
+                <property role="2Ry0Am" value="itu-1.14.0.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJar2a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJar2b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJar2c" role="1BurEY">
+              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <node concept="2Ry0Ak" id="7f1reJar2d" role="iGT6I">
+                <property role="2Ry0Am" value="jakarta.servlet-api-6.1.0.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJar3a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJar3b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJar3c" role="1BurEY">
+              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <node concept="2Ry0Ak" id="7f1reJar3d" role="iGT6I">
+                <property role="2Ry0Am" value="slf4j-api-2.0.17.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJar4a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJar4b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJar4c" role="1BurEY">
+              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <node concept="2Ry0Ak" id="7f1reJar4d" role="iGT6I">
+                <property role="2Ry0Am" value="snakeyaml-engine-2.10.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="1BupzO" id="1ooV1OtUs9k" role="3bR31x">
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />

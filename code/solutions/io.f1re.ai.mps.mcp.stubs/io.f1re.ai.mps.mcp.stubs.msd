@@ -35,6 +35,10 @@
       <library location="${module}/lib/mcp-json-jackson3-2.0.0.jar" />
       <library location="${module}/lib/reactive-streams-1.0.4.jar" />
       <library location="${module}/lib/reactor-core-3.7.0.jar" />
+      <library location="${module}/lib/itu-1.14.0.jar" />
+      <library location="${module}/lib/jakarta.servlet-api-6.1.0.jar" />
+      <library location="${module}/lib/slf4j-api-2.0.17.jar" />
+      <library location="${module}/lib/snakeyaml-engine-2.10.jar" />
     </facet>
   </facets>
   <stubModelEntries>
@@ -48,6 +52,10 @@
     <stubModelEntry path="${module}/lib/mcp-json-jackson3-2.0.0.jar" />
     <stubModelEntry path="${module}/lib/reactive-streams-1.0.4.jar" />
     <stubModelEntry path="${module}/lib/reactor-core-3.7.0.jar" />
+    <stubModelEntry path="${module}/lib/itu-1.14.0.jar" />
+    <stubModelEntry path="${module}/lib/jakarta.servlet-api-6.1.0.jar" />
+    <stubModelEntry path="${module}/lib/slf4j-api-2.0.17.jar" />
+    <stubModelEntry path="${module}/lib/snakeyaml-engine-2.10.jar" />
   </stubModelEntries>
   <sourcePath />
   <dependencies>
