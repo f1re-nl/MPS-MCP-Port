@@ -19,7 +19,7 @@
  * |
  * -> packagePlugins
  * |
- * -> zipPlugin
+ * -> zipPlugin, zipMcp
  * |
  * -> assemble
  * |
@@ -205,6 +205,8 @@ tasks.named('check') {
 
 def pluginLayoutDir = file('code/build/artifacts/mpsMcpBackportPlugin')
 def buildScriptsLayoutDir = file('code/build/artifacts/io.f1re.ai.mps.build.allScripts')
+// Outside the layout dirs the zip tasks read, so neither reads the other's output.
+def zipsDir = file('code/build/artifacts/zips')
 
 tasks.register('zipPlugin', Zip) {
     dependsOn packagePlugins, buildScripts
@@ -212,12 +214,25 @@ tasks.register('zipPlugin', Zip) {
     from(pluginLayoutDir) { include 'MpsMcpBackport/**' }
     from(buildScriptsLayoutDir) { include 'MpsMcpBackport/**' }
     // The relay Windows MCP clients connect through.
+    //from('scripts') {
+    //    include 'mcp-bridge.js'
+    //    into 'MpsMcpBackport/scripts'
+    //}
+    archiveFileName = 'mpsMcpBackport.zip'
+    destinationDirectory = zipsDir
+}
+
+tasks.register('zipMcp', Zip) {
+    dependsOn packagePlugins, buildScripts
+    description = 'Zips the F1reMcp plugin folder into f1reMcp.zip'
+    from(pluginLayoutDir) { include 'F1reMcp/**' }
+    // The relay Windows MCP clients connect through.
     from('scripts') {
         include 'mcp-bridge.js'
-        into 'MpsMcpBackport/scripts'
+        into 'F1reMcp/scripts'
     }
-    archiveFileName = 'mpsMcpBackport.zip'
-    destinationDirectory = pluginLayoutDir
+    archiveFileName = 'f1reMcp.zip'
+    destinationDirectory = zipsDir
 }
 
 // Publishing needs a token with write:packages: GITHUB_TOKEN in CI, or
@@ -232,6 +247,18 @@ publishing {
             pom {
                 name = 'F1re MCP server for MPS'
                 description = "MCP server plugin for MPS ${mpsVersion}, with the ported MPS MCP tools and extension points for tools, resources and instructions"
+                url = 'https://github.com/f1re-nl/MPS-MCP-Port'
+            }
+        }
+        // Published separately as io.f1re.ai.mps:f1re-mcp:<version>@zip.
+        f1reMcp(MavenPublication) {
+            artifactId = 'f1re-mcp'
+            artifact(tasks.named('zipMcp')) {
+                extension = 'zip'
+            }
+            pom {
+                name = 'F1re MCP plugin for MPS'
+                description = "F1reMcp plugin for MPS ${mpsVersion}, with the Windows MCP bridge script"
                 url = 'https://github.com/f1re-nl/MPS-MCP-Port'
             }
         }
@@ -254,7 +281,7 @@ tasks.withType(PublishToMavenRepository).configureEach {
 }
 
 tasks.named('assemble') {
-    dependsOn zipPlugin
+    dependsOn zipPlugin, zipMcp
     description = 'Assembles the distributable artifacts for this MPS project'
 }
 
