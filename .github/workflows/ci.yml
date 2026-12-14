@@ -51,5 +51,5 @@ jobs:
           name: mps-test-reports
           path: |
             code/TEST-*.xml
-            code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
+            code/build/tmp/PatBackportPlugin/TEST-*.xml
           if-no-files-found: ignore
