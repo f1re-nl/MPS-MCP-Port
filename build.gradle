@@ -13,9 +13,7 @@
  * |
  * -> exportAllScripts
  * |
- * -> buildScripts
- * |
- * -> exportBuildScripts
+ * -> buildScripts (writes build-F1reMcpServer.xml and build-PatBackport.xml)
  * |
  * -> packageF1reMcpServer
  * |
@@ -120,6 +118,10 @@ tasks.register('generate', MpsGenerate) {
     if (moduleNamePattern) {
         modules = moduleNamePattern
     }
+    // Declared so Gradle refreshes its view of these files: exportAllScripts
+    // reads them.
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.build.allScripts/source_gen')
+    outputs.upToDateWhen { false }
 }
 
 def exportScript(Copy task, String sourceGenDir, String scriptName) {
@@ -139,30 +141,33 @@ tasks.register('exportAllScripts', Copy) {
     exportScript(it, 'code/solutions/io.f1re.ai.mps.mcp.build.allScripts/source_gen/io/f1re/ai/mps/mcp/build/allScripts', 'build-allScripts.xml')
 }
 
+// buildScripts generates the two build solutions, and MPS writes each build
+// script into code/ under the file name set in its build project.
+def serverBuildScript = 'code/build-F1reMcpServer.xml'
+def patBackportBuildScript = 'code/build-PatBackport.xml'
+
 tasks.register('buildScripts', RunAntScript) {
     dependsOn exportAllScripts
     description = 'Runs build-allScripts.xml: generates the io.f1re.ai.mps.mcp.build and io.f1re.ai.mps.mcp.ports.build solutions and packages them for the plugins'
     script = file('code/build-allScripts.xml')
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
-}
-
-def serverBuildScript = 'code/build-F1reMcpServer.xml'
-def patBackportBuildScript = 'code/build-PatBackport.xml'
-
-tasks.register('exportBuildScripts', Copy) {
-    dependsOn buildScripts
-    description = 'Copies the generated F1reMcpServerPlugin and PatBackportPlugin Ant scripts into the MPS project root'
-    exportScript(it, 'code/solutions/io.f1re.ai.mps.mcp.build/source_gen/io/f1re/ai/mps/mcp/build', file(serverBuildScript).name)
-    exportScript(it, 'code/solutions/io.f1re.ai.mps.mcp.ports.build/source_gen/io/f1re/ai/mps/mcp/ports/build', file(patBackportBuildScript).name)
+    // The Ant run happens in another process. Declaring what it writes makes
+    // Gradle refresh its view of these files before later tasks read them.
+    outputs.file(serverBuildScript)
+    outputs.file(patBackportBuildScript)
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.build/source_gen')
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.ports.build/source_gen')
+    outputs.dir('code/build/artifacts/io.f1re.ai.mps.mcp.build.allScripts')
+    outputs.upToDateWhen { false }
 }
 
 // The ports module loads skills/ and templates/ from its jar root, but the
 // 2022.2 build script only jars them under resources/.
 tasks.register('copyPortsResources', Copy) {
     description = 'Copies the ports module resources into its compile output, so they land at the jar root'
-    // exportBuildScripts' declared output is all of code/.
-    dependsOn exportBuildScripts
+    // Runs after buildScripts, which writes into code/.
+    dependsOn buildScripts
     from('code/solutions/io.f1re.ai.mps.mcp.ports/resources') {
         exclude '**/trace.info', '**/exports', '**/checkpoints', '**/*.mps'
     }
@@ -177,11 +182,14 @@ tasks.register('copyPortsResources', Copy) {
     // cannot. Its default "build" target only compiles+packages whatever
 // source_gen already contains, so both targets have to run, in order.
 tasks.register('packageF1reMcpServer', RunAntScript) {
-    dependsOn exportBuildScripts
+    dependsOn buildScripts
     description = 'Runs build-F1reMcpServer.xml: generates, compiles and packages the F1reMcpServer plugins'
     script = file(serverBuildScript)
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    // Read by zipF1reMcpServer and packagePatBackport.
+    outputs.dir('code/build/artifacts/F1reMcpServerPlugin')
+    outputs.upToDateWhen { false }
 }
 
 // build-PatBackport.xml takes the F1reMcpServer plugins from
@@ -192,6 +200,9 @@ tasks.register('packagePatBackport', RunAntScript) {
     script = file(patBackportBuildScript)
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    // Read by zipPatBackport.
+    outputs.dir('code/build/artifacts/PatBackportPlugin')
+    outputs.upToDateWhen { false }
 }
 
 tasks.register('packagePlugins') {
