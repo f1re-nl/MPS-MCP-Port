@@ -143,7 +143,6 @@
       </concept>
       <concept id="868032131020265945" name="jetbrains.mps.build.mps.structure.BuildMPSPlugin" flags="ng" index="3b7kt6" />
       <concept id="5253498789149381388" name="jetbrains.mps.build.mps.structure.BuildMps_Module" flags="ng" index="3bQrTs">
-        <property id="1500819558096356884" name="doNotCompile" index="2GAjPV" />
         <child id="5253498789149547825" name="sources" index="3bR31x" />
         <child id="5253498789149547704" name="dependencies" index="3bR37C" />
       </concept>
@@ -697,7 +696,6 @@
         <property role="BnDLt" value="true" />
         <property role="TrG5h" value="io.f1re.ai.mps.mcp.ports.build" />
         <property role="3LESm3" value="700024a3-c3be-4d70-8b99-ee5aaf9e5cc2" />
-        <property role="2GAjPV" value="true" />
         <node concept="398BVA" id="61Y3j7OVIM8" role="3LF7KH">
           <ref role="398BVh" node="6_T7vhV9_c4" resolve="mps.macro.mcp-port.home" />
           <node concept="2Ry0Ak" id="61Y3j7OVIPY" role="iGT6I">
