@@ -30,12 +30,16 @@ points for tools, resources and instructions, and troubleshooting.
 
 Each version branch builds against the MPS version in its `gradle.properties` (`mpsVersion`), the
 only build setting that differs between branches. Pushing a tag `v<mpsVersion>.<n>` on that branch
-(for example `v2024.1.6.1`) runs the tests and publishes the plugin zip to GitHub Packages as
-`io.f1re.ai.mps:mcp-server:<mpsVersion>.<n>@zip`; the build rejects a tag that does not start with
-the branch's `mpsVersion`. The zip holds the `MpsMcpBackport`
-plugin folder, including `scripts/mcp-bridge.js` and the build solution `io.f1re.ai.mps.build`
-(under `languages/build`). With that solution on the MPS library path, a downstream build script
-can declare a dependency on the `mpsMcpBackportPlugin` build project and reference its plugin and
+(for example `v2024.1.6.1`) runs the tests and publishes two plugin zips to GitHub Packages; the
+build rejects a tag that does not start with the branch's `mpsVersion`.
+
+| Artifact | Plugin folder | Contents |
+|---|---|---|
+| `io.f1re.ai.mps:f1re-mcp-server:<mpsVersion>.<n>@zip` | `F1reMcpServer` | The F1re MCP server, `scripts/mcp-bridge.js` and the build solution `io.f1re.ai.mps.mcp.build` (under `languages/build`) |
+| `io.f1re.ai.mps:mcp-backport-tools:<mpsVersion>.<n>@zip` | `PatBackport` | The ported MPS MCP tools and the build solution `io.f1re.ai.mps.mcp.ports.build` (under `languages/build`). Needs `F1reMcpServer`. |
+
+With a build solution on the MPS library path, a downstream build script can declare a dependency on
+its build project (`F1reMcpServerPlugin` or `PatBackportPlugin`) and reference its plugins and
 modules.
 
 GitHub Packages needs a token even to download. Each user creates their own classic personal access
@@ -55,28 +59,36 @@ repositories {
     }
 }
 
-configurations { mcpServer }
+configurations { mcpPlugins }
 
 dependencies {
-    mcpServer 'io.f1re.ai.mps:mcp-server:2024.1.6.1@zip'
+    mcpPlugins 'io.f1re.ai.mps:f1re-mcp-server:2024.1.6.1@zip'
+    mcpPlugins 'io.f1re.ai.mps:mcp-backport-tools:2024.1.6.1@zip'
 }
 
-// Unpacks the plugin to build/dependencies/MpsMcpBackport.
-tasks.register('resolveMcpServer', Sync) {
-    from { configurations.mcpServer.collect { zipTree(it) } }
+// Unpacks the plugins to build/dependencies/F1reMcpServer and build/dependencies/PatBackport.
+tasks.register('resolveMcpPlugins', Sync) {
+    from { configurations.mcpPlugins.collect { zipTree(it) } }
     into layout.buildDirectory.dir('dependencies')
 }
 ```
 
 ## Solution overview
 
-- io.f1re.ai.mps.build
+- io.f1re.ai.mps.mcp.build
 
-Build solution: the `mpsMcpBackportPlugin` build script (`code/build.xml`), packaged into the plugin
+Build solution: the `F1reMcpServerPlugin` build script (`code/build-F1reMcpServer.xml`), packaged into
+the `F1reMcpServer` plugin
 
-- io.f1re.ai.mps.build.allScripts
+- io.f1re.ai.mps.mcp.ports.build
 
-Bootstrap build script (`code/build-allScripts.xml`): generates io.f1re.ai.mps.build and packages it
+Build solution: the `PatBackportPlugin` build script (`code/build-PatBackport.xml`), packaged into the
+`PatBackport` plugin
+
+- io.f1re.ai.mps.mcp.build.allScripts
+
+Bootstrap build script (`code/build-allScripts.xml`): generates io.f1re.ai.mps.mcp.build and
+io.f1re.ai.mps.mcp.ports.build and packages them
 
 - io.f1re.ai.mps.mcp
 
