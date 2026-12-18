@@ -7,7 +7,7 @@
 
 /*
  * Dependency-flow:
- * resolveMcpSdk / resolveMps
+ * resolveMcpSdk / resolveJacksonDatabind / resolveMps
  * |
  * -> generate
  * |
@@ -80,6 +80,13 @@ repositories {
 configurations {
     mpsDist
     mcpSdk
+    // jackson-databind and its jackson-core and jackson-annotations
+    // dependencies, split off from mcpSdk into their own stub solution.
+    // Resolved consistently with mcpSdk, so both use the versions the MCP SDK
+    // needs and no version is pinned here.
+    jacksonDatabind {
+        shouldResolveConsistentlyWith(mcpSdk)
+    }
     jdomForAnt
 }
 
@@ -89,13 +96,22 @@ dependencies {
     mpsDist "com.jetbrains:mps:$mpsVersion"
     mcpSdk "io.modelcontextprotocol.sdk:mcp:2.0.0"
     mcpSdk "jakarta.servlet:jakarta.servlet-api:6.1.0"
+    jacksonDatabind "tools.jackson.core:jackson-databind"
     jdomForAnt "org.jetbrains.intellij.deps:jdom:2.0.6"
 }
 
-tasks.register('resolveMcpSdk', Copy) {
-    description = 'Downloads the MCP Java SDK jars into the stubs module'
-    from { configurations.mcpSdk }
+// Sync, not Copy: jars of old versions, or jars moved to the other stub
+// solution, are removed from the lib folders.
+tasks.register('resolveMcpSdk', Sync) {
+    description = 'Downloads the MCP Java SDK jars, without the jackson-databind jars, into the stubs module'
+    from { configurations.mcpSdk - configurations.jacksonDatabind }
     into 'code/solutions/io.f1re.ai.mps.mcp.stubs/lib'
+}
+
+tasks.register('resolveJacksonDatabind', Sync) {
+    description = 'Downloads the jackson-databind, jackson-core and jackson-annotations jars into the jackson stub module'
+    from { configurations.jacksonDatabind }
+    into 'code/solutions/io.f1re.ai.mps.mcp.stub.jackson.databind/lib'
 }
 
 task resolveMps(type: Sync) {
@@ -111,7 +127,7 @@ def moduleNamePattern = (languageModules + solutionModules)
     .join('|')
 
 tasks.register('generate', MpsGenerate) {
-    dependsOn resolveMps, resolveMcpSdk
+    dependsOn resolveMps, resolveMcpSdk, resolveJacksonDatabind
     description = 'Generates code for all project models'
     mpsHome = mpsHomeDir
     projectLocation = file('./code/')

@@ -9,7 +9,6 @@
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.ports/io.f1re.ai.mps.mcp.ports.msd" folder="patbackport" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.stubs/io.f1re.ai.mps.mcp.stubs.msd" folder="server" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.support/io.f1re.ai.mps.mcp.support.msd" folder="server" />
-      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.test.runtime/io.f1re.ai.mps.mcp.test.runtime.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.tests.helper/io.f1re.ai.mps.mcp.tests.helper.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp.tests/io.f1re.ai.mps.mcp.tests.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.ai.mps.mcp/io.f1re.ai.mps.mcp.msd" folder="server" />

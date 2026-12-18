@@ -119,6 +119,7 @@
         <child id="5253498789149547704" name="dependencies" index="3bR37C" />
       </concept>
       <concept id="5253498789149585690" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleDependencyOnModule" flags="ng" index="3bR9La">
+        <property id="5253498789149547713" name="reexport" index="3bR36h" />
         <reference id="5253498789149547705" name="module" index="3bR37D" />
       </concept>
       <concept id="4278635856200817744" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleModelRoot" flags="ng" index="1BupzO">
@@ -201,7 +202,7 @@
           </node>
           <node concept="28jJK3" id="5YogS9V9GTi" role="39821P">
             <node concept="398BVA" id="5YogS9V9GTj" role="28jJRO">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
               <node concept="2Ry0Ak" id="5YogS9V9GTk" role="iGT6I">
                 <property role="2Ry0Am" value="jackson-core-3.0.3.jar" />
               </node>
@@ -209,7 +210,7 @@
           </node>
           <node concept="28jJK3" id="5YogS9V9GTl" role="39821P">
             <node concept="398BVA" id="5YogS9V9GTm" role="28jJRO">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
               <node concept="2Ry0Ak" id="5YogS9V9GTn" role="iGT6I">
                 <property role="2Ry0Am" value="jackson-annotations-2.20.jar" />
               </node>
@@ -217,7 +218,7 @@
           </node>
           <node concept="28jJK3" id="5YogS9V9GTo" role="39821P">
             <node concept="398BVA" id="5YogS9V9GTp" role="28jJRO">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
               <node concept="2Ry0Ak" id="5YogS9V9GTq" role="iGT6I">
                 <property role="2Ry0Am" value="jackson-databind-3.0.3.jar" />
               </node>
@@ -381,6 +382,20 @@
         </node>
       </node>
     </node>
+    <node concept="398rNT" id="7f1reJckM1" role="1l3spd">
+      <property role="TrG5h" value="jacksonDeps" />
+      <node concept="55IIr" id="7f1reJckM2" role="398pKh">
+        <node concept="2Ry0Ak" id="7f1reJckM3" role="iGT6I">
+          <property role="2Ry0Am" value="solutions" />
+          <node concept="2Ry0Ak" id="7f1reJckM4" role="2Ry0An">
+            <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.stub.jackson.databind" />
+            <node concept="2Ry0Ak" id="7f1reJckM5" role="2Ry0An">
+              <property role="2Ry0Am" value="lib" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1gjT0q" id="1UKsNUVvQoW" role="10PD9s" />
     <node concept="2G$12M" id="5YogS9UOMVz" role="3989C9">
       <property role="TrG5h" value="F1reMcpServerPlugin" />
@@ -495,36 +510,6 @@
         <node concept="1SiIV0" id="1ooV1OtUs8h" role="3bR37C">
           <node concept="3bR9La" id="1ooV1OtUs8i" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1ooV1OtUs8u" role="3bR37C">
-          <node concept="1BurEX" id="1ooV1OtUs8v" role="1SiIV1">
-            <node concept="398BVA" id="1ooV1OtUs8s" role="1BurEY">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
-              <node concept="2Ry0Ak" id="1ooV1OtUs8t" role="iGT6I">
-                <property role="2Ry0Am" value="jackson-annotations-2.20.jar" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1ooV1OtUs8y" role="3bR37C">
-          <node concept="1BurEX" id="1ooV1OtUs8z" role="1SiIV1">
-            <node concept="398BVA" id="1ooV1OtUs8w" role="1BurEY">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
-              <node concept="2Ry0Ak" id="1ooV1OtUs8x" role="iGT6I">
-                <property role="2Ry0Am" value="jackson-core-3.0.3.jar" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="1SiIV0" id="1ooV1OtUs8A" role="3bR37C">
-          <node concept="1BurEX" id="1ooV1OtUs8B" role="1SiIV1">
-            <node concept="398BVA" id="1ooV1OtUs8$" role="1BurEY">
-              <ref role="398BVh" node="5RzOk$jsX3Q" resolve="buildDeps" />
-              <node concept="2Ry0Ak" id="1ooV1OtUs8_" role="iGT6I">
-                <property role="2Ry0Am" value="jackson-databind-3.0.3.jar" />
-              </node>
-            </node>
           </node>
         </node>
         <node concept="1SiIV0" id="1ooV1OtUs8E" role="3bR37C">
@@ -662,6 +647,85 @@
         <node concept="1SiIV0" id="1DF0qoc8UhI" role="3bR37C">
           <node concept="3bR9La" id="1DF0qoc8UhJ" role="1SiIV1">
             <ref role="3bR37D" to="ffeo:7Kfy9QB6L2N" resolve="jetbrains.mps.baseLanguage.tuples.runtime" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJckD1" role="3bR37C">
+          <node concept="3bR9La" id="7f1reJckD2" role="1SiIV1">
+            <property role="3bR36h" value="true" />
+            <ref role="3bR37D" node="7f1reJckS1" resolve="io.f1re.ai.mps.mcp.stub.jackson.databind" />
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="7f1reJckS1" role="2G$12L">
+        <property role="TrG5h" value="io.f1re.ai.mps.mcp.stub.jackson.databind" />
+        <property role="3LESm3" value="fca8ad88-eeec-4671-9db8-40c25b78779a" />
+        <property role="BnDLt" value="true" />
+        <node concept="55IIr" id="7f1reJckS2" role="3LF7KH">
+          <node concept="2Ry0Ak" id="7f1reJckS3" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7f1reJckS4" role="2Ry0An">
+              <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.stub.jackson.databind" />
+              <node concept="2Ry0Ak" id="7f1reJckS5" role="2Ry0An">
+                <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.stub.jackson.databind.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJckS6" role="3bR37C">
+          <node concept="3bR9La" id="7f1reJckS7" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJckJ1a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJckJ1b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJckJ1c" role="1BurEY">
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
+              <node concept="2Ry0Ak" id="7f1reJckJ1d" role="iGT6I">
+                <property role="2Ry0Am" value="jackson-annotations-2.20.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJckJ2a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJckJ2b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJckJ2c" role="1BurEY">
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
+              <node concept="2Ry0Ak" id="7f1reJckJ2d" role="iGT6I">
+                <property role="2Ry0Am" value="jackson-core-3.0.3.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7f1reJckJ3a" role="3bR37C">
+          <node concept="1BurEX" id="7f1reJckJ3b" role="1SiIV1">
+            <node concept="398BVA" id="7f1reJckJ3c" role="1BurEY">
+              <ref role="398BVh" node="7f1reJckM1" resolve="jacksonDeps" />
+              <node concept="2Ry0Ak" id="7f1reJckJ3d" role="iGT6I">
+                <property role="2Ry0Am" value="jackson-databind-3.0.3.jar" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="7f1reJckS8" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="7f1reJckS9" role="1HemKq">
+            <node concept="398BVA" id="7f1reJckSa" role="3LXTmr">
+              <ref role="398BVh" node="6_T7vhV9_c4" resolve="mps.macro.mcp-port.home" />
+              <node concept="2Ry0Ak" id="7f1reJckSb" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7f1reJckSc" role="2Ry0An">
+                  <property role="2Ry0Am" value="io.f1re.ai.mps.mcp.stub.jackson.databind" />
+                  <node concept="2Ry0Ak" id="7f1reJckSd" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7f1reJckSe" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
           </node>
         </node>
       </node>

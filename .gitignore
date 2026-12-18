@@ -17,5 +17,6 @@ build/
 .agents/*
 .claude/*
 
-# MCP SDK jars, downloaded by ./gradlew resolveMcpSdk
+# MCP SDK jars, downloaded by ./gradlew resolveMcpSdk and resolveJacksonDatabind
 code/solutions/io.f1re.ai.mps.mcp.stubs/lib/
+code/solutions/io.f1re.ai.mps.mcp.stub.jackson.databind/lib/
