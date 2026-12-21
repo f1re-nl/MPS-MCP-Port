@@ -2236,27 +2236,17 @@
           </node>
         </node>
         <node concept="3clFbH" id="6xt2RfMXVq4" role="3cqZAp" />
-        <node concept="3clFbJ" id="4rq4fGh03Fx" role="3cqZAp">
-          <node concept="3fqX7Q" id="4rq4fGh03Fy" role="3clFbw">
-            <node concept="2YIFZM" id="4rq4fGh04fi" role="3fr31v">
-              <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-              <ref role="37wK5l" to="tq99:3wOqysq7N2n" resolve="isServerRunning" />
+        <node concept="3vwNmj" id="6xt2RfMXC_x" role="3cqZAp">
+          <node concept="3_1$Yv" id="6xt2RfMXC_z" role="3_9lra">
+            <node concept="Xl_RD" id="4rq4fGh04fm" role="3_1BAH">
+              <property role="Xl_RC" value="could not start MCP server" />
             </node>
           </node>
-          <node concept="3clFbS" id="4rq4fGh03F_" role="3clFbx">
-            <node concept="3vwNmj" id="6xt2RfMXC_x" role="3cqZAp">
-              <node concept="3_1$Yv" id="6xt2RfMXC_z" role="3_9lra">
-                <node concept="Xl_RD" id="4rq4fGh04fm" role="3_1BAH">
-                  <property role="Xl_RC" value="could not start MCP server" />
-                </node>
-              </node>
-              <node concept="2YIFZM" id="4rq4fGh05h9" role="3vwVQn">
-                <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-                <ref role="37wK5l" to="tq99:3wOqysq7N6h" resolve="startServer" />
-                <node concept="37vLTw" id="4rq4fGh05ha" role="37wK5m">
-                  <ref role="3cqZAo" node="4rq4fGh03F8" resolve="project" />
-                </node>
-              </node>
+          <node concept="2YIFZM" id="4rq4fGh05h9" role="3vwVQn">
+            <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+            <ref role="37wK5l" to="tq99:3wOqysq7Nld" resolve="restartServer" />
+            <node concept="37vLTw" id="4rq4fGh05ha" role="37wK5m">
+              <ref role="3cqZAo" node="4rq4fGh03F8" resolve="project" />
             </node>
           </node>
         </node>
@@ -2735,20 +2725,31 @@
             </node>
             <node concept="3clFbH" id="6xt2RfMXVqe" role="3cqZAp" />
             <node concept="3clFbJ" id="4rq4fGh03IN" role="3cqZAp">
-              <node concept="1Wc70l" id="20ANz_wgDH2" role="3clFbw">
-                <node concept="3y3z36" id="20ANz_wgDH5" role="3uHU7B">
-                  <node concept="37vLTw" id="20ANz_wgDH8" role="3uHU7B">
-                    <ref role="3cqZAo" node="4rq4fGh03II" resolve="mpsProject" />
+              <node concept="1Wc70l" id="h3lpRMod01" role="3clFbw">
+                <node concept="1Wc70l" id="20ANz_wgDH2" role="3uHU7B">
+                  <node concept="3y3z36" id="20ANz_wgDH5" role="3uHU7B">
+                    <node concept="37vLTw" id="20ANz_wgDH8" role="3uHU7B">
+                      <ref role="3cqZAo" node="4rq4fGh03II" resolve="mpsProject" />
+                    </node>
+                    <node concept="10Nm6u" id="20ANz_wgDH9" role="3uHU7w" />
                   </node>
-                  <node concept="10Nm6u" id="20ANz_wgDH9" role="3uHU7w" />
+                  <node concept="1rXfSq" id="20ANz_wgDHa" role="3uHU7w">
+                    <ref role="37wK5l" node="20ANz_wgz$4" resolve="containsModule" />
+                    <node concept="37vLTw" id="20ANz_wgDHb" role="37wK5m">
+                      <ref role="3cqZAo" node="4rq4fGh03II" resolve="mpsProject" />
+                    </node>
+                    <node concept="37vLTw" id="20ANz_wgDHc" role="37wK5m">
+                      <ref role="3cqZAo" node="20ANz_wgzzj" resolve="TEST_MODULE" />
+                    </node>
+                  </node>
                 </node>
-                <node concept="1rXfSq" id="20ANz_wgDHa" role="3uHU7w">
+                <node concept="1rXfSq" id="h3lpRMod02" role="3uHU7w">
                   <ref role="37wK5l" node="20ANz_wgz$4" resolve="containsModule" />
-                  <node concept="37vLTw" id="20ANz_wgDHb" role="37wK5m">
+                  <node concept="37vLTw" id="h3lpRMod03" role="37wK5m">
                     <ref role="3cqZAo" node="4rq4fGh03II" resolve="mpsProject" />
                   </node>
-                  <node concept="37vLTw" id="20ANz_wgDHc" role="37wK5m">
-                    <ref role="3cqZAo" node="20ANz_wgzzj" resolve="TEST_MODULE" />
+                  <node concept="37vLTw" id="h3lpRMod04" role="37wK5m">
+                    <ref role="3cqZAo" node="20ANz_wnypT" resolve="HELPER_MODULE" />
                   </node>
                 </node>
               </node>
