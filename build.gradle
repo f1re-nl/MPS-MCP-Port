@@ -13,19 +13,21 @@
  * |
  * -> exportAllScripts
  * |
- * -> buildScripts
+ * -> buildScripts (writes build-F1reMcpServer.xml and build-PatBackport.xml)
  * |
- * -> exportBuildScript
+ * -> packageF1reMcpServer
+ * |
+ * -> packagePatBackport (with copyPortsResources)
  * |
  * -> packagePlugins
  * |
- * -> zipPlugin
+ * -> zipF1reMcpServer, zipPatBackport
  * |
  * -> assemble
  * |
  * -> copyPlugin
  *
- * packagePlugins -> testMps -> check (MPS tests)
+ * packagePatBackport -> testMps -> check (MPS tests)
  *
  * ./gradlew with no task runs check and copyPlugin.
  */
@@ -36,7 +38,8 @@ plugins {
     id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
 }
 
-// Published as io.f1re.ai.mps:mcp-server:<version>@zip. Releases pass
+// Published as io.f1re.ai.mps:f1re-mcp-server:<version>@zip and
+// io.f1re.ai.mps:mcp-backport-tools:<version>@zip. Releases pass
 // -Pversion=<mpsVersion>.<n> from the tag; local builds are snapshots.
 group = 'io.f1re.ai.mps'
 if (version == 'unspecified') {
@@ -54,13 +57,14 @@ ext {
     artifactsDir = file("$buildDir/artifacts")
 
     // The lightweight "generate" task only bootstraps build-allScripts.xml,
-    // which generates and packages the build solution (and so build.xml).
+    // which generates and packages the two build solutions (and so
+    // build-F1reMcpServer.xml and build-PatBackport.xml).
     // Everything else goes through the Ant scripts, which use MPS's real
     // backend and order languages before their consumers.
     languageModules = [
     ]
     solutionModules = [
-    'io.f1re.ai.mps.build.allScripts',
+    'io.f1re.ai.mps.mcp.build.allScripts',
     ]
 }
 
@@ -107,20 +111,23 @@ def moduleNamePattern = (languageModules + solutionModules)
     .join('|')
 
 tasks.register('generate', MpsGenerate) {
-    dependsOn resolveMps, resolveMcpSdk 
+    dependsOn resolveMps, resolveMcpSdk
     description = 'Generates code for all project models'
     mpsHome = mpsHomeDir
     projectLocation = file('./code/')
     if (moduleNamePattern) {
         modules = moduleNamePattern
     }
+    // Declared so Gradle refreshes its view of these files: exportAllScripts
+    // reads them.
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.build.allScripts/source_gen')
+    outputs.upToDateWhen { false }
 }
 
 def exportScript(Copy task, String sourceGenDir, String scriptName) {
     def scripts = fileTree(sourceGenDir) { include '*.xml' }
-    task.from(scripts)
+    task.from(scripts) { rename { scriptName } }
     task.into 'code'
-    task.rename { scriptName }
     task.doFirst {
         if (scripts.files.size() != 1) {
             throw new GradleException("Expected exactly one generated build script in ${sourceGenDir}, found ${scripts.files*.name}")
@@ -131,56 +138,82 @@ def exportScript(Copy task, String sourceGenDir, String scriptName) {
 tasks.register('exportAllScripts', Copy) {
     dependsOn generate
     description = 'Copies the generated allScripts Ant script into the MPS project root'
-    exportScript(it, 'code/solutions/io.f1re.ai.mps.build.allScripts/source_gen/io/f1re/ai/mps/build/allScripts', 'build-allScripts.xml')
+    exportScript(it, 'code/solutions/io.f1re.ai.mps.mcp.build.allScripts/source_gen/io/f1re/ai/mps/mcp/build/allScripts', 'build-allScripts.xml')
 }
+
+// buildScripts generates the two build solutions, and MPS writes each build
+// script into code/ under the file name set in its build project.
+def serverBuildScript = 'code/build-F1reMcpServer.xml'
+def patBackportBuildScript = 'code/build-PatBackport.xml'
 
 tasks.register('buildScripts', RunAntScript) {
     dependsOn exportAllScripts
-    description = 'Runs build-allScripts.xml: generates the io.f1re.ai.mps.build solution and packages it for the plugin'
+    description = 'Runs build-allScripts.xml: generates the io.f1re.ai.mps.mcp.build and io.f1re.ai.mps.mcp.ports.build solutions and packages them for the plugins'
     script = file('code/build-allScripts.xml')
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
-}
-
-tasks.register('exportBuildScript', Copy) {
-    dependsOn buildScripts
-    description = 'Copies the generated Ant build script into the MPS project root'
-    // packagePlugins runs code/build.xml, so the exported script has to
-    // land under that name.
-    exportScript(it, 'code/solutions/io.f1re.ai.mps.build/source_gen/io/f1re/ai/mps/build', 'build.xml')
+    // The Ant run happens in another process. Declaring what it writes makes
+    // Gradle refresh its view of these files before later tasks read them.
+    outputs.file(serverBuildScript)
+    outputs.file(patBackportBuildScript)
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.build/source_gen')
+    outputs.dir('code/solutions/io.f1re.ai.mps.mcp.ports.build/source_gen')
+    outputs.dir('code/build/artifacts/io.f1re.ai.mps.mcp.build.allScripts')
+    outputs.upToDateWhen { false }
 }
 
 // The ports module loads skills/ and templates/ from its jar root, but the
 // 2022.2 build script only jars them under resources/.
 tasks.register('copyPortsResources', Copy) {
     description = 'Copies the ports module resources into its compile output, so they land at the jar root'
-    // exportBuildScript's declared output is all of code/.
-    dependsOn exportBuildScript
+    // Runs after buildScripts, which writes into code/.
+    dependsOn buildScripts
     from('code/solutions/io.f1re.ai.mps.mcp.ports/resources') {
         exclude '**/trace.info', '**/exports', '**/checkpoints', '**/*.mps'
     }
-    into 'code/build/tmp/mpsMcpBackportPlugin/java/out/io.f1re.ai.mps.mcp.ports'
+    into 'code/build/tmp/PatBackportPlugin/java/out/io.f1re.ai.mps.mcp.ports'
 }
 
-tasks.register('packagePlugins', RunAntScript) {
-    dependsOn exportBuildScript, copyPortsResources
-    description = 'Runs the exported Ant script to generate, compile and package the MPS languages/solutions into mps.zip'
-    script = file('code/build.xml')
-    // The exported script's "generate" target (jetbrains.mps.build.ant's
+// The exported scripts' "generate" target (jetbrains.mps.build.ant's
     // <generate> task, with explicit <chunk>s ordering the project's own
     // languages before the solutions that use them) is what actually does
     // the model-to-Java generation, correctly handling that ordering in a
     // way the lightweight de.itemis.mps.gradle "generate" task above
     // cannot. Its default "build" target only compiles+packages whatever
-    // source_gen already contains, so both targets have to run, in order.
+// source_gen already contains, so both targets have to run, in order.
+tasks.register('packageF1reMcpServer', RunAntScript) {
+    dependsOn buildScripts
+    description = 'Runs build-F1reMcpServer.xml: generates, compiles and packages the F1reMcpServer plugins'
+    script = file(serverBuildScript)
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    // Read by zipF1reMcpServer and packagePatBackport.
+    outputs.dir('code/build/artifacts/F1reMcpServerPlugin')
+    outputs.upToDateWhen { false }
+}
+
+// build-PatBackport.xml takes the F1reMcpServer plugins from
+// code/build/artifacts/F1reMcpServerPlugin, so the server is packaged first.
+tasks.register('packagePatBackport', RunAntScript) {
+    dependsOn packageF1reMcpServer, copyPortsResources
+    description = 'Runs build-PatBackport.xml: generates, compiles and packages the PatBackport plugins'
+    script = file(patBackportBuildScript)
+    targets = ['generate', 'build']
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    // Read by zipPatBackport.
+    outputs.dir('code/build/artifacts/PatBackportPlugin')
+    outputs.upToDateWhen { false }
+}
+
+tasks.register('packagePlugins') {
+    dependsOn packageF1reMcpServer, packagePatBackport
+    description = 'Packages the F1reMcpServer and PatBackport plugins'
 }
 
 tasks.register('testMps', RunAntScript) {
-    dependsOn packagePlugins
+    dependsOn packagePatBackport
     description = 'Runs the MPS tests of io.f1re.ai.mps.mcp.tests in a headless MPS'
-    script = file('code/build.xml')
+    script = file(patBackportBuildScript)
     // Only runs the tests; reports go to code/TEST-*.xml.
     targets = ['check']
     // The forked test MPS needs MPS's own jdom (util-8.jar, or util.jar in
@@ -244,35 +277,60 @@ tasks.named('check') {
     dependsOn testMps
 }
 
-def pluginLayoutDir = file('code/build/artifacts/mpsMcpBackportPlugin')
-def buildScriptsLayoutDir = file('code/build/artifacts/io.f1re.ai.mps.build.allScripts')
+def serverLayoutDir = file('code/build/artifacts/F1reMcpServerPlugin')
+def patBackportLayoutDir = file('code/build/artifacts/PatBackportPlugin')
+def buildScriptsLayoutDir = file('code/build/artifacts/io.f1re.ai.mps.mcp.build.allScripts')
+// Outside the layout dirs the zip tasks read, so neither reads the other's output.
+def zipsDir = file('code/build/artifacts/zips')
 
-tasks.register('zipPlugin', Zip) {
-    dependsOn packagePlugins, buildScripts
-    description = 'Zips the MpsMcpBackport plugin folder into mpsMcpBackport.zip'
-    from(pluginLayoutDir) { include 'MpsMcpBackport/**' }
-    from(buildScriptsLayoutDir) { include 'MpsMcpBackport/**' }
+tasks.register('zipPatBackport', Zip) {
+    dependsOn packagePatBackport, buildScripts
+    description = 'Zips the PatBackport plugin folder into patBackport.zip'
+    from(patBackportLayoutDir) { include 'PatBackport/**' }
+    from(buildScriptsLayoutDir) { include 'PatBackport/**' }
+    archiveFileName = 'patBackport.zip'
+    destinationDirectory = zipsDir
+}
+
+tasks.register('zipF1reMcpServer', Zip) {
+    dependsOn packageF1reMcpServer, buildScripts
+    description = 'Zips the F1reMcpServer plugin folder into f1reMcpServer.zip'
+    from(serverLayoutDir) { include 'F1reMcpServer/**' }
+    from(buildScriptsLayoutDir) { include 'F1reMcpServer/**' }
     // The relay Windows MCP clients connect through.
     from('scripts') {
         include 'mcp-bridge.js'
-        into 'MpsMcpBackport/scripts'
+        into 'F1reMcpServer/scripts'
     }
-    archiveFileName = 'mpsMcpBackport.zip'
-    destinationDirectory = pluginLayoutDir
+    archiveFileName = 'f1reMcpServer.zip'
+    destinationDirectory = zipsDir
 }
 
 // Publishing needs a token with write:packages: GITHUB_TOKEN in CI, or
 // gpr.user/gpr.key in ~/.gradle/gradle.properties.
 publishing {
     publications {
-        mcpServer(MavenPublication) {
-            artifactId = 'mcp-server'
-            artifact(tasks.named('zipPlugin')) {
+        // io.f1re.ai.mps:mcp-backport-tools:<version>@zip
+        patBackport(MavenPublication) {
+            artifactId = 'mcp-backport-tools'
+            artifact(tasks.named('zipPatBackport')) {
                 extension = 'zip'
             }
             pom {
-                name = 'F1re MCP server for MPS'
-                description = "MCP server plugin for MPS ${mpsVersion}, with the ported MPS MCP tools and extension points for tools, resources and instructions"
+                name = 'PatBackport plugin for MPS'
+                description = "PatBackport plugin for MPS ${mpsVersion}: the ported MPS MCP tools. Needs the F1reMcpServer plugin."
+                url = 'https://github.com/f1re-nl/MPS-MCP-Port'
+            }
+        }
+        // io.f1re.ai.mps:f1re-mcp-server:<version>@zip
+        f1reMcpServer(MavenPublication) {
+            artifactId = 'f1re-mcp-server'
+            artifact(tasks.named('zipF1reMcpServer')) {
+                extension = 'zip'
+            }
+            pom {
+                name = 'F1reMcpServer plugin for MPS'
+                description = "F1reMcpServer plugin for MPS ${mpsVersion}: the F1re MCP server with extension points for tools, resources and instructions, and the Windows MCP bridge script"
                 url = 'https://github.com/f1re-nl/MPS-MCP-Port'
             }
         }
@@ -295,13 +353,13 @@ tasks.withType(PublishToMavenRepository).configureEach {
 }
 
 tasks.named('assemble') {
-    dependsOn zipPlugin
+    dependsOn zipF1reMcpServer, zipPatBackport
     description = 'Assembles the distributable artifacts for this MPS project'
 }
 
 tasks.register('copyPlugin', Copy) {
     dependsOn assemble
-    description = 'Copies the generated f1reMcpPlugins into the project root'
+    description = 'Copies the build artifacts (plugin layouts and zips) into build/artifacts'
     from 'code/build/artifacts/'
     into 'build/artifacts/'
 }
