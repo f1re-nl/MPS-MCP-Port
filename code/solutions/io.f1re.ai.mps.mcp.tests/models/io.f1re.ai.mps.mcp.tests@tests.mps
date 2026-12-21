@@ -11,6 +11,7 @@
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
+    <use id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest" version="1" />
     <devkit ref="c58990b8-665e-4423-bdd8-0d527a8266cb(jetbrains.mps.devkit.tests)" />
   </languages>
   <imports>
@@ -293,6 +294,17 @@
       <concept id="361130699826193249" name="jetbrains.mps.lang.modelapi.structure.ModulePointer" flags="ng" index="1dCxOk">
         <property id="1863527487546097500" name="moduleId" index="1XweGW" />
         <property id="1863527487545993577" name="moduleName" index="1XxBO9" />
+      </concept>
+    </language>
+    <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
+      <concept id="1171981022339" name="jetbrains.mps.baseLanguage.unitTest.structure.AssertTrue" flags="nn" index="3vwNmj">
+        <child id="1171981057159" name="condition" index="3vwVQn" />
+      </concept>
+      <concept id="1172073500303" name="jetbrains.mps.baseLanguage.unitTest.structure.Message" flags="ng" index="3_1$Yv">
+        <child id="1172073511101" name="message" index="3_1BAH" />
+      </concept>
+      <concept id="1172075514136" name="jetbrains.mps.baseLanguage.unitTest.structure.MessageHolder" flags="ngI" index="3_9gw8">
+        <child id="1172075534298" name="message" index="3_9lra" />
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
@@ -13999,42 +14011,40 @@
             </node>
           </node>
           <node concept="3clFbS" id="1UKsNUU2747" role="3clFbx">
-            <node concept="3clFbF" id="1UKsNUU2748" role="3cqZAp">
-              <node concept="2YIFZM" id="1UKsNUU279h" role="3clFbG">
-                <ref role="1Pybhc" to="rjhg:~Assert" resolve="Assert" />
-                <ref role="37wK5l" to="rjhg:~Assert.assertTrue(java.lang.String,boolean)" resolve="assertTrue" />
-                <node concept="Xl_RD" id="1UKsNUU279i" role="37wK5m">
-                  <property role="Xl_RC" value="could not start the MCP server" />
-                </node>
-                <node concept="2YIFZM" id="1UKsNUU27Vb" role="37wK5m">
-                  <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
-                  <ref role="37wK5l" to="tq99:3wOqysq7N6h" resolve="startServer" />
-                  <node concept="10QFUN" id="1UKsNUU27Vc" role="37wK5m">
-                    <node concept="2OqwBi" id="1UKsNUU2brU" role="10QFUP">
-                      <node concept="1eOMI4" id="1UKsNUVbvhi" role="2Oq$k0">
-                        <node concept="10QFUN" id="1UKsNUVbvhk" role="1eOMHV">
-                          <node concept="_YKpA" id="1UKsNUVbvhn" role="10QFUM">
-                            <node concept="3uibUv" id="1UKsNUVbvhp" role="_ZDj9">
-                              <ref role="3uigEE" to="z1c4:~Project" resolve="Project" />
-                            </node>
+            <node concept="3vwNmj" id="2nMf5fiBKCJ" role="3cqZAp">
+              <node concept="2YIFZM" id="2nMf5fiBKCL" role="3vwVQn">
+                <ref role="1Pybhc" to="tq99:3wOqysq7vnO" resolve="F1reMcpServerManager" />
+                <ref role="37wK5l" to="tq99:3wOqysq7N6h" resolve="startServer" />
+                <node concept="10QFUN" id="2nMf5fiBKCM" role="37wK5m">
+                  <node concept="3uibUv" id="2nMf5fiBKCP" role="10QFUM">
+                    <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+                  </node>
+                  <node concept="2OqwBi" id="2nMf5fiBKCQ" role="10QFUP">
+                    <node concept="1eOMI4" id="2nMf5fiBKCT" role="2Oq$k0">
+                      <node concept="10QFUN" id="2nMf5fiBKCV" role="1eOMHV">
+                        <node concept="_YKpA" id="2nMf5fiBKCY" role="10QFUM">
+                          <node concept="3uibUv" id="2nMf5fiBKD0" role="_ZDj9">
+                            <ref role="3uigEE" to="z1c4:~Project" resolve="Project" />
                           </node>
-                          <node concept="2OqwBi" id="1UKsNUVbvhq" role="10QFUP">
-                            <node concept="2YIFZM" id="1UKsNUVbvht" role="2Oq$k0">
-                              <ref role="1Pybhc" to="z1c4:~ProjectManager" resolve="ProjectManager" />
-                              <ref role="37wK5l" to="z1c4:~ProjectManager.getInstance()" resolve="getInstance" />
-                            </node>
-                            <node concept="liA8E" id="1UKsNUVbvhu" role="2OqNvi">
-                              <ref role="37wK5l" to="z1c4:~ProjectManager.getOpenedProjects()" resolve="getOpenedProjects" />
-                            </node>
+                        </node>
+                        <node concept="2OqwBi" id="2nMf5fiBKD1" role="10QFUP">
+                          <node concept="2YIFZM" id="2nMf5fiBKD4" role="2Oq$k0">
+                            <ref role="1Pybhc" to="z1c4:~ProjectManager" resolve="ProjectManager" />
+                            <ref role="37wK5l" to="z1c4:~ProjectManager.getInstance()" resolve="getInstance" />
+                          </node>
+                          <node concept="liA8E" id="2nMf5fiBKD5" role="2OqNvi">
+                            <ref role="37wK5l" to="z1c4:~ProjectManager.getOpenedProjects()" resolve="getOpenedProjects" />
                           </node>
                         </node>
                       </node>
-                      <node concept="1uHKPH" id="1UKsNUV8soR" role="2OqNvi" />
                     </node>
-                    <node concept="3uibUv" id="1UKsNUU27Vh" role="10QFUM">
-                      <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-                    </node>
+                    <node concept="1uHKPH" id="2nMf5fiBKD6" role="2OqNvi" />
                   </node>
+                </node>
+              </node>
+              <node concept="3_1$Yv" id="2nMf5fiBKD7" role="3_9lra">
+                <node concept="Xl_RD" id="2nMf5fiBKD8" role="3_1BAH">
+                  <property role="Xl_RC" value="could not start the MCP server: is 127.0.0.1:6395 held by another process (e.g. an open MPS IDE)?" />
                 </node>
               </node>
             </node>

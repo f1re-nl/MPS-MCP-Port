@@ -19,6 +19,9 @@ jobs:
   build:
     # The type of runner that the job will run on
     runs-on: ubuntu-latest
+    # A normal run takes about 3 minutes; testMps's own watchdog (build.gradle)
+    # dumps threads and fails after 15. This only catches anything else.
+    timeout-minutes: 30
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
