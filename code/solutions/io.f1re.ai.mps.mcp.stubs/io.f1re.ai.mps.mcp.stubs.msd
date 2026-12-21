@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <solution name="io.f1re.ai.mps.mcp.stubs" uuid="f789fa8c-cc06-48c8-a575-1de373697d60" moduleVersion="0">
   <models>
+    <modelRoot contentPath="${module}" type="default">
+      <sourceRoot location="models" />
+    </modelRoot>
     <modelRoot contentPath="${module}/lib" type="java_classes">
       <sourceRoot location="itu-1.14.0.jar" />
       <sourceRoot location="jackson-annotations-2.20.jar" />
@@ -17,23 +20,24 @@
       <sourceRoot location="slf4j-api-2.0.17.jar" />
       <sourceRoot location="snakeyaml-engine-2.10.jar" />
     </modelRoot>
-    <modelRoot contentPath="${module}" type="default">
-      <sourceRoot location="models" />
-    </modelRoot>
   </models>
   <facets>
     <facet type="java" compile="mps" classes="mps" ext="no" languageLevel="JAVA_10">
       <classes generated="true" path="${module}/classes_gen" />
-      <library location="${buildDeps}/jackson-annotations-2.20.jar" />
-      <library location="${buildDeps}/jackson-core-3.0.3.jar" />
-      <library location="${buildDeps}/jackson-databind-3.0.3.jar" />
-      <library location="${buildDeps}/jackson-dataformat-yaml-3.0.3.jar" />
-      <library location="${buildDeps}/json-schema-validator-3.0.0.jar" />
-      <library location="${buildDeps}/mcp-2.0.0.jar" />
-      <library location="${buildDeps}/mcp-core-2.0.0.jar" />
-      <library location="${buildDeps}/mcp-json-jackson3-2.0.0.jar" />
-      <library location="${buildDeps}/reactive-streams-1.0.4.jar" />
-      <library location="${buildDeps}/reactor-core-3.7.0.jar" />
+      <library location="${module}/lib/jackson-annotations-2.20.jar" />
+      <library location="${module}/lib/jackson-core-3.0.3.jar" />
+      <library location="${module}/lib/jackson-databind-3.0.3.jar" />
+      <library location="${module}/lib/jackson-dataformat-yaml-3.0.3.jar" />
+      <library location="${module}/lib/json-schema-validator-3.0.0.jar" />
+      <library location="${module}/lib/mcp-2.0.0.jar" />
+      <library location="${module}/lib/mcp-core-2.0.0.jar" />
+      <library location="${module}/lib/mcp-json-jackson3-2.0.0.jar" />
+      <library location="${module}/lib/reactive-streams-1.0.4.jar" />
+      <library location="${module}/lib/reactor-core-3.7.0.jar" />
+      <library location="${module}/lib/itu-1.14.0.jar" />
+      <library location="${module}/lib/jakarta.servlet-api-6.1.0.jar" />
+      <library location="${module}/lib/slf4j-api-2.0.17.jar" />
+      <library location="${module}/lib/snakeyaml-engine-2.10.jar" />
     </facet>
   </facets>
   <dependencies>

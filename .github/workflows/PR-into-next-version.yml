@@ -1,0 +1,32 @@
+name: PR to merge into the next version
+
+# A push to a version branch opens (or updates) a PR that merges it into the
+# next version branch in alphabetic order, from a merge/<next branch> branch
+# where conflicts and migrations can be fixed. The newest version branch is not
+# listed, so nothing cascades into main. Add each new version branch here when
+# the next one is created.
+
+on:
+  push:
+    branches:
+      - '2022.2.4'
+      - '2023.2.3'
+      - '2023.3.3'
+      - '2024.1.6'
+      - '2024.3.5'
+      - '2025.1.3'
+      - '2025.2.4'
+      - '2025.3.2'
+      - '2026.1'
+
+jobs:
+  create-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create PR
+        uses: specificlanguages/cascading-merge@v2
+        with:
+          branch_prefix: '20'
+          merge_prefix: merge/20
+          default_merge_prefix: merge/
+          token: ${{ secrets.CASCADE_TOKEN }}
