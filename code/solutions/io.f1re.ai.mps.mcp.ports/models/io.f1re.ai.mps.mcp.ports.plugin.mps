@@ -46225,9 +46225,28 @@
                                         <ref role="3cqZAo" node="4T8ZQis47zz" resolve="descriptor" />
                                       </node>
                                       <node concept="liA8E" id="4T8ZQis47zY" role="2OqNvi">
-                                        <ref role="37wK5l" to="w0gx:~ModuleDescriptor.updateFacetDescriptor(org.jetbrains.mps.openapi.module.SModuleFacet)" resolve="updateFacetDescriptor" />
+                                        <ref role="37wK5l" to="w0gx:~ModuleDescriptor.updateFacetDescriptor(org.jetbrains.mps.openapi.module.SModuleFacet,org.jetbrains.mps.openapi.persistence.ModulePersistenceContext)" resolve="updateFacetDescriptor" />
                                         <node concept="37vLTw" id="4T8ZQis47zZ" role="37wK5m">
                                           <ref role="3cqZAo" node="4T8ZQis47wC" resolve="existing" />
+                                        </node>
+                                        <node concept="2YIFZM" id="1b1QHOY$cCN" role="37wK5m">
+                                          <ref role="37wK5l" to="j8aq:~PersistenceContextImpl.forModule(jetbrains.mps.project.AbstractModule)" resolve="forModule" />
+                                          <ref role="1Pybhc" to="j8aq:~PersistenceContextImpl" resolve="PersistenceContextImpl" />
+                                          <node concept="1eOMI4" id="1b1QHOYAk7C" role="37wK5m">
+                                            <node concept="10QFUN" id="1b1QHOYAk7_" role="1eOMHV">
+                                              <node concept="3uibUv" id="1b1QHOYAJgr" role="10QFUM">
+                                                <ref role="3uigEE" to="z1c4:~AbstractModule" resolve="AbstractModule" />
+                                              </node>
+                                              <node concept="2OqwBi" id="1b1QHOY$P7Q" role="10QFUP">
+                                                <node concept="37vLTw" id="1b1QHOY$AxC" role="2Oq$k0">
+                                                  <ref role="3cqZAo" node="4T8ZQis47wC" resolve="existing" />
+                                                </node>
+                                                <node concept="liA8E" id="1b1QHOY_fUh" role="2OqNvi">
+                                                  <ref role="37wK5l" to="lui2:~SModuleFacet.getModule()" resolve="getModule" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
                                         </node>
                                       </node>
                                     </node>
