@@ -42,7 +42,7 @@
     <import index="ebll" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.core.publisher(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="gcco" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.util.retry(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="28m1" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.time(JDK/)" />
-    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.utils.plugin)" />
+    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.support.plugin)" />
   </imports>
   <registry>
     <language id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin">
@@ -2874,7 +2874,7 @@
                           <ref role="3cqZAo" node="1UKsNUV9RAn" resolve="module" />
                         </node>
                         <node concept="liA8E" id="1UKsNUV9RA$" role="2OqNvi">
-                          <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
+                          <ref role="37wK5l" to="j8aq:~ReloadableModule.getModuleReference()" resolve="getModuleReference" />
                         </node>
                       </node>
                       <node concept="liA8E" id="1UKsNUV9RA_" role="2OqNvi">
