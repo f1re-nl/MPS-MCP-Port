@@ -2874,7 +2874,7 @@
                           <ref role="3cqZAo" node="1UKsNUV9RAn" resolve="module" />
                         </node>
                         <node concept="liA8E" id="1UKsNUV9RA$" role="2OqNvi">
-                          <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
+                          <ref role="37wK5l" to="j8aq:~ReloadableModule.getModuleReference()" resolve="getModuleReference" />
                         </node>
                       </node>
                       <node concept="liA8E" id="1UKsNUV9RA_" role="2OqNvi">

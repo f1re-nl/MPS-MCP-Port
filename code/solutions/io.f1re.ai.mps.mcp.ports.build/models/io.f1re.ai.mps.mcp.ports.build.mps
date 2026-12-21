@@ -487,6 +487,11 @@
             <ref role="3bR37D" to="ew7l:5YogS9V9qZZ" resolve="io.f1re.ai.mps.mcp.support" />
           </node>
         </node>
+        <node concept="1SiIV0" id="2gZZZ4NqeVU" role="3bR37C">
+          <node concept="3bR9La" id="2gZZZ4NqeVV" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:7Kfy9QB6L2N" resolve="jetbrains.mps.baseLanguage.tuples.runtime" />
+          </node>
+        </node>
       </node>
     </node>
     <node concept="398rNT" id="5RzOk$jsX3Q" role="1l3spd">
