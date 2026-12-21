@@ -273,12 +273,12 @@
                         <node concept="2ShNRf" id="1UKsNUV8z0V" role="37wK5m">
                           <node concept="Tc6Ow" id="1UKsNUV8z0X" role="2ShVmc">
                             <node concept="3uibUv" id="1UKsNUV8z0Y" role="HW$YZ">
-                              <ref role="3uigEE" to="ohr7:~McpSchema$ResourceContents" resolve="ResourceContents" />
+                              <ref role="3uigEE" to="ohr7:~McpSchema$ResourceContents" resolve="McpSchema.ResourceContents" />
                             </node>
                             <node concept="2ShNRf" id="1UKsNUV8z0Z" role="HW$Y0">
                               <node concept="1pGfFk" id="1UKsNUV8z11" role="2ShVmc">
                                 <property role="373rjd" value="true" />
-                                <ref role="37wK5l" to="ohr7:~McpSchema$TextResourceContents.&lt;init&gt;(java.lang.String,java.lang.String,java.lang.String)" resolve="TextResourceContents" />
+                                <ref role="37wK5l" to="ohr7:~McpSchema$TextResourceContents.&lt;init&gt;(java.lang.String,java.lang.String,java.lang.String)" resolve="McpSchema.TextResourceContents" />
                                 <node concept="37vLTw" id="1UKsNUV8z12" role="37wK5m">
                                   <ref role="3cqZAo" node="1UKsNUU3qhC" resolve="RESOURCE_URI" />
                                 </node>
@@ -535,7 +535,7 @@
                       <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="3uibUv" id="1UKsNUU3saG" role="1ajl9A">
-                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
                     </node>
                   </node>
                 </node>
@@ -552,7 +552,7 @@
                   <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
                 </node>
                 <node concept="3uibUv" id="1UKsNUU3sbV" role="1ajl9A">
-                  <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                  <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
                 </node>
               </node>
               <node concept="1bVj0M" id="1UKsNUU3sbW" role="HW$Y0">
@@ -649,7 +649,7 @@
                       <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
                     </node>
                     <node concept="3uibUv" id="1UKsNUU3saX" role="1ajl9A">
-                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
                     </node>
                   </node>
                 </node>
@@ -666,7 +666,7 @@
                   <ref role="3uigEE" to="z1c4:~MPSProject" resolve="MPSProject" />
                 </node>
                 <node concept="3uibUv" id="1UKsNUU3sc$" role="1ajl9A">
-                  <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                  <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
                 </node>
               </node>
               <node concept="1bVj0M" id="1UKsNUU3sc_" role="HW$Y0">

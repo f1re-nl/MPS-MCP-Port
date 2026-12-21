@@ -74,7 +74,7 @@
       </concept>
       <concept id="1217252428768" name="jetbrains.mps.lang.plugin.structure.ActionDataParameterReferenceOperation" flags="nn" index="1DTwFV" />
       <concept id="1204478074808" name="jetbrains.mps.lang.plugin.structure.ConceptFunctionParameter_MPSProject" flags="nn" index="1KvdUw" />
-      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ng" index="1NuADB">
+      <concept id="1217413147516" name="jetbrains.mps.lang.plugin.structure.ActionParameter" flags="ngI" index="1NuADB">
         <child id="5538333046911298738" name="condition" index="1oa70y" />
       </concept>
     </language>
@@ -108,7 +108,7 @@
       <concept id="1188207840427" name="jetbrains.mps.baseLanguage.structure.AnnotationInstance" flags="nn" index="2AHcQZ">
         <reference id="1188208074048" name="annotation" index="2AI5Lk" />
       </concept>
-      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ng" index="2AJDlI">
+      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ngI" index="2AJDlI">
         <child id="1188208488637" name="annotation" index="2AJF6D" />
       </concept>
       <concept id="1154032098014" name="jetbrains.mps.baseLanguage.structure.AbstractLoopStatement" flags="nn" index="2LF5Ji">
@@ -176,7 +176,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1109279763828" name="jetbrains.mps.baseLanguage.structure.TypeVariableDeclaration" flags="ng" index="16euLQ" />
@@ -238,7 +238,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -268,7 +268,7 @@
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
       <concept id="1081855346303" name="jetbrains.mps.baseLanguage.structure.BreakStatement" flags="nn" index="3zACq4" />
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1170075670744" name="jetbrains.mps.baseLanguage.structure.SynchronizedStatement" flags="nn" index="1HWtB8">
@@ -339,7 +339,7 @@
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
       <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp" />
-      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ng" index="2WEnae">
+      <concept id="1205756064662" name="jetbrains.mps.baseLanguage.classifiers.structure.IMemberOperation" flags="ngI" index="2WEnae">
         <reference id="1205756909548" name="member" index="2WH_rO" />
       </concept>
     </language>
@@ -366,7 +366,7 @@
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -1398,7 +1398,7 @@
                                     <node concept="3cpWsn" id="1UKsNUU47fl" role="3cpWs9">
                                       <property role="TrG5h" value="contribution" />
                                       <node concept="3uibUv" id="1UKsNUU47fn" role="1tU5fm">
-                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="SyncToolSpecification" />
+                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
                                       </node>
                                       <node concept="2OqwBi" id="1UKsNUU47fo" role="33vP2m">
                                         <node concept="2GrUjf" id="1UKsNUU47fr" role="2Oq$k0">
@@ -1465,7 +1465,7 @@
                                     <property role="Xl_RC" value="Skipping an MCP tool that failed to register" />
                                   </node>
                                   <node concept="37vLTw" id="26_mWGmMN4T" role="9lYJj">
-                                    <ref role="3cqZAo" node="26_mWGmMN4M" />
+                                    <ref role="3cqZAo" node="26_mWGmMN4M" resolve="e" />
                                   </node>
                                 </node>
                               </node>
@@ -1488,13 +1488,13 @@
                 <node concept="2ShNRf" id="26_mWGn0l4T" role="33vP2m">
                   <node concept="2Jqq0_" id="26_mWGn0l4V" role="2ShVmc">
                     <node concept="3uibUv" id="26_mWGn0l4W" role="HW$YZ">
-                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                      <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
                     </node>
                   </node>
                 </node>
                 <node concept="_YKpA" id="26_mWGn0l4X" role="1tU5fm">
                   <node concept="3uibUv" id="26_mWGn0l4Z" role="_ZDj9">
-                    <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                    <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
                   </node>
                 </node>
               </node>
@@ -1519,7 +1519,7 @@
                           <property role="TrG5h" value="func" />
                         </node>
                         <node concept="37vLTw" id="26_mWGn0mDu" role="2GsD0m">
-                          <ref role="3cqZAo" node="26_mWGn0mDl" />
+                          <ref role="3cqZAo" node="26_mWGn0mDl" resolve="ext" />
                         </node>
                         <node concept="3clFbS" id="26_mWGn0mDv" role="2LFqv$">
                           <node concept="SfApY" id="26_mWGn0mDw" role="3cqZAp">
@@ -1530,7 +1530,7 @@
                                     <node concept="3cpWsn" id="1UKsNUU47fY" role="3cpWs9">
                                       <property role="TrG5h" value="contribution" />
                                       <node concept="3uibUv" id="1UKsNUU47g0" role="1tU5fm">
-                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+                                        <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
                                       </node>
                                       <node concept="2OqwBi" id="1UKsNUU47g1" role="33vP2m">
                                         <node concept="2GrUjf" id="1UKsNUU47g4" role="2Oq$k0">
@@ -1590,7 +1590,7 @@
                                     <property role="Xl_RC" value="Skipping an MCP resource that failed to register" />
                                   </node>
                                   <node concept="37vLTw" id="26_mWGn0mE0" role="9lYJj">
-                                    <ref role="3cqZAo" node="26_mWGn0mDT" />
+                                    <ref role="3cqZAo" node="26_mWGn0mDT" resolve="e" />
                                   </node>
                                 </node>
                               </node>
@@ -1636,7 +1636,7 @@
                           <property role="TrG5h" value="func" />
                         </node>
                         <node concept="37vLTw" id="26_mWGnGYjj" role="2GsD0m">
-                          <ref role="3cqZAo" node="26_mWGnGYja" />
+                          <ref role="3cqZAo" node="26_mWGnGYja" resolve="ext" />
                         </node>
                         <node concept="3clFbS" id="26_mWGnGYjk" role="2LFqv$">
                           <node concept="SfApY" id="26_mWGnGYjl" role="3cqZAp">
@@ -1705,7 +1705,7 @@
                                     <property role="Xl_RC" value="Skipping MCP server instructions that failed to load" />
                                   </node>
                                   <node concept="37vLTw" id="26_mWGnGYjP" role="9lYJj">
-                                    <ref role="3cqZAo" node="26_mWGnGYjI" />
+                                    <ref role="3cqZAo" node="26_mWGnGYjI" resolve="e" />
                                   </node>
                                 </node>
                               </node>
@@ -1730,8 +1730,8 @@
                     <node concept="2OqwBi" id="26_mWGn0vKL" role="2Oq$k0">
                       <node concept="2OqwBi" id="26_mWGn0vJX" role="2Oq$k0">
                         <node concept="2YIFZM" id="26_mWGn0vJm" role="2Oq$k0">
-                          <ref role="1Pybhc" to="ohr7:~McpSchema$ServerCapabilities" resolve="ServerCapabilities" />
-                          <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities.builder()" />
+                          <ref role="1Pybhc" to="ohr7:~McpSchema$ServerCapabilities" resolve="McpSchema.ServerCapabilities" />
+                          <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities.builder()" resolve="builder" />
                         </node>
                         <node concept="liA8E" id="26_mWGn0vJY" role="2OqNvi">
                           <ref role="37wK5l" to="ohr7:~McpSchema$ServerCapabilities$Builder.tools(java.lang.Boolean)" resolve="tools" />
@@ -2871,7 +2871,7 @@
                     <node concept="2OqwBi" id="1UKsNUV9RAt" role="3clFbG">
                       <node concept="2OqwBi" id="1UKsNUV9RAw" role="2Oq$k0">
                         <node concept="37vLTw" id="1UKsNUV9RAz" role="2Oq$k0">
-                          <ref role="3cqZAo" node="1UKsNUV9RAn" />
+                          <ref role="3cqZAo" node="1UKsNUV9RAn" resolve="module" />
                         </node>
                         <node concept="liA8E" id="1UKsNUV9RA$" role="2OqNvi">
                           <ref role="37wK5l" to="lui2:~SModule.getModuleReference()" resolve="getModuleReference" />
@@ -2946,7 +2946,7 @@
                               <node concept="2OqwBi" id="1UKsNUV9RBj" role="3clFbG">
                                 <node concept="2OqwBi" id="1UKsNUV9RBm" role="2Oq$k0">
                                   <node concept="37vLTw" id="1UKsNUV9RBp" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="1UKsNUV9RBd" />
+                                    <ref role="3cqZAo" node="1UKsNUV9RBd" resolve="dependency" />
                                   </node>
                                   <node concept="liA8E" id="1UKsNUV9RBq" role="2OqNvi">
                                     <ref role="37wK5l" to="lui2:~SDependency.getTargetModule()" resolve="getTargetModule" />
@@ -4494,7 +4494,7 @@
           <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
         </node>
         <node concept="3uibUv" id="26_mWGn0jwJ" role="1ajl9A">
-          <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="SyncResourceSpecification" />
+          <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
         </node>
       </node>
     </node>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="io.f1re.ai.mps.mcp.ports.build" uuid="700024a3-c3be-4d70-8b99-ee5aaf9e5cc2" moduleVersion="0" compileInMPS="true">
+<solution name="io.f1re.ai.mps.mcp.ports.build" uuid="700024a3-c3be-4d70-8b99-ee5aaf9e5cc2" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot location="models" />
@@ -10,7 +10,6 @@
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
   </facets>
-  <sourcePath />
   <dependencies>
     <dependency reexport="false">422c2909-59d6-41a9-b318-40e6256b250f(jetbrains.mps.ide.build)</dependency>
     <dependency reexport="false">a70b233b-7849-44df-ab0c-f4f970c9285d(io.f1re.ai.mps.mcp.build)</dependency>

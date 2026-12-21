@@ -361,7 +361,7 @@
         </node>
       </node>
       <node concept="m$f5U" id="5YogS9WYNqH" role="m$_yh">
-        <ref role="m$f5T" node="61Y3j7OVHJ7" resolve="F1reMcpServertBuild" />
+        <ref role="m$f5T" node="61Y3j7OVHJ7" resolve="F1reMcpServerBuild" />
       </node>
       <node concept="m$_yC" id="5YogS9WYNuv" role="m$_yJ">
         <ref role="m$_y1" to="ffeo:5HVSRHdVm9a" resolve="jetbrains.mps.build" />
