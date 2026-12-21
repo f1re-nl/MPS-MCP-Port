@@ -11,7 +11,7 @@
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension" version="2" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="446c26eb-2b7b-4bf0-9b35-f83fa582753e" name="jetbrains.mps.lang.modelapi" version="0" />
   </languages>
@@ -32,17 +32,17 @@
     <import index="o4m9" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:tools.jackson.databind.json(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="18ew" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.util(MPS.Core/)" />
     <import index="i5cy" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util.concurrent.atomic(JDK/)" />
-    <import index="3qmy" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.classloading(MPS.Core/)" />
-    <import index="j8aq" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.module(MPS.Core/)" />
-    <import index="yyf4" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.util(MPS.OpenAPI/)" />
-    <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
-    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
-    <import index="bd8o" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.application(MPS.IDEA/)" />
-    <import index="itcg" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.json(io.f1re.ai.mps.mcp.stubs/)" />
-    <import index="ebll" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.core.publisher(io.f1re.ai.mps.mcp.stubs/)" />
-    <import index="gcco" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.util.retry(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="28m1" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.time(JDK/)" />
+    <import index="j8aq" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.module(MPS.Core/)" />
+    <import index="lui2" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.module(MPS.OpenAPI/)" />
+    <import index="itcg" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.json(io.f1re.ai.mps.mcp.stubs/)" />
     <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.support.plugin)" />
+    <import index="ebll" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.core.publisher(io.f1re.ai.mps.mcp.stubs/)" />
+    <import index="3qmy" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.classloading(MPS.Core/)" />
+    <import index="yyf4" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.util(MPS.OpenAPI/)" />
+    <import index="gcco" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:reactor.util.retry(io.f1re.ai.mps.mcp.stubs/)" />
+    <import index="bd8o" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.openapi.application(MPS.IDEA/)" />
+    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
   </imports>
   <registry>
     <language id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin">
@@ -336,6 +336,9 @@
         <property id="8970989240999019144" name="text" index="1dT_AB" />
       </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
       <concept id="1205752633985" name="jetbrains.mps.baseLanguage.classifiers.structure.ThisClassifierExpression" flags="nn" index="2WthIp" />
@@ -2662,8 +2665,8 @@
       <node concept="10P_77" id="3wOqysq7F$M" role="3clF45" />
       <node concept="3Tm1VV" id="3wOqysq7Fde" role="1B3o_S" />
     </node>
-    <node concept="2tJIrI" id="26_mWGmo0ZM" role="jymVt" />
     <node concept="3Tm1VV" id="3wOqysq7vnP" role="1B3o_S" />
+    <node concept="2tJIrI" id="26_mWGmo0ZM" role="jymVt" />
     <node concept="Wx3nA" id="26_mWGmmCw3" role="jymVt">
       <property role="TrG5h" value="reloadListener" />
       <node concept="3uibUv" id="26_mWGmmCw4" role="1tU5fm">
@@ -3645,9 +3648,42 @@
         <ref role="3uigEE" to="guwi:~IOException" resolve="IOException" />
       </node>
       <node concept="P$JXv" id="6uaOz0dWTyB" role="lGtFl">
-        <node concept="TZ5HA" id="6uaOz0dWTyC" role="TZ5H$">
-          <node concept="1dT_AC" id="6uaOz0dWTyD" role="1dT_Ay">
-            <property role="1dT_AB" value="read (byte[]) delegates to this method too, no need to override here" />
+        <node concept="1PaTwC" id="d0vRLpoXnA" role="1Vez_I">
+          <node concept="3oM_SD" id="d0vRLpoXnB" role="1PaTwD">
+            <property role="3oM_SC" value="read" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnC" role="1PaTwD">
+            <property role="3oM_SC" value="(byte[])" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnD" role="1PaTwD">
+            <property role="3oM_SC" value="delegates" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnE" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnF" role="1PaTwD">
+            <property role="3oM_SC" value="this" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnG" role="1PaTwD">
+            <property role="3oM_SC" value="method" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnH" role="1PaTwD">
+            <property role="3oM_SC" value="too," />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnI" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnJ" role="1PaTwD">
+            <property role="3oM_SC" value="need" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnK" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnL" role="1PaTwD">
+            <property role="3oM_SC" value="override" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnM" role="1PaTwD">
+            <property role="3oM_SC" value="here" />
           </node>
         </node>
       </node>
@@ -3709,14 +3745,134 @@
     </node>
     <node concept="3Tm1VV" id="6uaOz0dW6Sm" role="1B3o_S" />
     <node concept="3UR2Jj" id="6uaOz0dW71N" role="lGtFl">
-      <node concept="TZ5HA" id="6uaOz0dW71O" role="TZ5H$">
-        <node concept="1dT_AC" id="6uaOz0dW71P" role="1dT_Ay">
-          <property role="1dT_AB" value="Needed to react to session disconnects from the agent-side" />
+      <node concept="1PaTwC" id="d0vRLpoXn9" role="1Vez_I">
+        <node concept="3oM_SD" id="d0vRLpoXna" role="1PaTwD">
+          <property role="3oM_SC" value="Needed" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXnb" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXnc" role="1PaTwD">
+          <property role="3oM_SC" value="react" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXnd" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXne" role="1PaTwD">
+          <property role="3oM_SC" value="session" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXnf" role="1PaTwD">
+          <property role="3oM_SC" value="disconnects" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXng" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXnh" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="d0vRLpoXni" role="1PaTwD">
+          <property role="3oM_SC" value="agent-side" />
         </node>
       </node>
     </node>
     <node concept="3uibUv" id="6uaOz0dWmPJ" role="1zkMxy">
       <ref role="3uigEE" to="guwi:~FilterInputStream" resolve="FilterInputStream" />
+    </node>
+  </node>
+  <node concept="312cEu" id="1$nMBq40rHf">
+    <property role="TrG5h" value="MCPConstants" />
+    <node concept="Wx3nA" id="1$nMBq40$FX" role="jymVt">
+      <property role="TrG5h" value="MCP_TIMEOUT_MS" />
+      <node concept="10Oyi0" id="1$nMBq40$FY" role="1tU5fm" />
+      <node concept="3cmrfG" id="1$nMBq40$FZ" role="33vP2m">
+        <property role="3cmrfH" value="900000" />
+      </node>
+      <node concept="3Tm1VV" id="1$nMBq40$G0" role="1B3o_S" />
+      <node concept="z59LJ" id="1$nMBq40$G1" role="lGtFl">
+        <node concept="1PaTwC" id="d0vRLpoXnj" role="1Vez_I">
+          <node concept="3oM_SD" id="d0vRLpoXnk" role="1PaTwD">
+            <property role="3oM_SC" value="Tool-call" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnl" role="1PaTwD">
+            <property role="3oM_SC" value="timeout" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnm" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnn" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXno" role="1PaTwD">
+            <property role="3oM_SC" value="MCP" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnp" role="1PaTwD">
+            <property role="3oM_SC" value="client" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnq" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnr" role="1PaTwD">
+            <property role="3oM_SC" value="milliseconds." />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXns" role="1PaTwD">
+            <property role="3oM_SC" value="Must" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnt" role="1PaTwD">
+            <property role="3oM_SC" value="match" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnu" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnv" role="1PaTwD">
+            <property role="3oM_SC" value="`timeout`" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnw" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnx" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXny" role="1PaTwD">
+            <property role="3oM_SC" value="f1re-mps-mcp-*" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXnz" role="1PaTwD">
+            <property role="3oM_SC" value="servers" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXn$" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="d0vRLpoXn_" role="1PaTwD">
+            <property role="3oM_SC" value=".mcp.json." />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3Tm1VV" id="1$nMBq40rHg" role="1B3o_S" />
+  </node>
+  <node concept="vrV6u" id="26_mWGn0jwC">
+    <property role="3GE5qa" value="resources" />
+    <property role="TrG5h" value="F1reMPSResourcesExtensionPoint" />
+    <node concept="_YKpA" id="26_mWGn0jwE" role="luc8K">
+      <node concept="1ajhzC" id="26_mWGn0jwG" role="_ZDj9">
+        <node concept="3uibUv" id="26_mWGn0jwI" role="1ajw0F">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+        <node concept="3uibUv" id="26_mWGn0jwJ" role="1ajl9A">
+          <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="vrV6u" id="26_mWGnGTek">
+    <property role="3GE5qa" value="instructions" />
+    <property role="TrG5h" value="F1reMPSInstructionsExtensionPoint" />
+    <node concept="_YKpA" id="26_mWGnGTem" role="luc8K">
+      <node concept="1ajhzC" id="26_mWGnGTeo" role="_ZDj9">
+        <node concept="3uibUv" id="26_mWGnGTeq" role="1ajw0F">
+          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
+        </node>
+        <node concept="17QB3L" id="26_mWGnGTer" role="1ajl9A" />
+      </node>
     </node>
   </node>
   <node concept="312cEu" id="26_mWGm_a0g">
@@ -4484,51 +4640,6 @@
         <node concept="3cqZAl" id="26_mWGoewmJ" role="3clF45" />
       </node>
     </node>
-  </node>
-  <node concept="vrV6u" id="26_mWGn0jwC">
-    <property role="3GE5qa" value="resources" />
-    <property role="TrG5h" value="F1reMPSResourcesExtensionPoint" />
-    <node concept="_YKpA" id="26_mWGn0jwE" role="luc8K">
-      <node concept="1ajhzC" id="26_mWGn0jwG" role="_ZDj9">
-        <node concept="3uibUv" id="26_mWGn0jwI" role="1ajw0F">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-        <node concept="3uibUv" id="26_mWGn0jwJ" role="1ajl9A">
-          <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncResourceSpecification" resolve="McpServerFeatures.SyncResourceSpecification" />
-        </node>
-      </node>
-    </node>
-  </node>
-  <node concept="vrV6u" id="26_mWGnGTek">
-    <property role="3GE5qa" value="instructions" />
-    <property role="TrG5h" value="F1reMPSInstructionsExtensionPoint" />
-    <node concept="_YKpA" id="26_mWGnGTem" role="luc8K">
-      <node concept="1ajhzC" id="26_mWGnGTeo" role="_ZDj9">
-        <node concept="3uibUv" id="26_mWGnGTeq" role="1ajw0F">
-          <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
-        </node>
-        <node concept="17QB3L" id="26_mWGnGTer" role="1ajl9A" />
-      </node>
-    </node>
-  </node>
-  <node concept="312cEu" id="1$nMBq40rHf">
-    <property role="TrG5h" value="MCPConstants" />
-    <node concept="Wx3nA" id="1$nMBq40$FX" role="jymVt">
-      <property role="TrG5h" value="MCP_TIMEOUT_MS" />
-      <node concept="10Oyi0" id="1$nMBq40$FY" role="1tU5fm" />
-      <node concept="3cmrfG" id="1$nMBq40$FZ" role="33vP2m">
-        <property role="3cmrfH" value="900000" />
-      </node>
-      <node concept="3Tm1VV" id="1$nMBq40$G0" role="1B3o_S" />
-      <node concept="z59LJ" id="1$nMBq40$G1" role="lGtFl">
-        <node concept="TZ5HA" id="1$nMBq40$G2" role="TZ5H$">
-          <node concept="1dT_AC" id="1$nMBq40$G3" role="1dT_Ay">
-            <property role="1dT_AB" value="Tool-call timeout of the MCP client in milliseconds. Must match the `timeout` of the f1re-mps-mcp-* servers in .mcp.json. " />
-          </node>
-        </node>
-      </node>
-    </node>
-    <node concept="3Tm1VV" id="1$nMBq40rHg" role="1B3o_S" />
   </node>
 </model>
 
