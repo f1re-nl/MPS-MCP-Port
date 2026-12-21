@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="io.f1re.ai.mps.mcp.utils" uuid="5718ad6f-3bb0-4973-88f5-4e58aa09caee" moduleVersion="0">
+<solution name="io.f1re.ai.mps.mcp.ports.support" uuid="7fd6e93f-3f2d-42b2-abd9-80713e794b96" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}" type="default">
       <sourceRoot location="models" />
@@ -11,10 +11,12 @@
     </facet>
   </facets>
   <dependencies>
+    <dependency reexport="false">8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)</dependency>
     <dependency reexport="false">742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)</dependency>
-    <dependency reexport="false">f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)</dependency>
+    <dependency reexport="false">5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.support)</dependency>
     <dependency reexport="false">ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)</dependency>
     <dependency reexport="false">2d3c70e9-aab2-4870-8d8d-6036800e4103(jetbrains.mps.kernel)</dependency>
+    <dependency reexport="false">f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
@@ -37,9 +39,9 @@
     <module reference="498d89d2-c2e9-11e2-ad49-6cf049e62fe5(MPS.IDEA)" version="0" />
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
-    <module reference="49a51f64-6002-4900-9bf8-c2a5161956ba(TempModule49a51f64-6002-4900-9bf8-c2a5161956ba)" version="0" />
+    <module reference="7fd6e93f-3f2d-42b2-abd9-80713e794b96(io.f1re.ai.mps.mcp.ports.support)" version="0" />
     <module reference="f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)" version="0" />
-    <module reference="5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.utils)" version="0" />
+    <module reference="5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.support)" version="0" />
     <module reference="2d3c70e9-aab2-4870-8d8d-6036800e4103(jetbrains.mps.kernel)" version="0" />
     <module reference="ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)" version="0" />
   </dependencyVersions>
