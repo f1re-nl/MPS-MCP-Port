@@ -1,7 +1,8 @@
-name: Publish the MCP server
+name: Publish the F1reMcpServer and PatBackport plugins
 
 # Pushing a tag v<mpsVersion>.<n> (e.g. v2024.1.6.1) on a version branch builds,
-# tests and publishes io.f1re.ai.mps:mcp-server:<mpsVersion>.<n> to GitHub
+# tests and publishes io.f1re.ai.mps:f1re-mcp-server:<mpsVersion>.<n> and
+# io.f1re.ai.mps:mcp-backport-tools:<mpsVersion>.<n> to GitHub
 # Packages. The build refuses a tag whose version does not start with the
 # branch's mpsVersion (gradle.properties). Versions are immutable there, so
 # every release needs a new tag.
@@ -49,5 +50,5 @@ jobs:
           name: mps-test-reports
           path: |
             code/TEST-*.xml
-            code/build/tmp/mpsMcpBackportPlugin/TEST-*.xml
+            code/build/tmp/PatBackportPlugin/TEST-*.xml
           if-no-files-found: ignore
