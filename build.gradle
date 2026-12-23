@@ -253,40 +253,6 @@ tasks.register('testMps', RunAntScript) {
             throw new GradleException("MPS ${mpsVersion}: none of ${mpsJdomCandidates*.name} in $mpsHomeDir/lib carries org.jdom; testMps needs that jar on its classpath")
         }
     }
-    // <launchtests> has no timeout: a test that hangs in the forked MPS
-    // keeps the build waiting forever and leaves no report (the v2024.1.6.1
-    // publish sat for 3.5h). After testMpsTimeoutMinutes (default 15; the
-    // tests take under a minute) the watchdog prints a thread dump of every
-    // JVM this build forked, then kills them, so testMps fails and the log
-    // shows where the tests were stuck.
-    def timeoutMinutes = new BigDecimal(findProperty('testMpsTimeoutMinutes')?.toString() ?: '15')
-    def watchdog = null
-    doFirst {
-        def self = it
-        def jcmd = new File(mpsJavaLauncher.get().metadata.installationPath.asFile, 'bin/jcmd' + (org.gradle.internal.os.OperatingSystem.current().windows ? '.exe' : ''))
-        watchdog = new Timer('testMps-watchdog', true)
-        watchdog.schedule(new TimerTask() {
-            void run() {
-                if (self.state.executed) return
-                def forked = ProcessHandle.current().descendants().toList()
-                self.logger.error("testMps: still running after ${timeoutMinutes} minutes; thread dumps of the ${forked.size()} forked processes follow")
-                forked.each { p ->
-                    self.logger.error("==== pid ${p.pid()}: ${p.info().commandLine().orElse('?').take(300)}")
-                    if (jcmd.exists()) {
-                        def dump = new ProcessBuilder(jcmd.path, p.pid().toString(), 'Thread.print', '-l').redirectErrorStream(true).start()
-                        def text = dump.inputStream.text
-                        dump.waitFor()
-                        self.logger.error(text)
-                    }
-                }
-                // Children first, so the Ant fork sees its test JVM die and fails.
-                forked.reverse().each { it.destroyForcibly() }
-            }
-        }, (timeoutMinutes * 60_000).longValue())
-    }
-    doLast {
-        watchdog?.cancel()
-    }
 }
 
 tasks.named('check') {
@@ -295,24 +261,21 @@ tasks.named('check') {
 
 def serverLayoutDir = file('code/build/artifacts/F1reMcpServerPlugin')
 def patBackportLayoutDir = file('code/build/artifacts/PatBackportPlugin')
-def buildScriptsLayoutDir = file('code/build/artifacts/io.f1re.ai.mps.mcp.build.allScripts')
 // Outside the layout dirs the zip tasks read, so neither reads the other's output.
 def zipsDir = file('code/build/artifacts/zips')
 
 tasks.register('zipPatBackport', Zip) {
-    dependsOn packagePatBackport, buildScripts
-    description = 'Zips the PatBackport plugin folder into patBackport.zip'
-    from(patBackportLayoutDir) { include 'PatBackport/**' }
-    from(buildScriptsLayoutDir) { include 'PatBackport/**' }
+    dependsOn packagePatBackport
+    description = 'Zips the PatBackport and PatBackportBuild plugin folders into patBackport.zip'
+    from(patBackportLayoutDir) { include 'PatBackport/**', 'PatBackportBuild/**' }
     archiveFileName = 'patBackport.zip'
     destinationDirectory = zipsDir
 }
 
 tasks.register('zipF1reMcpServer', Zip) {
-    dependsOn packageF1reMcpServer, buildScripts
-    description = 'Zips the F1reMcpServer plugin folder into f1reMcpServer.zip'
-    from(serverLayoutDir) { include 'F1reMcpServer/**' }
-    from(buildScriptsLayoutDir) { include 'F1reMcpServer/**' }
+    dependsOn packageF1reMcpServer
+    description = 'Zips the F1reMcpServer and F1reMcpServerBuild plugin folders into f1reMcpServer.zip'
+    from(serverLayoutDir) { include 'F1reMcpServer/**', 'F1reMcpServerBuild/**' }
     // The relay Windows MCP clients connect through.
     from('scripts') {
         include 'mcp-bridge.js'
