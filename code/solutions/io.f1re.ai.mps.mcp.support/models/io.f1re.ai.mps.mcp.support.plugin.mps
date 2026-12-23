@@ -96,6 +96,7 @@
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
@@ -973,6 +974,35 @@
     <node concept="QsSxf" id="5nWn_qy_8KX" role="Qtgdg">
       <property role="TrG5h" value="INTERNAL_ERROR" />
       <ref role="37wK5l" to="wyt6:~Object.&lt;init&gt;()" resolve="Object" />
+    </node>
+  </node>
+  <node concept="312cEu" id="6eqBO5CFiTa">
+    <property role="TrG5h" value="McpConfigVars" />
+    <node concept="3Tm1VV" id="6eqBO5CFiTb" role="1B3o_S" />
+    <node concept="Wx3nA" id="6eqBO5CPr9t" role="jymVt">
+      <property role="TrG5h" value="MCP_USE_LOCAL_TMP_DIR" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="6eqBO5CPr7z" role="1B3o_S" />
+      <node concept="10P_77" id="6eqBO5CPrba" role="1tU5fm" />
+      <node concept="3clFbT" id="6eqBO5CPrd8" role="33vP2m" />
+    </node>
+    <node concept="Wx3nA" id="6eqBO5CFiVk" role="jymVt">
+      <property role="TrG5h" value="MCP_TOOL_PREFIX" />
+      <property role="3TUv4t" value="true" />
+      <node concept="17QB3L" id="6eqBO5CPra5" role="1tU5fm" />
+      <node concept="Xl_RD" id="6eqBO5CFiVo" role="33vP2m">
+        <property role="Xl_RC" value="f1re-mcp-" />
+      </node>
+      <node concept="3Tm1VV" id="6eqBO5CFiVp" role="1B3o_S" />
+    </node>
+    <node concept="Wx3nA" id="6eqBO5CPrgK" role="jymVt">
+      <property role="TrG5h" value="MCP_TMP_DIR_NAME" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="6eqBO5CPree" role="1B3o_S" />
+      <node concept="17QB3L" id="6eqBO5CPrg_" role="1tU5fm" />
+      <node concept="Xl_RD" id="6eqBO5CPrhF" role="33vP2m">
+        <property role="Xl_RC" value="agent-tmp" />
+      </node>
     </node>
   </node>
 </model>
