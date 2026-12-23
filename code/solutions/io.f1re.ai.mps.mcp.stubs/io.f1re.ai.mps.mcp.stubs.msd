@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<solution name="io.f1re.ai.mps.mcp.stubs" uuid="f789fa8c-cc06-48c8-a575-1de373697d60" moduleVersion="0" pluginKind="PLUGIN_CORE" compileInMPS="true">
+<solution name="io.f1re.ai.mps.mcp.stubs" uuid="f789fa8c-cc06-48c8-a575-1de373697d60" moduleVersion="0">
   <models>
     <modelRoot contentPath="${module}/lib" type="java_classes">
       <sourceRoot location="itu-1.14.0.jar" />
@@ -24,7 +24,6 @@
   <facets>
     <facet type="java" compile="mps" classes="mps" ext="no" languageLevel="JAVA_10">
       <classes generated="true" path="${module}/classes_gen" />
-      <library location="${mpsHome}/lib/mps-tuples.jar" />
       <library location="${module}/lib/jackson-annotations-2.20.jar" />
       <library location="${module}/lib/jackson-core-3.0.3.jar" />
       <library location="${module}/lib/jackson-databind-3.0.3.jar" />
@@ -41,23 +40,6 @@
       <library location="${module}/lib/snakeyaml-engine-2.10.jar" />
     </facet>
   </facets>
-  <stubModelEntries>
-    <stubModelEntry path="${module}/lib/jackson-annotations-2.20.jar" />
-    <stubModelEntry path="${module}/lib/jackson-core-3.0.3.jar" />
-    <stubModelEntry path="${module}/lib/jackson-databind-3.0.3.jar" />
-    <stubModelEntry path="${module}/lib/jackson-dataformat-yaml-3.0.3.jar" />
-    <stubModelEntry path="${module}/lib/json-schema-validator-3.0.0.jar" />
-    <stubModelEntry path="${module}/lib/mcp-2.0.0.jar" />
-    <stubModelEntry path="${module}/lib/mcp-core-2.0.0.jar" />
-    <stubModelEntry path="${module}/lib/mcp-json-jackson3-2.0.0.jar" />
-    <stubModelEntry path="${module}/lib/reactive-streams-1.0.4.jar" />
-    <stubModelEntry path="${module}/lib/reactor-core-3.7.0.jar" />
-    <stubModelEntry path="${module}/lib/itu-1.14.0.jar" />
-    <stubModelEntry path="${module}/lib/jakarta.servlet-api-6.1.0.jar" />
-    <stubModelEntry path="${module}/lib/slf4j-api-2.0.17.jar" />
-    <stubModelEntry path="${module}/lib/snakeyaml-engine-2.10.jar" />
-  </stubModelEntries>
-  <sourcePath />
   <dependencies>
     <dependency reexport="false">6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)</dependency>
     <dependency reexport="false">d44dab97-aaac-44cb-9745-8a14db674c03(jetbrains.mps.baseLanguage.tuples.runtime)</dependency>

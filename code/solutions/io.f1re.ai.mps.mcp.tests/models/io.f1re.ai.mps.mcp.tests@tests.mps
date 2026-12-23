@@ -143,7 +143,7 @@
         <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
-      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ng" index="366HgL">
+      <concept id="1513279640923991009" name="jetbrains.mps.baseLanguage.structure.IGenericClassCreator" flags="ngI" index="366HgL">
         <property id="1513279640906337053" name="inferTypeParams" index="373rjd" />
       </concept>
       <concept id="1109279763828" name="jetbrains.mps.baseLanguage.structure.TypeVariableDeclaration" flags="ng" index="16euLQ" />
@@ -205,7 +205,7 @@
       <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
         <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
-      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ng" index="1ndlxa">
+      <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
@@ -242,7 +242,7 @@
       <concept id="1184952934362" name="jetbrains.mps.baseLanguage.structure.DimensionExpression" flags="nn" index="3$GHV9">
         <child id="1184953288404" name="expression" index="3$I4v7" />
       </concept>
-      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ng" index="1B3ioH">
+      <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
       <concept id="1144226303539" name="jetbrains.mps.baseLanguage.structure.ForeachStatement" flags="nn" index="1DcWWT">
@@ -305,7 +305,7 @@
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -11613,11 +11613,11 @@
           <node concept="3cpWsn" id="1UKsNUU08cI" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU08cK" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0cEz" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0cEA" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -11626,11 +11626,11 @@
           <node concept="3cpWsn" id="1UKsNUU08cM" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU08cO" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0cEB" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0cEE" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -11657,11 +11657,11 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0cEI" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="2ShNRf" id="1UKsNUU0cF3" role="37wK5m">
                 <node concept="1pGfFk" id="1UKsNUU0cG0" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" resolve="SerializedTransportProvider" />
                   <node concept="37vLTw" id="1UKsNUU0cG1" role="37wK5m">
                     <ref role="3cqZAo" node="1UKsNUU08cI" resolve="inner" />
                   </node>
@@ -11686,7 +11686,7 @@
               <node concept="liA8E" id="1UKsNUU0cGl" role="2OqNvi">
                 <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
                 <node concept="2YIFZM" id="1UKsNUU0dak" role="37wK5m">
-                  <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                  <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
                   <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
                 </node>
               </node>
@@ -11783,11 +11783,11 @@
           <node concept="3cpWsn" id="1UKsNUU0fdB" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0fdD" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0fep" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0fes" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -11796,11 +11796,11 @@
           <node concept="3cpWsn" id="1UKsNUU0fdF" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0fdH" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0fet" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0few" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -11842,11 +11842,11 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0feB" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="2ShNRf" id="1UKsNUU0ff1" role="37wK5m">
                 <node concept="1pGfFk" id="1UKsNUU0ffY" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" resolve="SerializedTransportProvider" />
                   <node concept="37vLTw" id="1UKsNUU0ffZ" role="37wK5m">
                     <ref role="3cqZAo" node="1UKsNUU0fdB" resolve="inner" />
                   </node>
@@ -11902,7 +11902,7 @@
                   <node concept="liA8E" id="1UKsNUU0fgl" role="2OqNvi">
                     <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
                     <node concept="2YIFZM" id="1UKsNUU0fy$" role="37wK5m">
-                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
                       <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
                     </node>
                   </node>
@@ -11958,11 +11958,11 @@
           <node concept="3cpWsn" id="1UKsNUU0iWB" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0iWD" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0iXx" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0iX$" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -11971,11 +11971,11 @@
           <node concept="3cpWsn" id="1UKsNUU0iWF" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0iWH" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0iX_" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0iXC" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -12002,11 +12002,11 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0iXG" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="2ShNRf" id="1UKsNUU0iY9" role="37wK5m">
                 <node concept="1pGfFk" id="1UKsNUU0iZ6" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" resolve="SerializedTransportProvider" />
                   <node concept="37vLTw" id="1UKsNUU0iZ7" role="37wK5m">
                     <ref role="3cqZAo" node="1UKsNUU0iWB" resolve="inner" />
                   </node>
@@ -12066,7 +12066,7 @@
                   <node concept="liA8E" id="1UKsNUU0iZt" role="2OqNvi">
                     <ref role="37wK5l" to="ohr7:~McpTransport.sendMessage(io.modelcontextprotocol.spec.McpSchema$JSONRPCMessage)" resolve="sendMessage" />
                     <node concept="2YIFZM" id="1UKsNUU0jhu" role="37wK5m">
-                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+                      <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
                       <ref role="37wK5l" node="1UKsNUTZVjc" resolve="message" />
                     </node>
                   </node>
@@ -12163,11 +12163,11 @@
           <node concept="3cpWsn" id="1UKsNUU0nE8" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0nEa" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0nFh" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0nFk" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -12176,11 +12176,11 @@
           <node concept="3cpWsn" id="1UKsNUU0nEc" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0nEe" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0nFl" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0nFo" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -12235,7 +12235,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0nHs" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0nHt" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0nEg" resolve="provider" />
@@ -12416,11 +12416,11 @@
           <node concept="3cpWsn" id="1UKsNUU0t$W" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0t$Y" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0t_U" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0t_X" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -12429,11 +12429,11 @@
           <node concept="3cpWsn" id="1UKsNUU0t_0" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0t_2" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0t_Y" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0tA1" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -12503,7 +12503,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0tC8" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0tC9" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0t_8" resolve="provider" />
@@ -12617,11 +12617,11 @@
           <node concept="3cpWsn" id="1UKsNUU0zoh" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0zoj" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0zp6" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0zp9" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -12630,11 +12630,11 @@
           <node concept="3cpWsn" id="1UKsNUU0zol" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0zon" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0zpa" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0zpd" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -12689,7 +12689,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0zrh" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0zri" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0zop" resolve="provider" />
@@ -12787,11 +12787,11 @@
           <node concept="3cpWsn" id="1UKsNUU0Eix" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0Eiz" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0Ej0" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0Ej3" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -12800,11 +12800,11 @@
           <node concept="3cpWsn" id="1UKsNUU0Ei_" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0EiB" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0Ej4" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0Ej7" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -12816,11 +12816,11 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0Ej8" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="2ShNRf" id="1UKsNUU0Ejx" role="37wK5m">
                 <node concept="1pGfFk" id="1UKsNUU0Eku" role="2ShVmc">
-                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                  <ref role="37wK5l" to="tq99:26_mWGoeL$8" resolve="SerializedTransportProvider" />
                   <node concept="37vLTw" id="1UKsNUU0Ekv" role="37wK5m">
                     <ref role="3cqZAo" node="1UKsNUU0Eix" resolve="inner" />
                   </node>
@@ -12931,11 +12931,11 @@
           <node concept="3cpWsn" id="1UKsNUU0LOo" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0LOq" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0LPl" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0LPo" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -12990,7 +12990,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0LRs" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0LRt" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
@@ -13000,7 +13000,7 @@
               </node>
               <node concept="2ShNRf" id="1UKsNUU0LRT" role="37wK5m">
                 <node concept="HV5vD" id="1UKsNUU0LRW" role="2ShVmc">
-                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
                 </node>
               </node>
             </node>
@@ -13013,7 +13013,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0LRw" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0LRx" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0LOs" resolve="provider" />
@@ -13023,7 +13023,7 @@
               </node>
               <node concept="2ShNRf" id="1UKsNUU0LRX" role="37wK5m">
                 <node concept="HV5vD" id="1UKsNUU0LS0" role="2ShVmc">
-                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                  <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
                 </node>
               </node>
             </node>
@@ -13123,11 +13123,11 @@
           <node concept="3cpWsn" id="1UKsNUU0T70" role="3cpWs9">
             <property role="TrG5h" value="inner" />
             <node concept="3uibUv" id="1UKsNUU0T72" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+              <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0T7S" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0T7V" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="TransportTestSupport.FakeProvider" />
+                <ref role="HV5vE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
               </node>
             </node>
           </node>
@@ -13136,11 +13136,11 @@
           <node concept="3cpWsn" id="1UKsNUU0T74" role="3cpWs9">
             <property role="TrG5h" value="transport" />
             <node concept="3uibUv" id="1UKsNUU0T76" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+              <ref role="3uigEE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU0T7W" role="33vP2m">
               <node concept="HV5vD" id="1UKsNUU0T7Z" role="2ShVmc">
-                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="TransportTestSupport.FakeTransport" />
+                <ref role="HV5vE" node="1UKsNUTZVhA" resolve="ServerTestSupport.FakeTransport" />
               </node>
             </node>
           </node>
@@ -13153,7 +13153,7 @@
             </node>
             <node concept="2ShNRf" id="1UKsNUU0T80" role="33vP2m">
               <node concept="1pGfFk" id="1UKsNUU0T8X" role="2ShVmc">
-                <ref role="37wK5l" to="tq99:26_mWGoeL$8" />
+                <ref role="37wK5l" to="tq99:26_mWGoeL$8" resolve="SerializedTransportProvider" />
                 <node concept="37vLTw" id="1UKsNUU0T8Y" role="37wK5m">
                   <ref role="3cqZAo" node="1UKsNUU0T70" resolve="inner" />
                 </node>
@@ -13168,7 +13168,7 @@
               <ref role="3uigEE" to="ohr7:~McpServerTransport" resolve="McpServerTransport" />
             </node>
             <node concept="2YIFZM" id="1UKsNUU0T8Z" role="33vP2m">
-              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+              <ref role="1Pybhc" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
               <ref role="37wK5l" node="1UKsNUTZVjl" resolve="sessionTransport" />
               <node concept="37vLTw" id="1UKsNUU0T90" role="37wK5m">
                 <ref role="3cqZAo" node="1UKsNUU0T78" resolve="provider" />
@@ -13456,7 +13456,7 @@
       <node concept="37vLTG" id="1UKsNUTZVjo" role="3clF46">
         <property role="TrG5h" value="inner" />
         <node concept="3uibUv" id="1UKsNUTZVjp" role="1tU5fm">
-          <ref role="3uigEE" node="1UKsNUTZVgp" resolve="FakeProvider" />
+          <ref role="3uigEE" node="1UKsNUTZVgp" resolve="ServerTestSupport.FakeProvider" />
         </node>
       </node>
       <node concept="37vLTG" id="1UKsNUTZVjq" role="3clF46">
@@ -13792,7 +13792,7 @@
         <property role="TrG5h" value="failureMessage" />
         <node concept="17QB3L" id="1UKsNUUCTzt" role="1tU5fm" />
         <node concept="10M0yZ" id="1UKsNUTZXAA" role="33vP2m">
-          <ref role="1PxDUh" node="1UKsNUTZVgn" resolve="TransportTestSupport" />
+          <ref role="1PxDUh" node="1UKsNUTZVgn" resolve="ServerTestSupport" />
           <ref role="3cqZAo" node="1UKsNUTZVj8" resolve="ENQUEUE_FAILURE" />
         </node>
         <node concept="3Tm1VV" id="1UKsNUTZVhP" role="1B3o_S" />
@@ -16198,13 +16198,13 @@
             <property role="TrG5h" value="clients" />
             <node concept="_YKpA" id="1UKsNUV8DFH" role="1tU5fm">
               <node concept="3uibUv" id="1UKsNUV8DFJ" role="_ZDj9">
-                <ref role="3uigEE" node="1UKsNUU274l" resolve="McpTestClient" />
+                <ref role="3uigEE" node="1UKsNUU274l" resolve="ServerTestSupport.McpTestClient" />
               </node>
             </node>
             <node concept="2ShNRf" id="1UKsNUU32qv" role="33vP2m">
               <node concept="Tc6Ow" id="1UKsNUV8DFK" role="2ShVmc">
                 <node concept="3uibUv" id="1UKsNUV8DFL" role="HW$YZ">
-                  <ref role="3uigEE" node="1UKsNUU274l" resolve="McpTestClient" />
+                  <ref role="3uigEE" node="1UKsNUU274l" resolve="ServerTestSupport.McpTestClient" />
                 </node>
               </node>
             </node>
@@ -16225,7 +16225,7 @@
                   <node concept="3clFbF" id="1UKsNUV8DG2" role="3cqZAp">
                     <node concept="2OqwBi" id="1UKsNUV8DG4" role="3clFbG">
                       <node concept="2GrUjf" id="1UKsNUV8DG7" role="2Oq$k0">
-                        <ref role="2Gs0qQ" node="1UKsNUV8DFZ" />
+                        <ref role="2Gs0qQ" node="1UKsNUV8DFZ" resolve="client" />
                       </node>
                       <node concept="liA8E" id="1UKsNUV8DG8" role="2OqNvi">
                         <ref role="37wK5l" node="1UKsNUU277O" resolve="close" />
@@ -16420,11 +16420,11 @@
           <node concept="3cpWsn" id="1UKsNUU3sdx" role="3cpWs9">
             <property role="TrG5h" value="client" />
             <node concept="3uibUv" id="1UKsNUU3sdz" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUU274l" resolve="McpTestClient" />
+              <ref role="3uigEE" node="1UKsNUU274l" resolve="ServerTestSupport.McpTestClient" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU3se6" role="33vP2m">
               <node concept="1pGfFk" id="1UKsNUU3se8" role="2ShVmc">
-                <ref role="37wK5l" node="1UKsNUU274C" />
+                <ref role="37wK5l" node="1UKsNUU274C" resolve="ServerTestSupport.McpTestClient" />
               </node>
             </node>
           </node>
@@ -17065,11 +17065,11 @@
           <node concept="3cpWsn" id="1UKsNUU3_e6" role="3cpWs9">
             <property role="TrG5h" value="baseline" />
             <node concept="3uibUv" id="1UKsNUU3_e8" role="1tU5fm">
-              <ref role="3uigEE" node="1UKsNUU274l" resolve="McpTestClient" />
+              <ref role="3uigEE" node="1UKsNUU274l" resolve="ServerTestSupport.McpTestClient" />
             </node>
             <node concept="2ShNRf" id="1UKsNUU3_fB" role="33vP2m">
               <node concept="1pGfFk" id="1UKsNUU3_fD" role="2ShVmc">
-                <ref role="37wK5l" node="1UKsNUU274C" />
+                <ref role="37wK5l" node="1UKsNUU274C" resolve="ServerTestSupport.McpTestClient" />
               </node>
             </node>
           </node>

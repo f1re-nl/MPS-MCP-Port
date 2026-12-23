@@ -86,7 +86,7 @@
       <concept id="8654221991637384182" name="jetbrains.mps.build.structure.BuildFileIncludesSelector" flags="ng" index="3qWCbU">
         <property id="8654221991637384184" name="pattern" index="3qWCbO" />
       </concept>
-      <concept id="4701820937132344003" name="jetbrains.mps.build.structure.BuildLayout_Container" flags="ng" index="1y1bJS">
+      <concept id="4701820937132344003" name="jetbrains.mps.build.structure.BuildLayout_Container" flags="ngI" index="1y1bJS">
         <child id="7389400916848037006" name="children" index="39821P" />
       </concept>
       <concept id="841011766566059607" name="jetbrains.mps.build.structure.BuildStringNotEmpty" flags="ng" index="3_J27D" />
@@ -102,7 +102,7 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ng" index="TrEIO">
+      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
@@ -233,11 +233,11 @@
         </node>
       </node>
       <node concept="m$_wl" id="5RzOk$jsX22" role="39821P">
-        <ref role="m_rDy" node="5RzOk$jsX1N" resolve="MpsMcpBackport" />
+        <ref role="m_rDy" node="5RzOk$jsX1N" resolve="PatBackport" />
         <node concept="pUk6x" id="5RzOk$jsX23" role="pUk7w" />
       </node>
       <node concept="m$_wl" id="61Y3j7OVJlt" role="39821P">
-        <ref role="m_rDy" node="61Y3j7OVJTU" resolve="MpsMcpBackportBuild" />
+        <ref role="m_rDy" node="61Y3j7OVJTU" resolve="PatBackportBuild" />
         <node concept="pUk6x" id="61Y3j7OVJKn" role="pUk7w" />
       </node>
     </node>
@@ -257,7 +257,7 @@
         </node>
       </node>
       <node concept="m$f5U" id="3$9TOskHC1s" role="m$_yh">
-        <ref role="m$f5T" node="3$9TOskHBZd" resolve="MpsMcpBackportPlugin" />
+        <ref role="m$f5T" node="3$9TOskHBZd" resolve="PatBackportPlugin" />
       </node>
       <node concept="m$_yC" id="5RzOk$jsX1T" role="m$_yJ">
         <ref role="m$_y1" to="ffeo:4k71ibbKLe8" resolve="jetbrains.mps.core" />
@@ -296,7 +296,7 @@
         </node>
       </node>
       <node concept="m$f5U" id="7TjjDvsmY16" role="m$_yh">
-        <ref role="m$f5T" node="61Y3j7OVHJ7" resolve="MpsMcpBackportBuild" />
+        <ref role="m$f5T" node="61Y3j7OVHJ7" resolve="PatBackportBuild" />
       </node>
       <node concept="m$_yC" id="5YogS9WKRza" role="m$_yJ">
         <ref role="m$_y1" to="ew7l:5YogS9WYN9d" resolve="F1reMcpServerBuild" />
@@ -401,7 +401,7 @@
         </node>
         <node concept="1SiIV0" id="43YFjoOoZ7w" role="3bR37C">
           <node concept="3bR9La" id="43YFjoOoZ7x" role="1SiIV1">
-            <ref role="3bR37D" node="6hO9KP6wJJm" resolve="io.f1re.ai.mps.mcp.utils" />
+            <ref role="3bR37D" node="6hO9KP6wJJm" resolve="io.f1re.ai.mps.mcp.ports.support" />
           </node>
         </node>
         <node concept="1SiIV0" id="5YogS9WKRwl" role="3bR37C">
@@ -755,7 +755,7 @@
           </node>
         </node>
         <node concept="24YFd4" id="2fL7HkFZEme" role="24YFd7">
-          <ref role="24YFd5" to="ffeo:5CFKsRWVb8B" />
+          <ref role="24YFd5" to="ffeo:5CFKsRWVb8B" resolve="jetbrains.mps.execution.configurations" />
         </node>
       </node>
       <node concept="22LTRM" id="1UKsNUVw3Gs" role="22LTRK">
