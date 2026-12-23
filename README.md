@@ -30,17 +30,17 @@ points for tools, resources and instructions, and troubleshooting.
 
 Each version branch builds against the MPS version in its `gradle.properties` (`mpsVersion`), the
 only build setting that differs between branches. Pushing a tag `v<mpsVersion>.<n>` on that branch
-(for example `v2024.1.6.1`) runs the tests and publishes two plugin zips to GitHub Packages; the
-build rejects a tag that does not start with the branch's `mpsVersion`.
+(for example `v2024.1.6.1`) runs the tests and publishes two zips to GitHub Packages, each with a
+plugin and its build plugin; the build rejects a tag that does not start with the branch's
+`mpsVersion`.
 
-| Artifact | Plugin folder | Contents |
+| Artifact | Plugin folders | Contents |
 |---|---|---|
-| `io.f1re.ai.mps:f1re-mcp-server:<mpsVersion>.<n>@zip` | `F1reMcpServer` | The F1re MCP server, `scripts/mcp-bridge.js` and the build solution `io.f1re.ai.mps.mcp.build` (under `languages/build`) |
-| `io.f1re.ai.mps:mcp-backport-tools:<mpsVersion>.<n>@zip` | `PatBackport` | The ported MPS MCP tools and the build solution `io.f1re.ai.mps.mcp.ports.build` (under `languages/build`). Needs `F1reMcpServer`. |
+| `io.f1re.ai.mps:f1re-mcp-server:<mpsVersion>.<n>@zip` | `F1reMcpServer`, `F1reMcpServerBuild` | The F1re MCP server with `scripts/mcp-bridge.js`, and a build plugin with the build solution `io.f1re.ai.mps.mcp.build` |
+| `io.f1re.ai.mps:mcp-backport-tools:<mpsVersion>.<n>@zip` | `PatBackport`, `PatBackportBuild` | The ported MPS MCP tools, and a build plugin with the build solution `io.f1re.ai.mps.mcp.ports.build`. They need `F1reMcpServer` and `F1reMcpServerBuild`. |
 
-With a build solution on the MPS library path, a downstream build script can declare a dependency on
-its build project (`F1reMcpServerPlugin` or `PatBackportPlugin`) and reference its plugins and
-modules.
+With a build plugin loaded, a downstream build script can declare a dependency on its build project
+(`F1reMcpServerPlugin` or `PatBackportPlugin`) and reference its plugins and modules.
 
 GitHub Packages needs a token even to download. Each user creates their own classic personal access
 token with the `read:packages` scope and puts it in `~/.gradle/gradle.properties` as `gpr.user`
@@ -66,7 +66,7 @@ dependencies {
     mcpPlugins 'io.f1re.ai.mps:mcp-backport-tools:2024.1.6.1@zip'
 }
 
-// Unpacks the plugins to build/dependencies/F1reMcpServer and build/dependencies/PatBackport.
+// Unpacks the four plugin folders into build/dependencies.
 tasks.register('resolveMcpPlugins', Sync) {
     from { configurations.mcpPlugins.collect { zipTree(it) } }
     into layout.buildDirectory.dir('dependencies')
@@ -78,12 +78,12 @@ tasks.register('resolveMcpPlugins', Sync) {
 - io.f1re.ai.mps.mcp.build
 
 Build solution: the `F1reMcpServerPlugin` build script (`code/build-F1reMcpServer.xml`), packaged into
-the `F1reMcpServer` plugin
+the `F1reMcpServerBuild` plugin
 
 - io.f1re.ai.mps.mcp.ports.build
 
 Build solution: the `PatBackportPlugin` build script (`code/build-PatBackport.xml`), packaged into the
-`PatBackport` plugin
+`PatBackportBuild` plugin
 
 - io.f1re.ai.mps.mcp.build.allScripts
 
