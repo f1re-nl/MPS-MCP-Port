@@ -225,6 +225,13 @@ tasks.register('testMps', RunAntScript) {
         }
     }
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files({ mpsJdomJar() ?: [] })
+    // The generated build.xml points jna.boot.library.path at lib/jna, but the
+    // MPS 2024.3 distribution keeps libjnidispatch in lib/jna/<arch>. Without
+    // it, MPS application plugins fail to start and run configuration types
+    // such as 'JUnit Tests' stay unregistered. A command-line property wins
+    // over the <property> in build.xml.
+    def jnaArch = System.getProperty('os.arch') in ['aarch64', 'arm64'] ? 'aarch64' : 'amd64'
+    scriptArgs = ["-Dbuild.jna.library.path=$mpsHomeDir/lib/jna/$jnaArch"]
     doFirst {
         if (!mpsJdomJar()) {
             throw new GradleException("MPS ${mpsVersion}: none of ${mpsJdomCandidates*.name} in $mpsHomeDir/lib carries org.jdom; testMps needs that jar on its classpath")

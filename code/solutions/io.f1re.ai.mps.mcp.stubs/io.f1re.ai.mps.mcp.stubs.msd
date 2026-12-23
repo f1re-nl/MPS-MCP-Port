@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <solution name="io.f1re.ai.mps.mcp.stubs" uuid="f789fa8c-cc06-48c8-a575-1de373697d60" moduleVersion="0">
   <models>
+    <modelRoot contentPath="${module}" type="default">
+      <sourceRoot location="models" />
+    </modelRoot>
     <modelRoot contentPath="${module}/lib" type="java_classes">
       <sourceRoot location="itu-1.14.0.jar" />
       <sourceRoot location="jackson-annotations-2.20.jar" />
@@ -16,9 +19,6 @@
       <sourceRoot location="reactor-core-3.7.0.jar" />
       <sourceRoot location="slf4j-api-2.0.17.jar" />
       <sourceRoot location="snakeyaml-engine-2.10.jar" />
-    </modelRoot>
-    <modelRoot contentPath="${module}" type="default">
-      <sourceRoot location="models" />
     </modelRoot>
   </models>
   <facets>
