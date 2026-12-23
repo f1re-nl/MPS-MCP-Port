@@ -14,7 +14,6 @@
   <imports>
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
-    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.support.plugin)" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" />
     <import index="2k9e" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.adapter.structure(MPS.Core/)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
@@ -52,7 +51,8 @@
     <import index="j7l4" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.typesystemEngine.checker(MPS.Core/)" />
     <import index="pjrh" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.smodel.adapter(MPS.Core/)" />
     <import index="ohr7" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:io.modelcontextprotocol.spec(io.f1re.ai.mps.mcp.stubs/)" />
-    <import index="9g99" ref="f789fa8c-cc06-48c8-a575-1de373697d60/java:tools.jackson.core(io.f1re.ai.mps.mcp.stubs/)" />
+    <import index="upz5" ref="r:33366a6f-09e8-45e7-ae7f-cb8cf0c7ed05(jetbrains.mps.baseLanguage.tuples.runtime)" />
+    <import index="sfyv" ref="r:a163c056-ae4b-4566-8af9-2caa75de364d(io.f1re.ai.mps.mcp.support.plugin)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -600,9 +600,9 @@
         <node concept="3clFbS" id="5nWn_qy_8Mb" role="3clF47">
           <node concept="XkiVB" id="5nWn_qy_c45" role="3cqZAp">
             <ref role="37wK5l" node="5nWn_qy_8Lb" resolve="McpUtilOps.McpUserException" />
-            <node concept="Rm8GO" id="5nWn_qy_dFd" role="37wK5m">
-              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+            <node concept="Rm8GO" id="6UhmXFflVDS" role="37wK5m">
               <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KN" resolve="INVALID_REFERENCE" />
+              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
             </node>
             <node concept="37vLTw" id="5nWn_qy_c47" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qy_8M9" resolve="message" />
@@ -734,9 +734,9 @@
         <node concept="3clFbS" id="5nWn_qy_8MX" role="3clF47">
           <node concept="XkiVB" id="5nWn_qy_c4i" role="3cqZAp">
             <ref role="37wK5l" node="5nWn_qy_8Lb" resolve="McpUtilOps.McpUserException" />
-            <node concept="Rm8GO" id="5nWn_qy_dFt" role="37wK5m">
-              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+            <node concept="Rm8GO" id="6UhmXFflVFW" role="37wK5m">
               <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KP" resolve="INVALID_REQUEST" />
+              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
             </node>
             <node concept="37vLTw" id="5nWn_qy_c4k" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qy_8MV" resolve="message" />
@@ -836,9 +836,9 @@
         <node concept="3clFbS" id="5nWn_qy_8NB" role="3clF47">
           <node concept="XkiVB" id="5nWn_qy_c4l" role="3cqZAp">
             <ref role="37wK5l" node="5nWn_qy_8Lb" resolve="McpUtilOps.McpUserException" />
-            <node concept="Rm8GO" id="5nWn_qy_dFx" role="37wK5m">
-              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+            <node concept="Rm8GO" id="6UhmXFflVGo" role="37wK5m">
               <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KN" resolve="INVALID_REFERENCE" />
+              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
             </node>
             <node concept="3cpWs3" id="5nWn_qy_c4n" role="37wK5m">
               <node concept="3cpWs3" id="5nWn_qy_c4o" role="3uHU7B">
@@ -1101,7 +1101,7 @@
             <node concept="37vLTw" id="5nWn_qy_8Ss" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qy_8Sj" resolve="message" />
             </node>
-            <node concept="Rm8GO" id="6CwkNK2bzTi" role="37wK5m">
+            <node concept="Rm8GO" id="6UhmXFflVEk" role="37wK5m">
               <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KL" resolve="INVALID_JSON" />
               <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
             </node>
@@ -1191,9 +1191,9 @@
             <node concept="37vLTw" id="5nWn_qy_8SW" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qy_8SN" resolve="message" />
             </node>
-            <node concept="Rm8GO" id="5nWn_qy_dEG" role="37wK5m">
-              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+            <node concept="Rm8GO" id="6UhmXFflVEW" role="37wK5m">
               <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KV" resolve="MAKE_INPUT_INVALID" />
+              <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
             </node>
             <node concept="37vLTw" id="5nWn_qy_8SY" role="37wK5m">
               <ref role="3cqZAo" node="5nWn_qy_8SP" resolve="details" />
@@ -12456,6 +12456,40 @@
                                       </node>
                                     </node>
                                     <node concept="3clFbS" id="4ZsewflYvOF" role="3clFbx">
+                                      <node concept="3cpWs8" id="2gZZZ4NldJf" role="3cqZAp">
+                                        <node concept="3cpWsn" id="2gZZZ4NldJg" role="3cpWs9">
+                                          <property role="TrG5h" value="resource" />
+                                          <node concept="3uibUv" id="2gZZZ4NldJh" role="1tU5fm">
+                                            <ref role="3uigEE" to="upz5:vUyTRnKb07" resolve="MultiTuple._2" />
+                                            <node concept="3uibUv" id="2gZZZ4NlM4j" role="11_B2D">
+                                              <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
+                                            </node>
+                                            <node concept="3uibUv" id="2gZZZ4NlTj3" role="11_B2D">
+                                              <ref role="3uigEE" to="wyt6:~Iterable" resolve="Iterable" />
+                                              <node concept="3uibUv" id="2gZZZ4Nm6MF" role="11_B2D">
+                                                <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node concept="10QFUN" id="2gZZZ4NmiqZ" role="33vP2m">
+                                            <node concept="37vLTw" id="2gZZZ4NmiqY" role="10QFUP">
+                                              <ref role="3cqZAo" node="4ZsewflYvOv" resolve="r" />
+                                            </node>
+                                            <node concept="3uibUv" id="2gZZZ4NmiqU" role="10QFUM">
+                                              <ref role="3uigEE" to="upz5:vUyTRnKb07" resolve="MultiTuple._2" />
+                                              <node concept="3uibUv" id="2gZZZ4NmiqV" role="11_B2D">
+                                                <ref role="3uigEE" to="lui2:~SModule" resolve="SModule" />
+                                              </node>
+                                              <node concept="3uibUv" id="2gZZZ4NmiqW" role="11_B2D">
+                                                <ref role="3uigEE" to="wyt6:~Iterable" resolve="Iterable" />
+                                                <node concept="3uibUv" id="2gZZZ4NmiqX" role="11_B2D">
+                                                  <ref role="3uigEE" to="mhbf:~SModel" resolve="SModel" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
                                       <node concept="3clFbF" id="4ZsewflYvOG" role="3cqZAp">
                                         <node concept="2OqwBi" id="4ZsewflYvOH" role="3clFbG">
                                           <node concept="37vLTw" id="4ZsewflYvOI" role="2Oq$k0">
@@ -12471,19 +12505,12 @@
                                               <node concept="liA8E" id="4ZsewflYvSH" role="2OqNvi">
                                                 <ref role="37wK5l" to="dush:~PersistenceFacade.asString(org.jetbrains.mps.openapi.module.SModuleReference)" resolve="asString" />
                                                 <node concept="2OqwBi" id="4ZsewflYvTO" role="37wK5m">
-                                                  <node concept="2OqwBi" id="4ZsewflYvSJ" role="2Oq$k0">
-                                                    <node concept="1eOMI4" id="4ZsewflYvSK" role="2Oq$k0">
-                                                      <node concept="10QFUN" id="4ZsewflYvSL" role="1eOMHV">
-                                                        <node concept="37vLTw" id="4ZsewflYvSM" role="10QFUP">
-                                                          <ref role="3cqZAo" node="4ZsewflYvOv" resolve="r" />
-                                                        </node>
-                                                        <node concept="3uibUv" id="4ZsewflYvSN" role="10QFUM">
-                                                          <ref role="3uigEE" to="m0f7:~MResource" resolve="MResource" />
-                                                        </node>
-                                                      </node>
+                                                  <node concept="2OqwBi" id="2gZZZ4NmJjX" role="2Oq$k0">
+                                                    <node concept="37vLTw" id="2gZZZ4NmBpL" role="2Oq$k0">
+                                                      <ref role="3cqZAo" node="2gZZZ4NldJg" resolve="resource" />
                                                     </node>
-                                                    <node concept="liA8E" id="4ZsewflYvSO" role="2OqNvi">
-                                                      <ref role="37wK5l" to="m0f7:~MResource.module()" resolve="module" />
+                                                    <node concept="liA8E" id="2gZZZ4NmTpN" role="2OqNvi">
+                                                      <ref role="37wK5l" to="upz5:vUyTRnKaZr" resolve="_0" />
                                                     </node>
                                                   </node>
                                                   <node concept="liA8E" id="4ZsewflYvTP" role="2OqNvi">
@@ -18987,7 +19014,7 @@
                         <property role="Xl_RC" value="' not found" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLEe" role="37wK5m">
+                    <node concept="Rm8GO" id="6UhmXFfk9dx" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KR" resolve="NOT_FOUND" />
                       <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
@@ -19033,9 +19060,9 @@
                         <property role="Xl_RC" value="' is not editable" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLGI" role="37wK5m">
-                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+                    <node concept="Rm8GO" id="6UhmXFfk9a9" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KT" resolve="NOT_EDITABLE" />
+                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
                     <node concept="10Nm6u" id="1nDQJ8onLGJ" role="37wK5m" />
                     <node concept="10Nm6u" id="1nDQJ8onLGK" role="37wK5m" />
@@ -19307,7 +19334,7 @@
                         <property role="Xl_RC" value="' is not editable" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLGs" role="37wK5m">
+                    <node concept="Rm8GO" id="6UhmXFfk9ch" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KT" resolve="NOT_EDITABLE" />
                       <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
@@ -19723,7 +19750,7 @@
                         <node concept="Xl_RD" id="1nDQJ8onLDz" role="37wK5m">
                           <property role="Xl_RC" value="Model containing the node is not editable" />
                         </node>
-                        <node concept="Rm8GO" id="1nDQJ8onLD$" role="37wK5m">
+                        <node concept="Rm8GO" id="6UhmXFfk9bD" role="37wK5m">
                           <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KT" resolve="NOT_EDITABLE" />
                           <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                         </node>
@@ -19829,9 +19856,9 @@
                         <property role="Xl_RC" value="' not found" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLEw" role="37wK5m">
-                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+                    <node concept="Rm8GO" id="6UhmXFfk9cT" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KR" resolve="NOT_FOUND" />
+                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
                     <node concept="10Nm6u" id="1nDQJ8onLEx" role="37wK5m" />
                     <node concept="10Nm6u" id="1nDQJ8onLEy" role="37wK5m" />
@@ -19881,9 +19908,9 @@
                     <node concept="Xl_RD" id="1nDQJ8onLG1" role="37wK5m">
                       <property role="Xl_RC" value="Model containing the node is not editable" />
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLG2" role="37wK5m">
-                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+                    <node concept="Rm8GO" id="6UhmXFfk9e9" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KT" resolve="NOT_EDITABLE" />
+                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
                     <node concept="10Nm6u" id="1nDQJ8onLG3" role="37wK5m" />
                     <node concept="10Nm6u" id="1nDQJ8onLG4" role="37wK5m" />
@@ -20264,9 +20291,9 @@
                         <ref role="3cqZAo" node="5nWn_qyK87x" resolve="label" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLFo" role="37wK5m">
-                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+                    <node concept="Rm8GO" id="6UhmXFfk99H" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KP" resolve="INVALID_REQUEST" />
+                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
                     <node concept="10Nm6u" id="1nDQJ8onLFp" role="37wK5m" />
                     <node concept="10Nm6u" id="1nDQJ8onLFq" role="37wK5m" />
@@ -20380,9 +20407,9 @@
                         <ref role="3cqZAo" node="5nWn_qyK89$" resolve="label" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLHA" role="37wK5m">
-                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
+                    <node concept="Rm8GO" id="6UhmXFfk9bd" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KP" resolve="INVALID_REQUEST" />
+                      <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
                     <node concept="10Nm6u" id="1nDQJ8onLHB" role="37wK5m" />
                     <node concept="10Nm6u" id="1nDQJ8onLHC" role="37wK5m" />
@@ -20551,7 +20578,7 @@
                         <property role="Xl_RC" value="'" />
                       </node>
                     </node>
-                    <node concept="Rm8GO" id="1nDQJ8onLEU" role="37wK5m">
+                    <node concept="Rm8GO" id="6UhmXFfk9aL" role="37wK5m">
                       <ref role="Rm8GQ" to="sfyv:5nWn_qy_8KR" resolve="NOT_FOUND" />
                       <ref role="1Px2BO" to="sfyv:5nWn_qy_8KI" resolve="McpErrorCode" />
                     </node>
